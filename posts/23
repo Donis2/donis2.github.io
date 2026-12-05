@@ -1,0 +1,1172 @@
+<!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><meta charset="UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width, initial-scale=1.0,viewport-fit=cover"><title>考研英语小作文 · 书信模板（公务 + 私人，附两篇范文） | 柳溪斋</title><meta name="author" content="柳溪斋主"><meta name="copyright" content="柳溪斋主"><meta name="format-detection" content="telephone=no"><meta name="theme-color" content="ffffff"><meta name="description" content="小作文格式错一句就扣分，所以这份模板把称呼、段首缩进、落款全写死；正文用「首先—其次—最后」三个逻辑词撑满 100 词。附公务书信（给校长提建议）与私人书信（2023 英语二给 David 回信）两篇完整范文。">
+<meta property="og:type" content="article">
+<meta property="og:title" content="考研英语小作文 · 书信模板（公务 + 私人，附两篇范文）">
+<meta property="og:url" content="https://donis2.github.io/posts/23">
+<meta property="og:site_name" content="柳溪斋">
+<meta property="og:description" content="小作文格式错一句就扣分，所以这份模板把称呼、段首缩进、落款全写死；正文用「首先—其次—最后」三个逻辑词撑满 100 词。附公务书信（给校长提建议）与私人书信（2023 英语二给 David 回信）两篇完整范文。">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://donis2.github.io/img/default-top.webp">
+<meta property="article:published_time" content="2026-12-05T14:31:00.000Z">
+<meta property="article:modified_time" content="2026-12-05T14:58:00.000Z">
+<meta property="article:author" content="柳溪斋主">
+<meta property="article:tag" content="模板">
+<meta property="article:tag" content="背诵">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="https://donis2.github.io/img/default-top.webp"><script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "考研英语小作文 · 书信模板（公务 + 私人，附两篇范文）",
+  "url": "https://donis2.github.io/posts/23",
+  "image": "https://donis2.github.io/img/default-top.webp",
+  "datePublished": "2026-12-05T14:31:00.000Z",
+  "dateModified": "2026-12-05T14:58:00.000Z",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "柳溪斋主",
+      "url": "https://donis2.github.io"
+    }
+  ]
+}</script><link rel="shortcut icon" href="/img/favicon.webp"><link rel="canonical" href="https://donis2.github.io/posts/23"><link rel="preconnect" href="https://fastly.jsdelivr.net"/><link rel="preconnect" href="//busuanzi.ibruce.info"/><meta name="baidu-site-verification" content="xxxxxxx"/><link rel="manifest" href="/manifest.json"/><link rel="apple-touch-icon" sizes="180x180" href="/img/pwa/apple-touch-icon.png"/><link rel="icon" type="image/png" sizes="32x32" href="/img/pwa/32.png"/><link rel="icon" type="image/png" sizes="16x16" href="/img/pwa/16.png"/><link rel="stylesheet" href="/css/index.css"><link rel="stylesheet" href="/css/fontawesome-subset.css"><link rel="stylesheet" href="https://fastly.jsdelivr.net/npm/node-snackbar@0.1.16/dist/snackbar.min.css" media="print" onload="this.media='all'"><link rel="stylesheet" href="https://fastly.jsdelivr.net/npm/@fancyapps/ui@6.1.15/dist/fancybox/fancybox.min.css" media="print" onload="this.media='all'"><script>
+    (() => {
+      
+    const saveToLocal = {
+      set: (key, value, ttl) => {
+        try {
+          const data = { value }
+
+          if (ttl != null) {
+            data.expiry = Date.now() + ttl * 86400000
+          }
+
+          localStorage.setItem(key, JSON.stringify(data))
+        } catch (e) {
+          console.error(e)
+        }
+      },
+      get: key => {
+        const itemStr = localStorage.getItem(key)
+        if (!itemStr) return
+
+        try {
+          const data = JSON.parse(itemStr)
+
+          if (data.expiry && Date.now() > data.expiry) {
+            localStorage.removeItem(key)
+            return
+          }
+
+          return data.value
+        } catch {
+          localStorage.removeItem(key)
+        }
+      }
+    }
+
+    const scriptCache = new Map()
+    const cssCache = new Map()
+    window.btf = {
+      saveToLocal,
+      getScript: (url, attr = {}) => {
+        if (scriptCache.has(url)) {
+          return scriptCache.get(url)
+        }
+
+        const promise = new Promise((resolve, reject) => {
+          const script = document.createElement('script')
+
+          script.src = url
+          script.async = true
+
+          for (const key in attr) {
+            script.setAttribute(key, attr[key])
+          }
+
+          script.onload = resolve
+          script.onerror = reject
+
+          document.head.appendChild(script)
+        })
+
+        scriptCache.set(url, promise)
+
+        return promise
+      },
+      getCSS: (url, id) => {
+        if (cssCache.has(url)) {
+          return cssCache.get(url)
+        }
+
+        const promise = new Promise((resolve, reject) => {
+          const link = document.createElement('link')
+
+          link.rel = 'stylesheet'
+          link.href = url
+
+          if (id) {
+            link.id = id
+          }
+
+          link.onload = resolve
+          link.onerror = reject
+
+          document.head.appendChild(link)
+        })
+
+        cssCache.set(url, promise)
+
+        return promise
+      },
+      addGlobalFn: (key, fn, name = false, parent = window) => {
+        if (!true && key.startsWith('pjax')) return
+        const globalFn = parent.globalFn || {}
+        globalFn[key] = globalFn[key] || {}
+        globalFn[key][name || Object.keys(globalFn[key]).length] = fn
+        parent.globalFn = globalFn
+      }
+    }
+  
+      
+      const metaThemeColor = document.querySelector('meta[name="theme-color"]')
+      const activateDarkMode = () => {
+        document.documentElement.dataset.theme = 'dark'
+        if (metaThemeColor !== null) {
+          metaThemeColor.setAttribute('content', '#0d0d0d')
+        }
+      }
+      const activateLightMode = () => {
+        document.documentElement.dataset.theme = 'light'
+        if (metaThemeColor !== null) {
+          metaThemeColor.setAttribute('content', 'ffffff')
+        }
+      }
+
+      btf.activateDarkMode = activateDarkMode
+      btf.activateLightMode = activateLightMode
+
+      const theme = saveToLocal.get('theme')
+    
+          theme === 'dark' ? activateDarkMode() : theme === 'light' ? activateLightMode() : null
+        
+      
+      const asideStatus = saveToLocal.get('aside-status')
+      if (asideStatus !== undefined) {
+        document.documentElement.classList.toggle('hide-aside', asideStatus === 'hide')
+      }
+    
+      
+    const detectApple = () => {
+      if (/iPad|iPhone|iPod|Macintosh/.test(navigator.userAgent)) {
+        document.documentElement.classList.add('apple')
+      }
+    }
+    detectApple()
+  
+    })()
+  </script><script>const GLOBAL_CONFIG = {
+  root: '/',
+  algolia: undefined,
+  localSearch: {"path":"/search.json","preload":false,"top_n_per_article":1,"unescape":false,"pagination":{"enable":false,"hitsPerPage":8},"languages":{"hits_empty":"未找到符合您查询的内容：${query}","hits_stats":"共找到 ${hits} 篇文章"}},
+  translate: undefined,
+  highlight: {"plugin":"highlight.js","highlightCopy":true,"highlightLang":true,"highlightHeightLimit":200,"highlightFullpage":true,"highlightMacStyle":true},
+  copy: {
+    success: '复制成功',
+    error: '复制失败',
+    noSupport: '浏览器不支持'
+  },
+  relativeDate: {
+    homepage: false,
+    post: false
+  },
+  runtime: '',
+  dateSuffix: {
+    just: '刚刚',
+    min: '分钟前',
+    hour: '小时前',
+    day: '天前',
+    month: '个月前'
+  },
+  copyright: undefined,
+  lightbox: 'fancybox',
+  Snackbar: {"chs_to_cht":"已切换为繁体中文","cht_to_chs":"已切换为简体中文","day_to_night":"已切换为深色模式","night_to_day":"已切换为浅色模式","bgLight":"#49b1f5","bgDark":"#1f1f1f","position":"bottom-left"},
+  infinitegrid: {
+    js: 'https://fastly.jsdelivr.net/npm/@egjs/infinitegrid@4.13.1/dist/infinitegrid.min.js',
+    buttonText: '加载更多',
+    errorText: '画廊加载失败'
+  },
+  isPhotoFigcaption: false,
+  islazyloadPlugin: false,
+  isAnchor: false,
+  percent: {
+    toc: true,
+    rightside: false,
+  },
+  autoDarkmode: false
+}</script><script id="config-diff">var GLOBAL_CONFIG_SITE = {
+  title: '考研英语小作文 · 书信模板（公务 + 私人，附两篇范文）',
+  isHighlightShrink: false,
+  isToc: true,
+  pageType: 'post'
+}</script><link rel="stylesheet" href="/Inject/CSS/my.css?1"><!-- hexo injector head_end start --><link rel="stylesheet" href="https://npm.elemecdn.com/hexo-butterfly-tag-plugins-plus@latest/lib/assets/font-awesome-animation.min.css" media="defer" onload="this.media='all'"><link rel="stylesheet" href="https://npm.elemecdn.com/hexo-butterfly-tag-plugins-plus@latest/lib/tag_plugins.css" media="defer" onload="this.media='all'"><!-- hexo injector head_end end --><meta name="generator" content="Hexo 8.1.2"></head><body><div id="loading-box"><div class="loading-left-bg"></div><div class="loading-right-bg"></div><div class="spinner-box"><div class="configure-border-1"><div class="configure-core"></div></div><div class="configure-border-2"><div class="configure-core"></div></div><div class="loading-word">加载中...</div></div></div><script>(()=>{
+  const $loadingBox = document.getElementById('loading-box')
+  const $body = document.body
+  const preloader = {
+    endLoading: () => {
+      if ($loadingBox.classList.contains('loaded')) return
+      $body.style.overflow = ''
+      $loadingBox.classList.add('loaded')
+    },
+    initLoading: () => {
+      $body.style.overflow = 'hidden'
+      $loadingBox.classList.remove('loaded')
+    }
+  }
+
+  preloader.initLoading()
+
+  if (document.readyState === 'complete') {
+    preloader.endLoading()
+  } else {
+    window.addEventListener('load', preloader.endLoading)
+    document.addEventListener('DOMContentLoaded', preloader.endLoading)
+    // Add timeout protection: force end after 7 seconds
+    setTimeout(preloader.endLoading, 7000)
+  }
+
+  if (true) {
+    btf.addGlobalFn('pjaxSend', preloader.initLoading, 'preloader_init')
+    btf.addGlobalFn('pjaxComplete', preloader.endLoading, 'preloader_end')
+  }
+})()</script><div class="bg-animation" id="web_bg" style="background-image: url(/img/background.webp);"></div><div id="sidebar"><div id="menu-mask"></div><div id="sidebar-menus"><div class="avatar-img text-center"><img src="/img/avatar.webp" onerror="this.onerror=null;this.src='/img/friend_404.gif'" alt="avatar" loading='lazy'/></div><div class="site-data text-center"><a href="/articles/archives/"><div class="headline">文章</div><div class="length-num">20</div></a><a href="/articles/tags/"><div class="headline">标签</div><div class="length-num">5</div></a><a href="/articles/categories/"><div class="headline">分类</div><div class="length-num">13</div></a></div><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-home"></i><span> 首页</span></a></div><div class="menus_item"><a class="site-page" href="/timeline/"><i class="fa-fw fas fa-hourglass-half"></i><span> 时间轴</span></a></div><div class="menus_item"><span class="site-page group"><i class="fa-fw fas fa-list"></i><span> 文章</span><i class="fas fa-chevron-down"></i></span><ul class="menus_item_child"><li><a class="site-page child" href="/articles/archives/"><i class="fa-fw fas fa-archive"></i><span> 归档</span></a></li><li><a class="site-page child" href="/articles/tags/"><i class="fa-fw fas fa-tags"></i><span> 标签</span></a></li><li><a class="site-page child" href="/articles/categories/"><i class="fa-fw fas fa-folder-open"></i><span> 分类</span></a></li><li><a class="site-page child" href="/articles/charts/"><i class="fa-fw fas fa-chart-bar"></i><span> 统计</span></a></li></ul></div><div class="menus_item"><span class="site-page group"><i class="fa-fw fas fa-book"></i><span> 柳溪书院</span><i class="fas fa-chevron-down"></i></span><ul class="menus_item_child"><li><a class="site-page child" href="/liuxishuyuan/Gallery/"><i class="fa-fw fas fa-images"></i><span> 照片</span></a></li><li><a class="site-page child" href="/liuxishuyuan/collect/"><i class="fa-fw fas fa-book-open"></i><span> 书架</span></a></li><li><a class="site-page child" href="/liuxishuyuan/shuoshuo/"><i class="fa-fw fas fa-comment-dots"></i><span> 说说</span></a></li></ul></div><div class="menus_item"><span class="site-page group"><i class="fa-fw fa fa-heartbeat"></i><span> 清单</span><i class="fas fa-chevron-down"></i></span><ul class="menus_item_child"><li><a class="site-page child" href="/list/bilibili/"><i class="fa-fw fab fa-bilibili"></i><span> 追番</span></a></li><li><a class="site-page child" href="/list/music/"><i class="fa-fw fas fa-music"></i><span> 音乐</span></a></li></ul></div><div class="menus_item"><a class="site-page" href="/link/"><i class="fa-fw fas fa-address-book"></i><span> 友人帐</span></a></div><div class="menus_item"><a class="site-page" href="/about/"><i class="fa-fw fas fa-user-circle"></i><span> 关于</span></a></div></div></div></div><div class="post" id="body-wrap"><header class="post-bg" id="page-header" style="background-image: url(/img/default-top.webp);"><nav id="nav"><span id="blog-info"><a class="nav-site-title" href="/"><img class="site-icon" src="/img/logo.webp" alt="Logo" loading='lazy'><span class="site-name">柳溪斋</span></a><a class="nav-page-title" href="/"><span class="site-name">考研英语小作文 · 书信模板（公务 + 私人，附两篇范文）</span><span class="site-name"><i class="fa-solid fa-circle-arrow-left"></i><span>  返回首页</span></span></a></span><div id="menus"><div id="search-button"><span class="site-page social-icon search"><i class="fas fa-search fa-fw"></i><span> 搜索</span></span></div><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-home"></i><span> 首页</span></a></div><div class="menus_item"><a class="site-page" href="/timeline/"><i class="fa-fw fas fa-hourglass-half"></i><span> 时间轴</span></a></div><div class="menus_item"><span class="site-page group"><i class="fa-fw fas fa-list"></i><span> 文章</span><i class="fas fa-chevron-down"></i></span><ul class="menus_item_child"><li><a class="site-page child" href="/articles/archives/"><i class="fa-fw fas fa-archive"></i><span> 归档</span></a></li><li><a class="site-page child" href="/articles/tags/"><i class="fa-fw fas fa-tags"></i><span> 标签</span></a></li><li><a class="site-page child" href="/articles/categories/"><i class="fa-fw fas fa-folder-open"></i><span> 分类</span></a></li><li><a class="site-page child" href="/articles/charts/"><i class="fa-fw fas fa-chart-bar"></i><span> 统计</span></a></li></ul></div><div class="menus_item"><span class="site-page group"><i class="fa-fw fas fa-book"></i><span> 柳溪书院</span><i class="fas fa-chevron-down"></i></span><ul class="menus_item_child"><li><a class="site-page child" href="/liuxishuyuan/Gallery/"><i class="fa-fw fas fa-images"></i><span> 照片</span></a></li><li><a class="site-page child" href="/liuxishuyuan/collect/"><i class="fa-fw fas fa-book-open"></i><span> 书架</span></a></li><li><a class="site-page child" href="/liuxishuyuan/shuoshuo/"><i class="fa-fw fas fa-comment-dots"></i><span> 说说</span></a></li></ul></div><div class="menus_item"><span class="site-page group"><i class="fa-fw fa fa-heartbeat"></i><span> 清单</span><i class="fas fa-chevron-down"></i></span><ul class="menus_item_child"><li><a class="site-page child" href="/list/bilibili/"><i class="fa-fw fab fa-bilibili"></i><span> 追番</span></a></li><li><a class="site-page child" href="/list/music/"><i class="fa-fw fas fa-music"></i><span> 音乐</span></a></li></ul></div><div class="menus_item"><a class="site-page" href="/link/"><i class="fa-fw fas fa-address-book"></i><span> 友人帐</span></a></div><div class="menus_item"><a class="site-page" href="/about/"><i class="fa-fw fas fa-user-circle"></i><span> 关于</span></a></div></div><div id="toggle-menu"><span class="site-page"><i class="fas fa-bars fa-fw"></i></span></div></div></nav><div id="post-info"><h1 class="post-title">考研英语小作文 · 书信模板（公务 + 私人，附两篇范文）<a class="post-edit-link" href="https://github.com/Donis2/hexocode/tree/main/source_posts/考研英语-小作文书信模板.md" title="编辑" target="_blank"><i class="fas fa-pencil-alt"></i></a></h1><div id="post-meta"><div class="meta-firstline"><span class="post-meta-date"><i class="far fa-calendar-alt fa-fw post-meta-icon"></i><span class="post-meta-label">发表于</span><time class="post-meta-date-created" datetime="2026-12-05T14:31:00.000Z" title="发表于 2026-12-05 22:31:00">2026-12-05</time><span class="post-meta-separator">|</span><i class="fas fa-history fa-fw post-meta-icon"></i><span class="post-meta-label">更新于</span><time class="post-meta-date-updated" datetime="2026-12-05T14:58:00.000Z" title="更新于 2026-12-05 22:58:00">2026-12-05</time></span><span class="post-meta-categories"><span class="post-meta-separator">|</span><i class="fas fa-inbox fa-fw post-meta-icon"></i><a class="post-meta-categories" href="/articles/categories/%E8%80%83%E7%A0%94/">考研</a><i class="fas fa-angle-right post-meta-separator"></i><i class="fas fa-inbox fa-fw post-meta-icon"></i><a class="post-meta-categories" href="/articles/categories/%E8%80%83%E7%A0%94/%E8%8B%B1%E8%AF%AD/">英语</a><i class="fas fa-angle-right post-meta-separator"></i><i class="fas fa-inbox fa-fw post-meta-icon"></i><a class="post-meta-categories" href="/articles/categories/%E8%80%83%E7%A0%94/%E8%8B%B1%E8%AF%AD/%E4%BD%9C%E6%96%87/">作文</a></span></div><div class="meta-secondline"><span class="post-meta-separator">|</span><span class="post-meta-wordcount"><i class="far fa-file-word fa-fw post-meta-icon"></i><span class="post-meta-label">总字数:</span><span class="word-count">2857</span><span class="post-meta-separator">|</span><i class="far fa-clock fa-fw post-meta-icon"></i><span class="post-meta-label">阅读时长:</span><span>14 分钟</span></span><span class="post-meta-separator">|</span><span class="post-meta-pv-cv" id="" data-flag-title=""><i class="far fa-eye fa-fw post-meta-icon"></i><span class="post-meta-label">浏览量:</span><span id="busuanzi_value_page_pv"><i class="fa-solid fa-spinner fa-spin"></i></span></span></div></div></div></header><main class="layout" id="content-inner"><div id="post"><article class="container post-content" id="article-container"><p>小作文（书信 &#x2F; 应用文）只考两件事：<strong>格式对不对</strong>、<strong>三个逻辑词有没有把段落撑开</strong>。格式错一句就扣分，逻辑词少一个就写不满 100 词。</p>
+<p>这份模板分成公务书信和私人书信两条线，正文句式基本共用，差别只在开头问候和结尾祝福。文末附两篇完整范文：<strong>公务书信（给校长提建议）</strong> 与 <strong>私人书信（2023 英语二给 David 回信）</strong>，对照着看就知道两条线差在哪。</p>
+<hr>
+<blockquote>
+<p>英文书信（应用文）模板。原 PDF 共 6 页，第 1 页为封面，正文见第 2–6 页。<br>结构：<strong>公务&#x2F;正式书信</strong>（第 2–4 页）+ <strong>私人书信</strong>（第 5–6 页）。</p>
+</blockquote>
+<hr>
+<h2 id="一、公务书信格式"><a href="#一、公务书信格式" class="headerlink" title="一、公务书信格式"></a>一、公务书信格式</h2><figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br></pre></td><td class="code"><pre><span class="line">Dear xxx,                          ← 逗号；Dear + 名称</span><br><span class="line">                                    ← 不知名称写 Dear Sir or Madam,</span><br><span class="line"></span><br><span class="line">    ×××                             ← 每段顶格（段首不空格）</span><br><span class="line">                                    ← 段间空一行</span><br><span class="line">    ×××</span><br><span class="line"></span><br><span class="line">    ×××</span><br><span class="line"></span><br><span class="line">Yours sincerely,</span><br><span class="line">Li Ming</span><br></pre></td></tr></table></figure>
+
+<p><strong>要点</strong></p>
+<ul>
+<li>称呼后用<strong>逗号</strong>；对方姓名不知道时写 <code>Dear Sir or Madam,</code></li>
+<li>正文<strong>每段顶格</strong>，<strong>段与段之间空一行</strong></li>
+<li>落款 <code>Yours sincerely,</code> 换行写 <code>Li Ming</code></li>
+</ul>
+<hr>
+<h2 id="二、首段：表明身份-写信目的"><a href="#二、首段：表明身份-写信目的" class="headerlink" title="二、首段：表明身份 + 写信目的"></a>二、首段：表明身份 + 写信目的</h2><p><strong>首段两件事</strong></p>
+<ol>
+<li><strong>表明身份</strong> —— 题目里给了身份就直接写，没给就自己背一个</li>
+<li><strong>写明写信目的</strong></li>
+</ol>
+<h3 id="句式①：表明身份"><a href="#句式①：表明身份" class="headerlink" title="句式①：表明身份"></a>句式①：表明身份</h3><figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><span class="line">As an undergraduate  majoring in</span><br><span class="line">                     specializing in          Mechanical Engineering .</span><br><span class="line">                     who is majoring in</span><br><span class="line">                     who majors in</span><br></pre></td></tr></table></figure>
+
+<blockquote>
+<p>作为机械工程专业的本科生……</p>
+</blockquote>
+<h3 id="句式②：说明目的"><a href="#句式②：说明目的" class="headerlink" title="句式②：说明目的"></a>句式②：说明目的</h3><figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br></pre></td><td class="code"><pre><span class="line">I am writing  for the purpose of  xxxing xxx</span><br><span class="line">              with the aim of    xxxing xxx</span><br><span class="line"></span><br><span class="line">The purpose of this letter is to ...</span><br><span class="line"></span><br><span class="line">I am writing in the hope that + 从句</span><br></pre></td></tr></table></figure>
+
+<blockquote>
+<p>我写这封信是为了…… &#x2F; 这封信的目的是…… &#x2F; 我写信是希望……</p>
+</blockquote>
+<blockquote>
+<p>⚠️ <code>of</code> &#x2F; <code>with the aim of</code> 后面接 <strong>doing sth.</strong></p>
+</blockquote>
+<hr>
+<h2 id="三、第二段：三个逻辑词分三步"><a href="#三、第二段：三个逻辑词分三步" class="headerlink" title="三、第二段：三个逻辑词分三步"></a>三、第二段：三个逻辑词分三步</h2><p>用<strong>三个逻辑词</strong>把第二段分成三步：<strong>首先 → 其次&#x2F;此外 → 最后</strong>。</p>
+<h3 id="首先"><a href="#首先" class="headerlink" title="首先"></a>首先</h3><table>
+<thead>
+<tr>
+<th>连接词</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>To begin with,</td>
+<td>最常用</td>
+</tr>
+<tr>
+<td>First and foremost,</td>
+<td>首先、最重要的一点</td>
+</tr>
+<tr>
+<td>In the first place,</td>
+<td>首先</td>
+</tr>
+<tr>
+<td>At the outset,</td>
+<td>很正式</td>
+</tr>
+</tbody></table>
+<blockquote>
+<p>补充：<strong>For one thing,</strong>（一方面）</p>
+</blockquote>
+<h3 id="其次-此外"><a href="#其次-此外" class="headerlink" title="其次 &#x2F; 此外"></a>其次 &#x2F; 此外</h3><table>
+<thead>
+<tr>
+<th>连接词</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>In addition,</td>
+</tr>
+<tr>
+<td>What is more,</td>
+</tr>
+<tr>
+<td>Moreover,</td>
+</tr>
+</tbody></table>
+<blockquote>
+<p>补充：<strong>Furthermore,</strong></p>
+</blockquote>
+<h3 id="最后"><a href="#最后" class="headerlink" title="最后"></a>最后</h3><table>
+<thead>
+<tr>
+<th>连接词</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Last but not least,</td>
+<td>最后但同样重要</td>
+</tr>
+<tr>
+<td>In the end,</td>
+<td>最后</td>
+</tr>
+<tr>
+<td>Ultimately,</td>
+<td>归根结底</td>
+</tr>
+</tbody></table>
+<h3 id="补充连接词（按功能分类）"><a href="#补充连接词（按功能分类）" class="headerlink" title="补充连接词（按功能分类）"></a>补充连接词（按功能分类）</h3><p><strong>总结关系</strong></p>
+<ul>
+<li>In conclusion,（总之）</li>
+<li>Thus（因此）</li>
+</ul>
+<p><strong>转折</strong></p>
+<ul>
+<li>In contrast,（相比之下）</li>
+<li>Admittedly,（不可否认）</li>
+</ul>
+<p><strong>因果</strong></p>
+<ul>
+<li>Thus（因此）</li>
+<li>Therefore</li>
+<li>Hence</li>
+<li>Due to,</li>
+</ul>
+<p><strong>举例</strong></p>
+<ul>
+<li>For instance,</li>
+<li>For example,</li>
+<li>To illustrate,</li>
+</ul>
+<hr>
+<h2 id="四、第二段模板（上面语句收集）"><a href="#四、第二段模板（上面语句收集）" class="headerlink" title="四、第二段模板（上面语句收集）"></a>四、第二段模板（上面语句收集）</h2><figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br></pre></td><td class="code"><pre><span class="line">(1) To begin with,  in my opinion, xxx</span><br><span class="line">                    in my view, xxx</span><br><span class="line">                    it is my opinion that ...,   which is widely accepted by many people.</span><br><span class="line">                                                 which has long been overlooked.</span><br><span class="line">                    ↑ 用上面逻辑词替换</span><br><span class="line"></span><br><span class="line">(2) What is more, xxx, so that ...</span><br><span class="line"></span><br><span class="line">(3) Last but not least, xxx.</span><br></pre></td></tr></table></figure>
+
+<blockquote>
+<p><code>which is widely accepted by many people</code> —— 被许多人广泛接受<br><code>which has long been overlooked</code> —— 被长期忽视</p>
+</blockquote>
+<hr>
+<h2 id="五、第三段：结尾"><a href="#五、第三段：结尾" class="headerlink" title="五、第三段：结尾"></a>五、第三段：结尾</h2><h3 id="期待回复（公务书信通用）"><a href="#期待回复（公务书信通用）" class="headerlink" title="期待回复（公务书信通用）"></a>期待回复（公务书信通用）</h3><table>
+<thead>
+<tr>
+<th>句式</th>
+<th>中文</th>
+<th>备注</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Your prompt attention to this letter would be greatly appreciated.</td>
+<td>如果你能及时关注这封信，我将不胜感激</td>
+<td>公务书信使用，私人书信不用</td>
+</tr>
+<tr>
+<td>I am looking forward to your reply.</td>
+<td>期待您的回复</td>
+<td></td>
+</tr>
+<tr>
+<td>I am looking forward to hearing from you at your earliest convenience.</td>
+<td>期待尽快收到您的消息</td>
+<td><code>at your earliest convenience</code> &#x3D; 尽早、在您方便时</td>
+</tr>
+</tbody></table>
+<blockquote>
+<p><code>prompt</code> &#x3D; 及时的；<code>appreciated</code> &#x3D; 感激。</p>
+</blockquote>
+<h3 id="别人邀请你时的回信"><a href="#别人邀请你时的回信" class="headerlink" title="别人邀请你时的回信"></a>别人邀请你时的回信</h3><figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">Thank you again for your invitation.</span><br><span class="line">I am more than happy to accept it.</span><br><span class="line">I am looking forward to this meaningful event.     ← 我期待这个有意义的活动</span><br></pre></td></tr></table></figure>
+
+<h3 id="落款"><a href="#落款" class="headerlink" title="落款"></a>落款</h3><figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">Yours faithfully,   /   Yours sincerely,   /   Yours truly,</span><br><span class="line">Li Ming</span><br></pre></td></tr></table></figure>
+
+<hr>
+<h2 id="六、私人书信"><a href="#六、私人书信" class="headerlink" title="六、私人书信"></a>六、私人书信</h2><h3 id="格式"><a href="#格式" class="headerlink" title="格式"></a>格式</h3><figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br></pre></td><td class="code"><pre><span class="line">Dear my friend,</span><br><span class="line"></span><br><span class="line">    ×××   （顶格）</span><br><span class="line">    ×××</span><br><span class="line"></span><br><span class="line">                    Yours sincerely,</span><br><span class="line">                    Li Ming</span><br></pre></td></tr></table></figure>
+
+<h3 id="首段：问候语-目的"><a href="#首段：问候语-目的" class="headerlink" title="首段：问候语 + 目的"></a>首段：问候语 + 目的</h3><p><strong>问候语</strong></p>
+<ul>
+<li>How is everything going?</li>
+</ul>
+<p><strong>收到来信</strong></p>
+<table>
+<thead>
+<tr>
+<th>句式</th>
+<th>中文</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>It was a pleasure to hear from you, and I am sorry that my reply has taken longer than it should.</td>
+<td>收到你的来信是乐事，只是我的回信比应有的迟了些，为此感到抱歉</td>
+</tr>
+<tr>
+<td>Your letter came as a real delight, and I am grateful that you took the time to write.</td>
+<td>你的来信令我十分欣喜，感谢你抽出时间动笔</td>
+</tr>
+<tr>
+<td>Many thanks for your letter — it was genuinely lovely to hear from you. I was delighted &#x2F; was truly sorry to learn that …</td>
+<td>非常感谢你的来信，收到……我很高兴 &#x2F; 得知……我真的很遗憾</td>
+</tr>
+</tbody></table>
+<p><strong>万能句</strong></p>
+<blockquote>
+<p><strong>I hope this letter finds you well and in good spirits. How is everything going on your end?</strong><br>（希望你收到信时一切安好、精神不错。你那边一切还好吗？）</p>
+</blockquote>
+<p><strong>写信目的</strong>：同公务书信。</p>
+<p><strong>第二段</strong>：也同公务书信。</p>
+<h3 id="第三段：总结要求或写作目的-祝福语"><a href="#第三段：总结要求或写作目的-祝福语" class="headerlink" title="第三段：总结要求或写作目的 + 祝福语"></a>第三段：总结要求或写作目的 + 祝福语</h3><p><strong>总结写作目的</strong>（看题目中是否要求写，可能不需要）</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">I hope the above  information  proves  helpful to you.</span><br><span class="line">                  suggestions  prove</span><br></pre></td></tr></table></figure>
+
+<blockquote>
+<p>（希望以上信息 &#x2F; 建议对你有帮助。）</p>
+</blockquote>
+<p><strong>祝福语</strong></p>
+<blockquote>
+<p><strong>Do take good care of yourself, and I look forward to hearing from you soon.</strong><br>（一定要照顾好自己，期待很快收到你的消息。）</p>
+</blockquote>
+<hr>
+<h2 id="七、背诵版（公务书信）"><a href="#七、背诵版（公务书信）" class="headerlink" title="七、背诵版（公务书信）"></a>七、背诵版（公务书信）</h2><blockquote>
+<p>Dear Sir or Madam,</p>
+<p>&nbsp;&nbsp;As an undergraduate majoring in ___, I am writing for the purpose of ___ing ___.</p>
+<p>&nbsp;&nbsp;To begin with, in my opinion, ___, which is widely accepted by many people. What is more, ___, so that ___. Last but not least, ___.</p>
+<p>&nbsp;&nbsp;Your prompt attention to this letter would be greatly appreciated. I am looking forward to hearing from you at your earliest convenience.</p>
+<p>Yours sincerely,<br>Li Ming</p>
+</blockquote>
+<h2 id="八、背诵版（私人书信）"><a href="#八、背诵版（私人书信）" class="headerlink" title="八、背诵版（私人书信）"></a>八、背诵版（私人书信）</h2><blockquote>
+<p>Dear my friend,</p>
+<p>&nbsp;&nbsp;I hope this letter finds you well and in good spirits. How is everything going on your end? I am writing to ___.</p>
+<p>&nbsp;&nbsp;To begin with, ___. What is more, ___, so that ___. Last but not least, ___.</p>
+<p>&nbsp;&nbsp;I hope the above suggestions prove helpful to you. Do take good care of yourself, and I look forward to hearing from you soon.</p>
+<p>Yours sincerely,<br>Li Ming</p>
+</blockquote>
+<hr>
+<h2 id="九、范文：公务书信（给校长写信提建议）"><a href="#九、范文：公务书信（给校长写信提建议）" class="headerlink" title="九、范文：公务书信（给校长写信提建议）"></a>九、范文：公务书信（给校长写信提建议）</h2><blockquote>
+<p>公务书信的骨架和私人书信<strong>完全一样</strong>，只换三处：称呼、开头（不问候、直接表明身份）、结尾（<code>Your prompt attention...</code>）。</p>
+</blockquote>
+<h3 id="真题（自拟）"><a href="#真题（自拟）" class="headerlink" title="真题（自拟）"></a>真题（自拟）</h3><blockquote>
+<p><strong>Directions:</strong> Suppose you are a student of Beijing University. Write a letter to the president of your university to suggest how to improve the library service. You should write about 100 words on the ANSWER SHEET. Do not use your own name; use “Li Ming” instead. (10 points)</p>
+</blockquote>
+<h3 id="范文（约-105-词）"><a href="#范文（约-105-词）" class="headerlink" title="范文（约 105 词）"></a>范文（约 105 词）</h3><blockquote>
+<p>Dear Mr. President,</p>
+<p>&nbsp;&nbsp;<strong>As an undergraduate majoring in</strong> Mechanical Engineering, <strong>I am writing for the purpose of</strong> suggesting some ways to improve our library service.</p>
+<p>&nbsp;&nbsp;<strong>To begin with,</strong> in my opinion, the library should extend its opening hours, especially during the examination weeks, <strong>so that</strong> students can study late at night. <strong>What is more,</strong> more copies of the most popular textbooks should be purchased, <strong>so that</strong> everyone has a chance to borrow one. <strong>Last but not least,</strong> the seats near the windows could be rearranged to make better use of natural light.</p>
+<p>&nbsp;&nbsp;<strong>Your prompt attention to this letter would be greatly appreciated. I am looking forward to hearing from you at your earliest convenience.</strong></p>
+<p>Yours sincerely,<br>Li Ming</p>
+</blockquote>
+<h3 id="逐段对照模板"><a href="#逐段对照模板" class="headerlink" title="逐段对照模板"></a>逐段对照模板</h3><table>
+<thead>
+<tr>
+<th>段</th>
+<th>模板原句</th>
+<th>本文怎么填</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>称呼</td>
+<td>Dear xxx, &#x2F; 不知名称写 Dear Sir or Madam,</td>
+<td>知道对方是校长 → <code>Dear Mr. President,</code>（不知道姓名时用 <code>Dear Sir or Madam,</code>）</td>
+</tr>
+<tr>
+<td>首段</td>
+<td>As an undergraduate majoring in ___, I am writing for the purpose of ___ing ___.</td>
+<td>身份 &#x3D; Mechanical Engineering 的本科生；目的 &#x3D; suggest（对应 <code>for the purpose of</code> 后接 doing）</td>
+</tr>
+<tr>
+<td>首段</td>
+<td>✗ 不写问候语</td>
+<td>公务书信<strong>不写</strong> <code>How is everything going?</code>，直接表明身份和目的</td>
+</tr>
+<tr>
+<td>二段</td>
+<td>To begin with, in my opinion, xxx</td>
+<td>第一条建议：延长开馆时间</td>
+</tr>
+<tr>
+<td>二段</td>
+<td>What is more, xxx, so that…</td>
+<td>第二条建议：多进几本热门教材（<code>so that</code> 接结果）</td>
+</tr>
+<tr>
+<td>二段</td>
+<td>Last but not least, xxx.</td>
+<td>第三条建议：调整窗边座位</td>
+</tr>
+<tr>
+<td>三段</td>
+<td>Your prompt attention to this letter would be greatly appreciated.</td>
+<td>公务书信专属结尾，<strong>原句照抄</strong>（私人书信不用这句）</td>
+</tr>
+<tr>
+<td>三段</td>
+<td>I am looking forward to hearing from you at your earliest convenience.</td>
+<td>原句照抄</td>
+</tr>
+<tr>
+<td>落款</td>
+<td>Yours sincerely, &#x2F; Li Ming</td>
+<td>原样</td>
+</tr>
+</tbody></table>
+<h3 id="中文对照"><a href="#中文对照" class="headerlink" title="中文对照"></a>中文对照</h3><blockquote>
+<p>尊敬的校长：</p>
+<p>作为机械工程专业的本科生，我写这封信是为了就如何改善图书馆服务提出一些建议。</p>
+<p>首先，我认为图书馆应当延长开馆时间，尤其是在考试周，这样学生就能在夜里学到很晚。其次，应当多采购几本最热门教材的复本，让每个人都有机会借到一本。最后，窗边的座位可以重新排布，以便更好地利用自然光。</p>
+<p>如果您能及时关注这封信，我将不胜感激。期待在您方便时尽早收到您的回复。</p>
+<p>你真诚的，<br>Li Ming</p>
+</blockquote>
+<hr>
+<h2 id="十、范文：私人书信（2023-英语二-·-给朋友-David-回信）"><a href="#十、范文：私人书信（2023-英语二-·-给朋友-David-回信）" class="headerlink" title="十、范文：私人书信（2023 英语二 · 给朋友 David 回信）"></a>十、范文：私人书信（2023 英语二 · 给朋友 David 回信）</h2><blockquote>
+<p>真题要求给建议 + 说明理由，正好对私人书信那条线。三个逻辑词各写一句，100 词就够了。</p>
+</blockquote>
+<h3 id="真题"><a href="#真题" class="headerlink" title="真题"></a>真题</h3><blockquote>
+<p><strong>Directions:</strong> An art exhibition and a robot show are to be held on Sunday, and your friend David asks you which one he should go to. Write him an email to 1) make a suggestion, and 2) give your reason(s). Write your answer in about 100 words on the ANSWER SHEET. Do not use your own name in your email, use “Li Ming” instead. (10 points)</p>
+</blockquote>
+<h3 id="范文（约-110-词）"><a href="#范文（约-110-词）" class="headerlink" title="范文（约 110 词）"></a>范文（约 110 词）</h3><blockquote>
+<p>Dear David,</p>
+<p>&nbsp;&nbsp;<strong>I hope this letter finds you well and in good spirits. How is everything going on your end?</strong> You asked me which one to go to on Sunday, and <strong>I am writing to</strong> give you my advice. I think you should go to the art exhibition.</p>
+<p>&nbsp;&nbsp;<strong>To begin with,</strong> the art exhibition is quiet and relaxing, <strong>so that</strong> you can have a good rest after a busy week. <strong>What is more,</strong> you can see many beautiful pictures there, and they may give you new ideas. <strong>Last but not least,</strong> the robot show will be very crowded, and you may not enjoy it.</p>
+<p>&nbsp;&nbsp;<strong>I hope the above suggestions prove helpful to you. Do take good care of yourself, and I look forward to hearing from you soon.</strong></p>
+<p>Yours sincerely,<br>Li Ming</p>
+</blockquote>
+<h3 id="逐段对照模板-1"><a href="#逐段对照模板-1" class="headerlink" title="逐段对照模板"></a>逐段对照模板</h3><table>
+<thead>
+<tr>
+<th>段</th>
+<th>模板原句</th>
+<th>本文怎么填</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>称呼</td>
+<td>Dear xxx, &#x2F; 不知名称写 Dear Sir or Madam,</td>
+<td><code>David</code> 是朋友，直接写 <code>Dear David,</code>（朋友间不用 Sir or Madam）</td>
+</tr>
+<tr>
+<td>首段</td>
+<td>I hope this letter finds you well and in good spirits. How is everything going on your end?</td>
+<td>私人书信万能问候句，<strong>原句照抄</strong></td>
+</tr>
+<tr>
+<td>首段</td>
+<td>I am writing to + 目的</td>
+<td>目的 &#x3D; 给建议（回复他问的”去哪个”）</td>
+</tr>
+<tr>
+<td>二段</td>
+<td>三个逻辑词分三步：To begin with &#x2F; What is more &#x2F; Last but not least</td>
+<td>三步分别写：轻松、有启发、另一个太挤</td>
+</tr>
+<tr>
+<td>二段</td>
+<td>What is more, xxx, so that…</td>
+<td><code>so that</code> 后面接”结果”，用来讲好处</td>
+</tr>
+<tr>
+<td>三段</td>
+<td>I hope the above suggestions prove helpful to you.</td>
+<td>题目要求给建议 → 用 <code>suggestions</code> 这一版</td>
+</tr>
+<tr>
+<td>三段</td>
+<td>Do take good care of yourself, and I look forward to hearing from you soon.</td>
+<td>私人书信祝福语，<strong>原句照抄</strong></td>
+</tr>
+<tr>
+<td>落款</td>
+<td>Yours sincerely, &#x2F; Li Ming</td>
+<td>原样</td>
+</tr>
+</tbody></table>
+<h3 id="中文对照-1"><a href="#中文对照-1" class="headerlink" title="中文对照"></a>中文对照</h3><blockquote>
+<p>亲爱的 David：</p>
+<p>希望收到这封信时你一切安好、精神不错。你那边一切都好吗？你问我周日该去哪一个，我写这封信是想给你一点建议。我觉得你应该去看艺术展。</p>
+<p>首先，艺术展安静又让人放松，这样你忙碌一周之后可以好好休息一下。其次，你可以在那儿看到很多漂亮的画，它们也许会给你新的想法。最后，机器人展会很挤，你可能玩得不开心。</p>
+<p>希望以上建议对你有帮助。一定要照顾好自己，期待很快收到你的回信。</p>
+<p>你真诚的，<br>Li Ming</p>
+</blockquote>
+<hr>
+<h2 id="十一、原-PDF-逐页"><a href="#十一、原-PDF-逐页" class="headerlink" title="十一、原 PDF 逐页"></a>十一、原 PDF 逐页</h2><p>模板原稿是印刷体英文 + 手写批注，下面是原页扫描，用来核对手写标注的位置：</p>
+<p><img src="/img/zuowen/small-p1.webp" alt="第1页-封面" loading='lazy'></p>
+<p><img src="/img/zuowen/small-p2.webp" alt="第2页-格式与首段" loading='lazy'></p>
+<p><img src="/img/zuowen/small-p3.webp" alt="第3页-逻辑词" loading='lazy'></p>
+<p><img src="/img/zuowen/small-p4.webp" alt="第4页-二三段模板" loading='lazy'></p>
+<p><img src="/img/zuowen/small-p5.webp" alt="第5页-私人书信" loading='lazy'></p>
+<p><img src="/img/zuowen/small-p6.webp" alt="第6页-第三段" loading='lazy'></p>
+</article><div class="post-copyright"><div class="post-copyright__author"><span class="post-copyright-meta"><i class="fas fa-circle-user fa-fw"></i>文章作者: </span><span class="post-copyright-info"><a href="https://donis2.github.io">柳溪斋主</a></span></div><div class="post-copyright__type"><span class="post-copyright-meta"><i class="fas fa-square-arrow-up-right fa-fw"></i>文章链接: </span><span class="post-copyright-info"><a href="https://donis2.github.io/posts/23">https://donis2.github.io/posts/23</a></span></div><div class="post-copyright__notice"><span class="post-copyright-meta"><i class="fas fa-circle-exclamation fa-fw"></i>版权声明: </span><span class="post-copyright-info">本博客所有文章除特别声明外，均采用 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank">CC BY-NC-SA 4.0</a> 许可协议。转载请注明来源 <a href="https://donis2.github.io" target="_blank">柳溪斋</a>！</span></div></div><div class="tag_share"><div class="post-meta__tag-list"><a class="post-meta__tags" href="/articles/tags/%E8%83%8C%E8%AF%B5/">背诵</a><a class="post-meta__tags" href="/articles/tags/%E6%A8%A1%E6%9D%BF/">模板</a></div><div class="post-share"><div class="social-share" data-image="/img/default-top.webp" data-sites="facebook,twitter,wechat,weibo,qq"></div><link rel="stylesheet" href="https://fastly.jsdelivr.net/npm/butterfly-extsrc@1.1.6/sharejs/dist/css/share.min.css" media="print" onload="this.media='all'"><script src="https://fastly.jsdelivr.net/npm/butterfly-extsrc@1.1.6/sharejs/dist/js/social-share.min.js" defer></script></div></div><nav class="pagination-post" id="pagination"><a class="pagination-related full-width" href="/posts/22" title="考研英语大作文 · 图画图表三段式模板（附 2023 真题范文）"><img class="cover" src="/img/default-top.webp" onerror="onerror=null;src='/img/404.jpg'" alt="cover of next post" loading='lazy'><div class="info text-right"><div class="info-1"><div class="info-item-1">下一篇</div><div class="info-item-2">考研英语大作文 · 图画图表三段式模板（附 2023 真题范文）</div></div><div class="info-2"><div class="info-item-1">大作文（图画 &#x2F; 图表作文）的分数几乎全在前两句和最后一句：第一段怎么描述、第二段怎么讲原因、第三段怎么收。这份模板把每一句都写死，考试时只换中间的名词。 下面按「逐段句子 → 背诵版 → 2023 真题范文 → 原 PDF 逐页」排。范文用 2023 英语二真题（健康素养折线图）实测了一遍，用词刻意压在初中水平，看的就是骨架怎么套。   三段式图画作文模板。原 PDF 共 3 页，第 1 页为封面，正文见第 2–3 页。   一、三段结构总览   段落 任务    第一段 图片描述 + 中心总结   第二段 总起（原因 → 另一个原因；因 → 例子；若不这样做的后果 &#x2F; 若这样做的后果）   第三段 总结 + 措施 + 呼吁    第二段的展开逻辑：总起句 → 原因分析 → 另一个促成因素（或举例、名人名言）→ 后果推演。   二、第一段：描述 + 中心总结图画描述   句式 中文    What is clearly shown in the cartoon is that… 图画描述 —— 漫画清楚展示的是……   As is vividly depic...</div></div></div></a></nav><div class="relatedPosts"><div class="headline"><i class="fas fa-thumbs-up fa-fw"></i><span>相关推荐</span></div><div class="relatedPosts-list"><a class="pagination-related" href="/posts/22" title="考研英语大作文 · 图画图表三段式模板（附 2023 真题范文）"><img class="cover" src="/img/default-top.webp" alt="cover" loading='lazy'><div class="info text-center"><div class="info-1"><div class="info-item-1"><i class="far fa-calendar-alt fa-fw"></i> 2026-12-05</div><div class="info-item-2">考研英语大作文 · 图画图表三段式模板（附 2023 真题范文）</div></div><div class="info-2"><div class="info-item-1">大作文（图画 &#x2F; 图表作文）的分数几乎全在前两句和最后一句：第一段怎么描述、第二段怎么讲原因、第三段怎么收。这份模板把每一句都写死，考试时只换中间的名词。 下面按「逐段句子 → 背诵版 → 2023 真题范文 → 原 PDF 逐页」排。范文用 2023 英语二真题（健康素养折线图）实测了一遍，用词刻意压在初中水平，看的就是骨架怎么套。   三段式图画作文模板。原 PDF 共 3 页，第 1 页为封面，正文见第 2–3 页。   一、三段结构总览   段落 任务    第一段 图片描述 + 中心总结   第二段 总起（原因 → 另一个原因；因 → 例子；若不这样做的后果 &#x2F; 若这样做的后果）   第三段 总结 + 措施 + 呼吁    第二段的展开逻辑：总起句 → 原因分析 → 另一个促成因素（或举例、名人名言）→ 后果推演。   二、第一段：描述 + 中心总结图画描述   句式 中文    What is clearly shown in the cartoon is that… 图画描述 —— 漫画清楚展示的是……   As is vividly depic...</div></div></div></a><a class="pagination-related" href="/posts/4" title="考研英语小作文「只背 9 句，速成 82%」体系"><img class="cover" src="/img/default-top.webp" alt="cover" loading='lazy'><div class="info text-center"><div class="info-1"><div class="info-item-1"><i class="far fa-calendar-alt fa-fw"></i> 2026-11-28</div><div class="info-item-2">考研英语小作文「只背 9 句，速成 82%」体系</div></div><div class="info-2"><div class="info-item-1"> UP：八哥smilebar　系列共三集第1集 活动3句（19m09s）· 第2集 万能建议3句（12m15s）· 第3集 事物优点3句（11m20s）讲义领取：公众号【八哥smile】回复关键词「小作文」（评论区同学给的路径，视频里只提”主页&#x2F;小程序”）   0 · 82% 是怎么算出来的2010–2026 共 17 年，英语一 17 篇 + 英语二 17 篇 &#x3D; 34 篇小作文。    模板 覆盖年数 占比    活动三句 14 年 43%   建议三句 9 年 28%（官方口播口径，与”28&#x2F;34”算法略有出入）   事物优点三句 5 年 —   合计 28 年 28 ÷ 34 ≈ 82%   剩下 18% 要再背 10 句，UP 说放在系列最后一集讲。 分数预期（小作文满分 10 分）：字体没问题、语法错误控制得住 → 8 分；字体一般 → 7 分；字体差或错误多 → 6 分。零基础冲 40~50 分，这个分数够用。 放弃阅读的分数账（UP 用来劝你别轻视作文）：完形全蒙 A 3 分（会红花词 4 分）+ 新题型全蒙 2 分 + 翻译写满 3...</div></div></div></a><a class="pagination-related" href="/posts/11" title="空卡「政治大题一张纸」背诵讲义"><img class="cover" src="/img/default-top.webp" alt="cover" loading='lazy'><div class="info text-center"><div class="info-1"><div class="info-item-1"><i class="far fa-calendar-alt fa-fw"></i> 2026-11-27</div><div class="info-item-2">空卡「政治大题一张纸」背诵讲义</div></div><div class="info-2"><div class="info-item-1"> 来源：B站 @空卡空卡空空卡 《政治最后一张纸！背不完的人有救了！【期末｜空卡大题一张纸】》视频 17m54s，播放 29.4 万。UP 主为马理论博士生，自称 400+ 分上岸。本文件按画面原文整理（OCR 逐帧核对），并把老师口播的「哪句对哪题」的匹配规则补在每块后面。  这张纸是什么、怎么用 五道大题各一块模板，全部加起来「真的只有一张纸」，目标是写满、不空题，不是押中题。 核心用法：先判块，再搬答案。 马原分不清原理没关系，只要判断出是「唯物辩证法 &#x2F; 认识论 &#x2F; 唯物史观」哪一块，就把那一整块搬上去，「反正多写起来不扣分」。 思修、新思想、史纲、当代同理：认出话题关键词 → 套对应模板 → 抄两句材料。   老师反复强调的三件事：①模板是保底，不是高分；②肖四该背还得背（思修 1-1、2-1，史纲建议直接背肖四）；③这张纸的价值在「没背完也能写出东西」。   一、马原大题（第 34 题）判块只有三种：唯物辩证法 &#x2F; 认识论 &#x2F; 唯物史观。判出来就整块搬。                                    1....</div></div></div></a><a class="pagination-related" href="/posts/14" title="考研政治大题「水字数」与「抄材料」全攻略"><img class="cover" src="/img/default-top.webp" alt="cover" loading='lazy'><div class="info text-center"><div class="info-1"><div class="info-item-1"><i class="far fa-calendar-alt fa-fw"></i> 2026-11-17</div><div class="info-item-2">考研政治大题「水字数」与「抄材料」全攻略</div></div><div class="info-2"><div class="info-item-1">答题规范基本是三段式答题，第一段，点明原理，第二段，展开论述，定义性质关系等等等，第三段结合材料说要怎么做(方法论)。 抄材料不要大段抄(扣分)，要穿插着抄然后修改材料句子用自己的话表述之类的（降低查重一样） 水字数题中出现两个概念或者两个事物这种首先看如果题目里面出现两个东西A和B，看见有两个东西或者两个概念，就从下面六个方向写，去水。 这个可以在马原里面用，思修也可以。只要题干出现了两个东西，就去用下面的车轱辘话套用。  举例：我和水两个事物。从这六点怎么写。 区别：我和水是不一样的，我是我，水是水。联系：联系是普遍存在的，所以我和水是有联系的，我要喝水，水需要我烧开从而实现自身价值。分割：我和水是不能分割的，我不能离开水，水也不能离开我，没有离开水的我，也没有离开我的水，我们既不能没有水喝，也不能没有	喝水的人。(车轱辘话)发展：我离不开水，我们要用发展的眼光去看待水。喝水，是一个漫长的过程，发展是螺旋式上升，波浪式前进一个过程。不能：(就是你反过来说就是我们要干嘛)我们不能把人和水分开看，反对教条主义和经验主义。既要反对喝水过量，把握适度的原则，	又要注意矛盾的特殊性，不...</div></div></div></a><a class="pagination-related" href="/posts/21" title="考研英语 · 常用固定搭配（按功能分类）"><img class="cover" src="/img/default-top.webp" alt="cover" loading='lazy'><div class="info text-center"><div class="info-1"><div class="info-item-1"><i class="far fa-calendar-alt fa-fw"></i> 2026-11-09</div><div class="info-item-2">考研英语 · 常用固定搭配（按功能分类）</div></div><div class="info-2"><div class="info-item-1">介词短语和动词短语最难的地方不是记不住，是想不起来用。按字母背，考场上脑子里检索不到；按「这个短语在句子里干什么活」分类，写作时先想「我这里要举例」，答案就自己冒出来了。 这份整理按功能分四大块：介词副词搭配、作文功能句、动词短语、名词形容词搭配，每条后面那个括号里是能直接抄进作文的例句。 一、常用介词与副词固定搭配（阅读 &#x2F; 完形高频）1. 表「强调 &#x2F; 总结」   短语 释义 例句    above all 首先；尤其是 常用于段落开头，强调重点   after all 毕竟，终究 表让步或补充说明   in conclusion 总之 作文结尾总结   to sum up 总而言之 作文 &#x2F; 阅读主旨题定位词   all in all 总的来说 口语化，适用于小作文   2. 表「时间 &#x2F; 顺序」   短语 释义 例句    ahead of time 提前；提早 —   at first 起先，首先；最初 阅读段落逻辑词   at first sight 乍一看；初看之下 描述观点初始印象   at intervals 不时；每隔…...</div></div></div></a><a class="pagination-related" href="/posts/17" title="考研英语 · 介词固定搭配 159 条"><img class="cover" src="/img/default-top.webp" alt="cover" loading='lazy'><div class="info text-center"><div class="info-1"><div class="info-item-1"><i class="far fa-calendar-alt fa-fw"></i> 2026-11-09</div><div class="info-item-2">考研英语 · 介词固定搭配 159 条</div></div><div class="info-2"><div class="info-item-1">这 159 个短语是阅读和完形里反复出现的「介词 + 名词」骨架。它们不长，但是出现频率高到几乎每篇阅读都会撞上——尤其是 in terms of、at the expense of、by no means 这一类。 按首字母排序，方便考场前扫一遍。中文释义里用「；」分隔的，表示同一个短语在不同语境下的两个意思。    # 短语 释义    1 above all 首先；尤其是   2 after all 毕竟，终究   3 ahead of 在…………之前   4 ahead of time 提前；提早   5 all at once 突然；同时，一起   6 all but 几乎，差不多   7 all of a sudden 突然地   8 allover 到处；全部结束   9 all over again 再一次，重新   10 all the same 仍然，照样地   11 all the time 一直，始终   12 and so on&#x2F;forth 诸如此类   13 anything but 根本不，决不   14 apart from 远离，除……...</div></div></div></a></div></div><hr class="custom-hr"/><div id="post-comment"><div class="comment-head"><div class="comment-headline"><i class="fas fa-comments fa-fw"></i><span> 评论</span></div></div><div class="comment-wrap"><div><div id="waline-wrap"></div></div></div></div></div><div class="aside-content" id="aside-content"><div class="card-widget card-info text-center"><div class="avatar-img"><img src="/img/avatar.webp" onerror="this.onerror=null;this.src='/img/friend_404.gif'" alt="avatar" loading='lazy'/></div><div class="author-info-name">柳溪斋主</div><div class="author-info-description">一个宝藏屌丝</div><div class="site-data"><a href="/articles/archives/"><div class="headline">文章</div><div class="length-num">20</div></a><a href="/articles/tags/"><div class="headline">标签</div><div class="length-num">5</div></a><a href="/articles/categories/"><div class="headline">分类</div><div class="length-num">13</div></a></div><a id="card-info-btn" target="_blank" rel="noopener" href="https://github.com/Donis2"><i class="fab fa-github"></i><span>Follow Me</span></a><div class="card-info-social-icons"><a class="social-icon" href="https://github.com/Donis2" target="_blank" title="Github"><i class="fab fa-github" style="color: “#24292e”;"></i></a><a class="social-icon" href="mailto:liuxizhaizhu@gmail.com" target="_blank" title="电子邮件"><i class="fas fa-envelope" style="color: “#4a7dbe”;"></i></a></div></div><div class="card-widget card-announcement"><div class="item-headline"><i class="fas fa-bullhorn fa-shake"></i><span>公告</span></div><div class="announcement_content">This is my Blog</div></div><div class="sticky_layout"><div class="card-widget" id="card-toc"><div class="item-headline"><i class="fas fa-stream"></i><span>目录</span><span class="toc-percentage"></span></div><div class="toc-content"><ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%B8%80%E3%80%81%E5%85%AC%E5%8A%A1%E4%B9%A6%E4%BF%A1%E6%A0%BC%E5%BC%8F"><span class="toc-number">1.</span> <span class="toc-text">一、公务书信格式</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%BA%8C%E3%80%81%E9%A6%96%E6%AE%B5%EF%BC%9A%E8%A1%A8%E6%98%8E%E8%BA%AB%E4%BB%BD-%E5%86%99%E4%BF%A1%E7%9B%AE%E7%9A%84"><span class="toc-number">2.</span> <span class="toc-text">二、首段：表明身份 + 写信目的</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%8F%A5%E5%BC%8F%E2%91%A0%EF%BC%9A%E8%A1%A8%E6%98%8E%E8%BA%AB%E4%BB%BD"><span class="toc-number">2.1.</span> <span class="toc-text">句式①：表明身份</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%8F%A5%E5%BC%8F%E2%91%A1%EF%BC%9A%E8%AF%B4%E6%98%8E%E7%9B%AE%E7%9A%84"><span class="toc-number">2.2.</span> <span class="toc-text">句式②：说明目的</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%B8%89%E3%80%81%E7%AC%AC%E4%BA%8C%E6%AE%B5%EF%BC%9A%E4%B8%89%E4%B8%AA%E9%80%BB%E8%BE%91%E8%AF%8D%E5%88%86%E4%B8%89%E6%AD%A5"><span class="toc-number">3.</span> <span class="toc-text">三、第二段：三个逻辑词分三步</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E9%A6%96%E5%85%88"><span class="toc-number">3.1.</span> <span class="toc-text">首先</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%85%B6%E6%AC%A1-%E6%AD%A4%E5%A4%96"><span class="toc-number">3.2.</span> <span class="toc-text">其次 &#x2F; 此外</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%9C%80%E5%90%8E"><span class="toc-number">3.3.</span> <span class="toc-text">最后</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E8%A1%A5%E5%85%85%E8%BF%9E%E6%8E%A5%E8%AF%8D%EF%BC%88%E6%8C%89%E5%8A%9F%E8%83%BD%E5%88%86%E7%B1%BB%EF%BC%89"><span class="toc-number">3.4.</span> <span class="toc-text">补充连接词（按功能分类）</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%9B%9B%E3%80%81%E7%AC%AC%E4%BA%8C%E6%AE%B5%E6%A8%A1%E6%9D%BF%EF%BC%88%E4%B8%8A%E9%9D%A2%E8%AF%AD%E5%8F%A5%E6%94%B6%E9%9B%86%EF%BC%89"><span class="toc-number">4.</span> <span class="toc-text">四、第二段模板（上面语句收集）</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%BA%94%E3%80%81%E7%AC%AC%E4%B8%89%E6%AE%B5%EF%BC%9A%E7%BB%93%E5%B0%BE"><span class="toc-number">5.</span> <span class="toc-text">五、第三段：结尾</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%9C%9F%E5%BE%85%E5%9B%9E%E5%A4%8D%EF%BC%88%E5%85%AC%E5%8A%A1%E4%B9%A6%E4%BF%A1%E9%80%9A%E7%94%A8%EF%BC%89"><span class="toc-number">5.1.</span> <span class="toc-text">期待回复（公务书信通用）</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%88%AB%E4%BA%BA%E9%82%80%E8%AF%B7%E4%BD%A0%E6%97%B6%E7%9A%84%E5%9B%9E%E4%BF%A1"><span class="toc-number">5.2.</span> <span class="toc-text">别人邀请你时的回信</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E8%90%BD%E6%AC%BE"><span class="toc-number">5.3.</span> <span class="toc-text">落款</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%85%AD%E3%80%81%E7%A7%81%E4%BA%BA%E4%B9%A6%E4%BF%A1"><span class="toc-number">6.</span> <span class="toc-text">六、私人书信</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%A0%BC%E5%BC%8F"><span class="toc-number">6.1.</span> <span class="toc-text">格式</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E9%A6%96%E6%AE%B5%EF%BC%9A%E9%97%AE%E5%80%99%E8%AF%AD-%E7%9B%AE%E7%9A%84"><span class="toc-number">6.2.</span> <span class="toc-text">首段：问候语 + 目的</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%AC%AC%E4%B8%89%E6%AE%B5%EF%BC%9A%E6%80%BB%E7%BB%93%E8%A6%81%E6%B1%82%E6%88%96%E5%86%99%E4%BD%9C%E7%9B%AE%E7%9A%84-%E7%A5%9D%E7%A6%8F%E8%AF%AD"><span class="toc-number">6.3.</span> <span class="toc-text">第三段：总结要求或写作目的 + 祝福语</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%B8%83%E3%80%81%E8%83%8C%E8%AF%B5%E7%89%88%EF%BC%88%E5%85%AC%E5%8A%A1%E4%B9%A6%E4%BF%A1%EF%BC%89"><span class="toc-number">7.</span> <span class="toc-text">七、背诵版（公务书信）</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%85%AB%E3%80%81%E8%83%8C%E8%AF%B5%E7%89%88%EF%BC%88%E7%A7%81%E4%BA%BA%E4%B9%A6%E4%BF%A1%EF%BC%89"><span class="toc-number">8.</span> <span class="toc-text">八、背诵版（私人书信）</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%B9%9D%E3%80%81%E8%8C%83%E6%96%87%EF%BC%9A%E5%85%AC%E5%8A%A1%E4%B9%A6%E4%BF%A1%EF%BC%88%E7%BB%99%E6%A0%A1%E9%95%BF%E5%86%99%E4%BF%A1%E6%8F%90%E5%BB%BA%E8%AE%AE%EF%BC%89"><span class="toc-number">9.</span> <span class="toc-text">九、范文：公务书信（给校长写信提建议）</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%9C%9F%E9%A2%98%EF%BC%88%E8%87%AA%E6%8B%9F%EF%BC%89"><span class="toc-number">9.1.</span> <span class="toc-text">真题（自拟）</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E8%8C%83%E6%96%87%EF%BC%88%E7%BA%A6-105-%E8%AF%8D%EF%BC%89"><span class="toc-number">9.2.</span> <span class="toc-text">范文（约 105 词）</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E9%80%90%E6%AE%B5%E5%AF%B9%E7%85%A7%E6%A8%A1%E6%9D%BF"><span class="toc-number">9.3.</span> <span class="toc-text">逐段对照模板</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%B8%AD%E6%96%87%E5%AF%B9%E7%85%A7"><span class="toc-number">9.4.</span> <span class="toc-text">中文对照</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%8D%81%E3%80%81%E8%8C%83%E6%96%87%EF%BC%9A%E7%A7%81%E4%BA%BA%E4%B9%A6%E4%BF%A1%EF%BC%882023-%E8%8B%B1%E8%AF%AD%E4%BA%8C-%C2%B7-%E7%BB%99%E6%9C%8B%E5%8F%8B-David-%E5%9B%9E%E4%BF%A1%EF%BC%89"><span class="toc-number">10.</span> <span class="toc-text">十、范文：私人书信（2023 英语二 · 给朋友 David 回信）</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%9C%9F%E9%A2%98"><span class="toc-number">10.1.</span> <span class="toc-text">真题</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E8%8C%83%E6%96%87%EF%BC%88%E7%BA%A6-110-%E8%AF%8D%EF%BC%89"><span class="toc-number">10.2.</span> <span class="toc-text">范文（约 110 词）</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E9%80%90%E6%AE%B5%E5%AF%B9%E7%85%A7%E6%A8%A1%E6%9D%BF-1"><span class="toc-number">10.3.</span> <span class="toc-text">逐段对照模板</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%B8%AD%E6%96%87%E5%AF%B9%E7%85%A7-1"><span class="toc-number">10.4.</span> <span class="toc-text">中文对照</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%8D%81%E4%B8%80%E3%80%81%E5%8E%9F-PDF-%E9%80%90%E9%A1%B5"><span class="toc-number">11.</span> <span class="toc-text">十一、原 PDF 逐页</span></a></li></ol></div></div><div class="card-widget card-recent-post"><div class="item-headline"><i class="fas fa-history"></i><span>最新文章</span></div><div class="aside-list"><div class="aside-list-item"><a class="thumbnail" href="/posts/23" title="考研英语小作文 · 书信模板（公务 + 私人，附两篇范文）"><img src="/img/default-top.webp" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="考研英语小作文 · 书信模板（公务 + 私人，附两篇范文）" loading='lazy'/></a><div class="content"><a class="title" href="/posts/23" title="考研英语小作文 · 书信模板（公务 + 私人，附两篇范文）">考研英语小作文 · 书信模板（公务 + 私人，附两篇范文）</a><time datetime="2026-12-05T14:31:00.000Z" title="发表于 2026-12-05 22:31:00">2026-12-05</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/posts/22" title="考研英语大作文 · 图画图表三段式模板（附 2023 真题范文）"><img src="/img/default-top.webp" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="考研英语大作文 · 图画图表三段式模板（附 2023 真题范文）" loading='lazy'/></a><div class="content"><a class="title" href="/posts/22" title="考研英语大作文 · 图画图表三段式模板（附 2023 真题范文）">考研英语大作文 · 图画图表三段式模板（附 2023 真题范文）</a><time datetime="2026-12-05T14:30:00.000Z" title="发表于 2026-12-05 22:30:00">2026-12-05</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/posts/15" title="颉斌斌考研阅读方法论全解 · 理论篇 + 应用篇 + 做题步骤"><img src="/img/default-top.webp" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="颉斌斌考研阅读方法论全解 · 理论篇 + 应用篇 + 做题步骤" loading='lazy'/></a><div class="content"><a class="title" href="/posts/15" title="颉斌斌考研阅读方法论全解 · 理论篇 + 应用篇 + 做题步骤">颉斌斌考研阅读方法论全解 · 理论篇 + 应用篇 + 做题步骤</a><time datetime="2026-12-01T14:19:45.000Z" title="发表于 2026-12-01 22:19:45">2026-12-01</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/posts/5" title="考研英语大作文 · 图表数据描述词总结"><img src="/img/default-top.webp" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="考研英语大作文 · 图表数据描述词总结" loading='lazy'/></a><div class="content"><a class="title" href="/posts/5" title="考研英语大作文 · 图表数据描述词总结">考研英语大作文 · 图表数据描述词总结</a><time datetime="2026-12-01T09:46:02.000Z" title="发表于 2026-12-01 17:46:02">2026-12-01</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/posts/6" title="考研完形「保命 4 分」红花词 / 绿叶词"><img src="/img/default-top.webp" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="考研完形「保命 4 分」红花词 / 绿叶词" loading='lazy'/></a><div class="content"><a class="title" href="/posts/6" title="考研完形「保命 4 分」红花词 / 绿叶词">考研完形「保命 4 分」红花词 / 绿叶词</a><time datetime="2026-12-01T03:16:47.000Z" title="发表于 2026-12-01 11:16:47">2026-12-01</time></div></div></div></div></div></div></main><footer id="footer" style="background: transparent;"><div class="footer-other"><div class="footer-copyright"><span class="copyright">&copy;&nbsp;2024 - 2026 By 柳溪斋主</span><span class="framework-info"><span>框架 </span><a target="_blank" rel="noopener" href="https://hexo.io">Hexo 8.1.2</a><span class="footer-separator">|</span><span>主题 </span><a target="_blank" rel="noopener" href="https://github.com/jerryc127/hexo-theme-butterfly">Butterfly 5.7.3</a></span></div><div class="footer_custom_text">Hi, welcome to <a href="https://donis2.github.io/">柳溪斋</a>!</div></div></footer></div><div id="rightside"><div id="rightside-config-hide"><button id="readmode" type="button" title="阅读模式"><i class="fas fa-book-open"></i></button><button id="darkmode" type="button" title="日间和夜间模式切换"><i class="fas fa-adjust"></i></button><button id="hide-aside-btn" type="button" title="单栏和双栏切换"><i class="fas fa-arrows-alt-h"></i></button></div><div id="rightside-config-show"><button id="rightside-config" type="button" title="设置"><i class="fas fa-cog fa-spin"></i></button><button class="close" id="mobile-toc-button" type="button" title="目录"><i class="fas fa-list-ul"></i></button><button id="chat-btn" type="button" title="聊天" style="display:none"><i class="fas fa-message"></i></button><a id="to_comment" href="#post-comment" title="前往评论"><i class="fas fa-comments"></i></a><button id="go-up" type="button" title="回到顶部"><span class="scroll-percent"></span><i class="fas fa-arrow-up"></i></button></div></div><div><script src="/js/utils.js"></script><script src="/js/main.js"></script><script src="https://fastly.jsdelivr.net/npm/@fancyapps/ui@6.1.15/dist/fancybox/fancybox.umd.min.js"></script><script src="https://fastly.jsdelivr.net/npm/instant.page@5.2.0/instantpage.min.js" type="module"></script><script src="https://fastly.jsdelivr.net/npm/node-snackbar@0.1.16/dist/snackbar.min.js"></script><div class="js-pjax"><script>(() => {
+  const parseViewBox = viewBox => {
+    if (!viewBox) return null
+    const parts = viewBox.trim().split(/[\s,]+/).map(n => Number(n))
+    if (parts.length !== 4 || parts.some(n => Number.isNaN(n))) return null
+    return parts
+  }
+
+  const getSvgViewBox = svg => {
+    const attr = parseViewBox(svg.getAttribute('viewBox'))
+    if (attr) return attr
+
+    // Fallback: use bbox to build a viewBox
+    try {
+      const bbox = svg.getBBox()
+      if (bbox && bbox.width && bbox.height) return [bbox.x, bbox.y, bbox.width, bbox.height]
+    } catch (e) {
+      // getBBox may fail on some edge cases; ignore
+    }
+
+    const w = Number(svg.getAttribute('width')) || 0
+    const h = Number(svg.getAttribute('height')) || 0
+    if (w > 0 && h > 0) return [0, 0, w, h]
+    return [0, 0, 100, 100]
+  }
+
+  const setSvgViewBox = (svg, vb) => {
+    svg.setAttribute('viewBox', `${vb[0]} ${vb[1]} ${vb[2]} ${vb[3]}`)
+  }
+
+  const clamp = (v, min, max) => Math.max(min, Math.min(max, v))
+
+  const openSvgInNewTab = ({ source, initViewBox }) => {
+    const getClonedSvg = () => {
+      if (typeof source === 'string') {
+        const template = document.createElement('template')
+        template.innerHTML = source.trim()
+        const svg = template.content.querySelector('svg')
+        return svg ? svg.cloneNode(true) : null
+      }
+      if (source && typeof source.cloneNode === 'function') {
+        return source.cloneNode(true)
+      }
+      return null
+    }
+
+    const clone = getClonedSvg()
+    if (!clone) return
+    if (initViewBox && initViewBox.length === 4) {
+      clone.setAttribute('viewBox', initViewBox.join(' '))
+    }
+    if (!clone.getAttribute('xmlns')) clone.setAttribute('xmlns', 'http://www.w3.org/2000/svg')
+    if (!clone.getAttribute('xmlns:xlink') && clone.innerHTML.includes('xlink:')) {
+      clone.setAttribute('xmlns:xlink', 'http://www.w3.org/1999/xlink')
+    }
+    // inject background to match current theme
+    const isDark = document.documentElement.getAttribute('data-theme') === 'dark'
+    const bg = getComputedStyle(document.body).backgroundColor || (isDark ? '#1e1e1e' : '#ffffff')
+    if (!clone.style.background) clone.style.background = bg
+
+    const serializer = new XMLSerializer()
+    const svgSource = serializer.serializeToString(clone)
+    const htmlSource = `<!doctype html><html><head><meta charset="utf-8" />
+      <style>
+        html, body { width: 100%; height: 100%; margin: 0; display: flex; align-items: center; justify-content: center; background: ${bg}; }
+        svg { max-width: 100%; max-height: 100%; height: auto; width: auto; }
+      </style>
+      </head><body>${svgSource}<\/body><\/html>`
+    const blob = new Blob([htmlSource], { type: 'text/html;charset=utf-8' })
+    const url = URL.createObjectURL(blob)
+    window.open(url, '_blank', 'noopener')
+
+    setTimeout(() => URL.revokeObjectURL(url), 5000)
+  }
+
+  const attachMermaidViewerButton = wrap => {
+    let btn = wrap.querySelector('.mermaid-open-btn')
+    if (!btn) {
+      btn = document.createElement('button')
+      btn.type = 'button'
+      btn.className = 'mermaid-open-btn'
+      wrap.appendChild(btn)
+    }
+
+    btn.innerHTML = '<i class="fa fa-search fa-fw" aria-hidden="true"></i>'
+
+    if (!btn.__mermaidViewerBound) {
+      btn.addEventListener('click', e => {
+        e.preventDefault()
+        e.stopPropagation()
+        const svg = wrap.__mermaidOriginalSvg || wrap.querySelector('svg')
+        if (!svg) return
+        const initViewBox = wrap.__mermaidInitViewBox
+        openSvgInNewTab({ source: svg, initViewBox })
+      })
+      btn.__mermaidViewerBound = true
+    }
+  }
+
+  // Zoom around a point (px, py) in the SVG viewport (in viewBox coordinates)
+  const zoomAtPoint = (vb, factor, px, py) => {
+    const w = vb[2] * factor
+    const h = vb[3] * factor
+    const nx = px - (px - vb[0]) * factor
+    const ny = py - (py - vb[1]) * factor
+    return [nx, ny, w, h]
+  }
+
+  const initMermaidGestures = wrap => {
+    // Clean up previous event listeners and pending frames
+    if (wrap.__mermaidAbortController) {
+      wrap.__mermaidAbortController.abort()
+      if (wrap.__mermaidRafId) cancelAnimationFrame(wrap.__mermaidRafId)
+    }
+    const ac = new AbortController()
+    wrap.__mermaidAbortController = ac
+    const svg = wrap.querySelector('svg')
+    if (!svg) return
+
+    // Ensure viewBox exists so gestures always work
+    const initVb = getSvgViewBox(svg)
+    wrap.__mermaidInitViewBox = initVb
+    wrap.__mermaidCurViewBox = initVb.slice()
+    setSvgViewBox(svg, initVb)
+    // Disable default gestures to prevent scroll chaining and pinch-zoom penetration in Chrome
+    svg.style.touchAction = 'none'
+
+    // Cache BoundingClientRect, throttled on scroll to reduce reflow
+    let cachedRect = svg.getBoundingClientRect()
+    let rectDirty = false
+    const markRectDirty = () => { rectDirty = true }
+    window.addEventListener('resize', markRectDirty, { signal: ac.signal })
+    window.addEventListener('scroll', markRectDirty, { signal: ac.signal, capture: true })
+    const getRect = () => {
+      if (rectDirty) {
+        cachedRect = svg.getBoundingClientRect()
+        rectDirty = false
+      }
+      return cachedRect
+    }
+
+    // Precompute clamp bounds from initial viewBox
+    const minW = initVb[2] * 0.1
+    const maxW = initVb[2] * 10
+    const minH = initVb[3] * 0.1
+    const maxH = initVb[3] * 10
+    const clampVb = vb => {
+      const out = vb.slice()
+      out[2] = clamp(out[2], minW, maxW)
+      out[3] = clamp(out[3], minH, maxH)
+      return out
+    }
+
+    // Throttle DOM updates using requestAnimationFrame
+    let pendingVb = null
+    let rafId = null
+    const applyVb = () => {
+      if (pendingVb) {
+        wrap.__mermaidCurViewBox = pendingVb
+        setSvgViewBox(svg, pendingVb)
+        pendingVb = null
+      }
+      rafId = null
+      wrap.__mermaidRafId = null
+    }
+    const setCurVb = vb => {
+      pendingVb = clampVb(vb)
+      if (!rafId) {
+        rafId = requestAnimationFrame(applyVb)
+        wrap.__mermaidRafId = rafId
+      }
+    }
+
+    const state = {
+      pointers: new Map(),
+      startVb: null,
+      startDist: 0,
+      lastPointerX: 0,
+      lastPointerY: 0
+    }
+
+    const onPointerDown = e => {
+      if (e.pointerType === 'mouse' && e.button !== 0) return
+      svg.setPointerCapture(e.pointerId)
+      const curVb = wrap.__mermaidCurViewBox
+      state.pointers.set(e.pointerId, { x: e.clientX, y: e.clientY })
+      if (state.pointers.size === 1) {
+        state.startVb = curVb.slice()
+        state.lastPointerX = e.clientX
+        state.lastPointerY = e.clientY
+      } else if (state.pointers.size === 2) {
+        const pts = [...state.pointers.values()]
+        const dx = pts[0].x - pts[1].x
+        const dy = pts[0].y - pts[1].y
+        state.startDist = Math.hypot(dx, dy)
+        state.startVb = curVb.slice()
+      }
+    }
+
+    const onPointerMove = e => {
+      if (!state.pointers.has(e.pointerId)) return
+      state.pointers.set(e.pointerId, { x: e.clientX, y: e.clientY })
+      const curVb = wrap.__mermaidCurViewBox
+      const rect = getRect()
+      if (state.pointers.size === 1 && state.startVb) {
+        const p = state.pointers.values().next().value
+        const dxClient = p.x - state.lastPointerX
+        const dyClient = p.y - state.lastPointerY
+        state.lastPointerX = p.x
+        state.lastPointerY = p.y
+        const dx = dxClient * (curVb[2] / rect.width)
+        const dy = dyClient * (curVb[3] / rect.height)
+        setCurVb([curVb[0] - dx, curVb[1] - dy, curVb[2], curVb[3]])
+        return
+      }
+      if (state.pointers.size === 2 && state.startVb && state.startDist > 0) {
+        const pts = [...state.pointers.values()]
+        const dx = pts[0].x - pts[1].x
+        const dy = pts[0].y - pts[1].y
+        const dist = Math.hypot(dx, dy)
+        if (!dist) return
+        const factor = state.startDist / dist
+        const cx = (pts[0].x + pts[1].x) / 2
+        const cy = (pts[0].y + pts[1].y) / 2
+        const px = curVb[0] + (cx - rect.left) * (curVb[2] / rect.width)
+        const py = curVb[1] + (cy - rect.top) * (curVb[3] / rect.height)
+        setCurVb(zoomAtPoint(state.startVb, factor, px, py))
+      }
+    }
+
+    const onPointerUpOrCancel = e => {
+      // Release PointerCapture to avoid event capture anomalies
+      if (svg.hasPointerCapture && svg.hasPointerCapture(e.pointerId)) {
+        svg.releasePointerCapture(e.pointerId)
+      }
+      state.pointers.delete(e.pointerId)
+      if (state.pointers.size === 0) {
+        state.startVb = null
+        state.startDist = 0
+      } else if (state.pointers.size === 1) {
+        const p = state.pointers.values().next().value
+        state.lastPointerX = p.x
+        state.lastPointerY = p.y
+      }
+    }
+
+    const onWheel = e => {
+      // Prevent event bubbling from triggering external scroll
+      e.preventDefault()
+      e.stopPropagation()
+      // Normalize deltaY across deltaMode (Chrome uses pixels, Safari uses lines)
+      let delta = e.deltaY
+      if (e.deltaMode === 1) delta *= 16
+      else if (e.deltaMode === 2) delta *= 400
+
+      // Continuous zoom factor: smoother than fixed 1.1/0.9 steps
+      const zoomFactor = Math.pow(1.001, delta)
+
+      const curVb = wrap.__mermaidCurViewBox
+      const rect = getRect()
+      const px = curVb[0] + (e.clientX - rect.left) * (curVb[2] / rect.width)
+      const py = curVb[1] + (e.clientY - rect.top) * (curVb[3] / rect.height)
+      setCurVb(zoomAtPoint(curVb, zoomFactor, px, py))
+    }
+
+    const onDblClick = () => {
+      const init = wrap.__mermaidInitViewBox
+      if (init) setCurVb(init)
+    }
+
+    svg.addEventListener('pointerdown', onPointerDown, { signal: ac.signal })
+    svg.addEventListener('pointermove', onPointerMove, { signal: ac.signal })
+    svg.addEventListener('pointerup', onPointerUpOrCancel, { signal: ac.signal })
+    svg.addEventListener('pointercancel', onPointerUpOrCancel, { signal: ac.signal })
+    svg.addEventListener('wheel', onWheel, { passive: false, signal: ac.signal })
+    svg.addEventListener('dblclick', onDblClick, { signal: ac.signal })
+  }
+
+  const runMermaid = ele => {
+    window.loadMermaid = true
+    const theme = document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'default'
+    ele.forEach((item, index) => {
+      const mermaidSrc = item.firstElementChild
+      // Clean up event listeners and stale content before re-rendering
+      if (item.__mermaidAbortController) {
+        item.__mermaidAbortController.abort()
+      }
+      const oldSvg = item.querySelector('svg')
+      if (oldSvg) oldSvg.remove()
+      const oldError = item.querySelector('.mermaid-error')
+      if (oldError) oldError.remove()
+      let config = {}
+      try {
+        config = mermaidSrc.dataset.config ? JSON.parse(mermaidSrc.dataset.config) : {}
+      } catch (e) {
+        console.warn('[mermaid] failed to parse dataset.config:', e)
+      }
+      if (!config.theme) {
+        config.theme = theme
+      }
+      const mermaidThemeConfig = `%%{init: ${JSON.stringify(config)}}%%\n`
+      const mermaidID = `mermaid-${index}`
+      const mermaidDefinition = mermaidThemeConfig + mermaidSrc.textContent
+
+      const renderMermaid = svg => {
+        mermaidSrc.insertAdjacentHTML('afterend', svg)
+        if (true) initMermaidGestures(item)
+        item.__mermaidOriginalSvg = svg
+        if (true) attachMermaidViewerButton(item)
+      }
+
+      const handleError = err => {
+        console.error(`[mermaid] render failed for block #${index}:`, err)
+        const errorEl = document.createElement('div')
+        errorEl.className = 'mermaid-error'
+        errorEl.textContent = `Mermaid render error: ${err.message || err}`
+        mermaidSrc.insertAdjacentElement('afterend', errorEl)
+      }
+
+      try {
+        const renderFn = mermaid.render(mermaidID, mermaidDefinition)
+        // mermaid v9 and v10 compatibility
+        if (typeof renderFn === 'string') {
+          renderMermaid(renderFn)
+        } else {
+          renderFn.then(({ svg }) => renderMermaid(svg)).catch(handleError)
+        }
+      } catch (err) {
+        handleError(err)
+      }
+    })
+  }
+
+  const codeToMermaid = $article => {
+    const codeMermaidEle = $article.querySelectorAll('pre > code.mermaid')
+    if (codeMermaidEle.length === 0) return
+
+    codeMermaidEle.forEach(ele => {
+      const preEle = document.createElement('pre')
+      preEle.className = 'mermaid-src'
+      preEle.hidden = true
+      preEle.textContent = ele.textContent
+      const newEle = document.createElement('div')
+      newEle.className = 'mermaid-wrap'
+      newEle.appendChild(preEle)
+      ele.parentNode.replaceWith(newEle)
+    })
+  }
+
+  const loadMermaid = () => {
+    const $article = document.getElementById('article-container')
+    if (!$article) return
+
+    if (true) codeToMermaid($article)
+    const $mermaid = $article.querySelectorAll('.mermaid-wrap')
+    if ($mermaid.length === 0) return
+
+    const runMermaidFn = () => runMermaid($mermaid)
+    btf.addGlobalFn('themeChange', runMermaidFn, 'mermaid')
+    window.loadMermaid ? runMermaidFn() : btf.getScript('https://fastly.jsdelivr.net/npm/mermaid@12.4.0/dist/mermaid.min.js').then(runMermaidFn)
+  }
+
+  btf.addGlobalFn('encrypt', loadMermaid, 'mermaid')
+  window.pjax ? loadMermaid() : document.addEventListener('DOMContentLoaded', loadMermaid)
+})()</script><script>(() => {
+  let initFn = window.walineFn || null
+  const isShuoshuo = GLOBAL_CONFIG_SITE.pageType === 'shuoshuo'
+  const option = null
+
+  const destroyWaline = ele => ele.destroy()
+
+  const initWaline = (Fn, el = document, path = window.location.pathname) => {
+    const waline = Fn({
+      el: el.querySelector('#waline-wrap'),
+      serverURL: 'https://hexo-comments-wheat.vercel.app',
+      pageview: false,
+      dark: 'html[data-theme="dark"]',
+      comment: false,
+      ...option,
+      path: isShuoshuo ? path : (option && option.path) || path
+    })
+
+    let lightboxObserver = null
+    if (GLOBAL_CONFIG.lightbox !== 'null') {
+      const wrap = el.querySelector('#waline-wrap')
+      if (wrap) {
+        lightboxObserver = new MutationObserver(mutations => {
+          const imgs = []
+          mutations.forEach(mutation => {
+            mutation.addedNodes.forEach(node => {
+              if (node.nodeType !== 1) return
+              const nodeImgs = node.matches && node.matches('img') ? [node] : node.querySelectorAll('img')
+              nodeImgs.forEach(img => imgs.push(img))
+            })
+          })
+          const lightboxImgs = imgs.filter(img => img.closest('.wl-content') && !img.classList.contains('wl-emoji'))
+          if (lightboxImgs.length) btf.loadLightbox(lightboxImgs)
+        })
+        lightboxObserver.observe(wrap, { childList: true, subtree: true })
+      }
+    }
+
+    if (isShuoshuo) {
+      window.shuoshuoComment.destroyWaline = () => {
+        lightboxObserver && lightboxObserver.disconnect()
+        destroyWaline(waline)
+        if (el.children.length) {
+          el.innerHTML = ''
+          el.classList.add('no-comment')
+        }
+      }
+    }
+  }
+
+  const loadWaline = (el, path) => {
+    if (initFn) initWaline(initFn, el, path)
+    else {
+      btf.getCSS('https://fastly.jsdelivr.net/npm/@waline/client@3.16.3/dist/waline.min.css')
+        .then(() => import('https://fastly.jsdelivr.net/npm/@waline/client@3.16.3/dist/waline.min.js'))
+        .then(({ init }) => {
+          initFn = init || Waline.init
+          initWaline(initFn, el, path)
+          window.walineFn = initFn
+        })
+    }
+  }
+
+  if (isShuoshuo) {
+    'Waline' === 'Waline'
+      ? window.shuoshuoComment = { loadComment: loadWaline }
+      : window.loadOtherComment = loadWaline
+    return
+  }
+
+  if ('Waline' === 'Waline' || !true) {
+    if (true) btf.loadComment(document.getElementById('waline-wrap'),loadWaline)
+    else setTimeout(loadWaline, 0)
+  } else {
+    window.loadOtherComment = loadWaline
+  }
+})()</script></div><script src="/Inject/JS/my.js?1"></script><div class="aplayer no-destroy" data-id="4939918079" data-server="netease" data-type="playlist" data-fixed="true" data-autoplay="true" data-lrcType="-1"> </div><script defer="defer" id="ribbon" src="https://fastly.jsdelivr.net/npm/butterfly-extsrc@1.1.6/dist/canvas-ribbon.min.js" size="150" alpha="0.6" zIndex="-1" mobile="false" data-click="true"></script><script defer="defer" id="fluttering_ribbon" mobile="false" src="https://fastly.jsdelivr.net/npm/butterfly-extsrc@1.1.6/dist/canvas-fluttering-ribbon.min.js"></script><script>(() => {
+  btf.getScript('https://code.tidio.co/rkuidi1dataavat5mfkeosevghhgo8ce.js').then(() => {
+    const isChatBtn = true
+    const isChatHideShow = true
+
+    if (isChatBtn) {
+      let isShow = false
+      const close = () => {
+        window.tidioChatApi.hide()
+        isShow = false
+      }
+
+      const open = () => {
+        window.tidioChatApi.open()
+        window.tidioChatApi.show()
+        isShow = true
+      }
+
+      const onTidioChatApiReady = () => {
+        window.tidioChatApi.hide()
+        window.tidioChatApi.on("close", close)
+      }
+      if (window.tidioChatApi) {
+        window.tidioChatApi.on("ready", onTidioChatApiReady)
+      } else {
+        document.addEventListener("tidioChat-ready", onTidioChatApiReady)
+      }
+
+      window.chatBtnFn = () => {
+        if (!window.tidioChatApi) return
+        isShow ? close() : open()
+      }
+
+      const chatBtn = document.getElementById('chat-btn')
+      if (chatBtn) chatBtn.style.display = 'block'
+    } else if (isChatHideShow) {
+      window.chatBtn = {
+        hide: () => window.tidioChatApi && window.tidioChatApi.hide(),
+        show: () => window.tidioChatApi && window.tidioChatApi.show()
+      }
+    }
+  })
+})()</script><link rel="stylesheet" href="https://fastly.jsdelivr.net/npm/aplayer@1.10.1/dist/APlayer.min.css" media="print" onload="this.media='all'"><script>var meting_api = 'https://api.injahow.cn/meting/?server=:server&type=:type&id=:id&r=:r'</script><script src="https://fastly.jsdelivr.net/npm/aplayer@1.10.1/dist/APlayer.min.js"></script><script src="https://fastly.jsdelivr.net/npm/butterfly-extsrc@1.1.6/metingjs/dist/Meting.min.js"></script><script>(() => {
+  const destroyAplayer = () => {
+    if (window.aplayers) {
+      for (let i = 0; i < window.aplayers.length; i++) {
+        if (!window.aplayers[i].options.fixed) {
+          window.aplayers[i].destroy()
+        }
+      }
+    }
+  }
+
+  const runMetingJS = () => {
+    typeof loadMeting === 'function' && document.getElementsByClassName('aplayer').length && loadMeting()
+  }
+
+  btf.addGlobalFn('pjaxSend', destroyAplayer, 'destroyAplayer')
+  btf.addGlobalFn('pjaxComplete', loadMeting, 'runMetingJS')
+})()</script><script src="https://fastly.jsdelivr.net/npm/pjax@0.2.8/pjax.min.js" defer="defer"></script><script>document.addEventListener('DOMContentLoaded', () => {
+  const pjaxSelectors = ["head > title","#config-diff","#body-wrap","#rightside-config-hide","#rightside-config-show",".js-pjax"]
+
+  window.pjax = new Pjax({
+    elements: 'a:not([target="_blank"]):not([data-fancybox])',
+    selectors: pjaxSelectors,
+    cacheBust: false,
+    analytics: false,
+    scrollRestoration: false
+  })
+
+  const triggerPjaxFn = (val) => {
+    if (!val) return
+    Object.values(val).forEach(fn => {
+      try {
+        fn()
+      } catch (err) {
+        console.debug('Pjax callback failed:', err)
+      }
+    })
+  }
+
+  document.addEventListener('pjax:send', () => {
+    // removeEventListener
+    btf.removeGlobalFnEvent('pjaxSendOnce')
+    btf.removeGlobalFnEvent('themeChange')
+
+    // reset readmode
+    const $bodyClassList = document.body.classList
+    if ($bodyClassList.contains('read-mode')) $bodyClassList.remove('read-mode')
+
+    triggerPjaxFn(window.globalFn.pjaxSend)
+  })
+
+  document.addEventListener('pjax:complete', () => {
+    btf.removeGlobalFnEvent('pjaxCompleteOnce')
+    document.querySelectorAll('script[data-pjax]').forEach(item => {
+      if (!item.parentNode) return
+      const newScript = document.createElement('script')
+      const content = item.text || item.textContent || ''
+      Array.from(item.attributes).forEach(attr => newScript.setAttribute(attr.name, attr.value))
+      newScript.appendChild(document.createTextNode(content))
+      item.parentNode.replaceChild(newScript, item)
+    })
+
+    triggerPjaxFn(window.globalFn.pjaxComplete)
+  })
+
+  document.addEventListener('pjax:error', e => {
+    const responseURL = e.request && e.request.responseURL
+    if (e.request && e.request.status === 404) {
+      true
+        ? pjax.loadUrl('/404.html')
+        : responseURL && (window.location.href = responseURL)
+    } else if (responseURL) {
+      window.location.href = responseURL
+    }
+  })
+})</script><script async data-pjax src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script><div id="local-search"><div class="search-dialog"><nav class="search-nav"><span class="search-dialog-title">搜索</span><i class="fas fa-spinner fa-pulse" id="loading-status" hidden="hidden"></i><button class="search-close-button"><i class="fas fa-times"></i></button></nav><div class="text-center" id="loading-database"><i class="fas fa-spinner fa-pulse"></i><span>  数据加载中</span></div><div class="local-search-input"><input placeholder="输入搜索内容" type="text"/></div><hr/><div id="local-search-results"></div><div class="ais-Pagination" id="local-search-pagination" style="display:none;"><ul class="ais-Pagination-list"></ul></div><div id="local-search-stats"></div></div><div id="search-mask"></div><script src="/js/search/local-search.js"></script></div></div></body></html>

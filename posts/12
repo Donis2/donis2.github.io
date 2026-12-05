@@ -1,0 +1,1372 @@
+<!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><meta charset="UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width, initial-scale=1.0,viewport-fit=cover"><title>一节课搞定马哲 · 思维导图全梳理 | 柳溪斋</title><meta name="author" content="柳溪斋主"><meta name="copyright" content="柳溪斋主"><meta name="format-detection" content="telephone=no"><meta name="theme-color" content="ffffff"><meta name="description" content="马哲全考点按唯物论、辩证法、认识论、唯物史观四块铺开，一条一条对照背诵。">
+<meta property="og:type" content="article">
+<meta property="og:title" content="一节课搞定马哲 · 思维导图全梳理">
+<meta property="og:url" content="https://donis2.github.io/posts/12">
+<meta property="og:site_name" content="柳溪斋">
+<meta property="og:description" content="马哲全考点按唯物论、辩证法、认识论、唯物史观四块铺开，一条一条对照背诵。">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://donis2.github.io/img/default-top.webp">
+<meta property="article:published_time" content="2026-11-26T03:41:24.000Z">
+<meta property="article:modified_time" content="2026-11-26T03:41:24.000Z">
+<meta property="article:author" content="柳溪斋主">
+<meta property="article:tag" content="背诵">
+<meta property="article:tag" content="速查表">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="https://donis2.github.io/img/default-top.webp"><script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "一节课搞定马哲 · 思维导图全梳理",
+  "url": "https://donis2.github.io/posts/12",
+  "image": "https://donis2.github.io/img/default-top.webp",
+  "datePublished": "2026-11-26T03:41:24.000Z",
+  "dateModified": "2026-11-26T03:41:24.000Z",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "柳溪斋主",
+      "url": "https://donis2.github.io"
+    }
+  ]
+}</script><link rel="shortcut icon" href="/img/favicon.webp"><link rel="canonical" href="https://donis2.github.io/posts/12"><link rel="preconnect" href="https://fastly.jsdelivr.net"/><link rel="preconnect" href="//busuanzi.ibruce.info"/><meta name="baidu-site-verification" content="xxxxxxx"/><link rel="manifest" href="/manifest.json"/><link rel="apple-touch-icon" sizes="180x180" href="/img/pwa/apple-touch-icon.png"/><link rel="icon" type="image/png" sizes="32x32" href="/img/pwa/32.png"/><link rel="icon" type="image/png" sizes="16x16" href="/img/pwa/16.png"/><link rel="stylesheet" href="/css/index.css"><link rel="stylesheet" href="/css/fontawesome-subset.css"><link rel="stylesheet" href="https://fastly.jsdelivr.net/npm/node-snackbar@0.1.16/dist/snackbar.min.css" media="print" onload="this.media='all'"><link rel="stylesheet" href="https://fastly.jsdelivr.net/npm/@fancyapps/ui@6.1.15/dist/fancybox/fancybox.min.css" media="print" onload="this.media='all'"><script>
+    (() => {
+      
+    const saveToLocal = {
+      set: (key, value, ttl) => {
+        try {
+          const data = { value }
+
+          if (ttl != null) {
+            data.expiry = Date.now() + ttl * 86400000
+          }
+
+          localStorage.setItem(key, JSON.stringify(data))
+        } catch (e) {
+          console.error(e)
+        }
+      },
+      get: key => {
+        const itemStr = localStorage.getItem(key)
+        if (!itemStr) return
+
+        try {
+          const data = JSON.parse(itemStr)
+
+          if (data.expiry && Date.now() > data.expiry) {
+            localStorage.removeItem(key)
+            return
+          }
+
+          return data.value
+        } catch {
+          localStorage.removeItem(key)
+        }
+      }
+    }
+
+    const scriptCache = new Map()
+    const cssCache = new Map()
+    window.btf = {
+      saveToLocal,
+      getScript: (url, attr = {}) => {
+        if (scriptCache.has(url)) {
+          return scriptCache.get(url)
+        }
+
+        const promise = new Promise((resolve, reject) => {
+          const script = document.createElement('script')
+
+          script.src = url
+          script.async = true
+
+          for (const key in attr) {
+            script.setAttribute(key, attr[key])
+          }
+
+          script.onload = resolve
+          script.onerror = reject
+
+          document.head.appendChild(script)
+        })
+
+        scriptCache.set(url, promise)
+
+        return promise
+      },
+      getCSS: (url, id) => {
+        if (cssCache.has(url)) {
+          return cssCache.get(url)
+        }
+
+        const promise = new Promise((resolve, reject) => {
+          const link = document.createElement('link')
+
+          link.rel = 'stylesheet'
+          link.href = url
+
+          if (id) {
+            link.id = id
+          }
+
+          link.onload = resolve
+          link.onerror = reject
+
+          document.head.appendChild(link)
+        })
+
+        cssCache.set(url, promise)
+
+        return promise
+      },
+      addGlobalFn: (key, fn, name = false, parent = window) => {
+        if (!true && key.startsWith('pjax')) return
+        const globalFn = parent.globalFn || {}
+        globalFn[key] = globalFn[key] || {}
+        globalFn[key][name || Object.keys(globalFn[key]).length] = fn
+        parent.globalFn = globalFn
+      }
+    }
+  
+      
+      const metaThemeColor = document.querySelector('meta[name="theme-color"]')
+      const activateDarkMode = () => {
+        document.documentElement.dataset.theme = 'dark'
+        if (metaThemeColor !== null) {
+          metaThemeColor.setAttribute('content', '#0d0d0d')
+        }
+      }
+      const activateLightMode = () => {
+        document.documentElement.dataset.theme = 'light'
+        if (metaThemeColor !== null) {
+          metaThemeColor.setAttribute('content', 'ffffff')
+        }
+      }
+
+      btf.activateDarkMode = activateDarkMode
+      btf.activateLightMode = activateLightMode
+
+      const theme = saveToLocal.get('theme')
+    
+          theme === 'dark' ? activateDarkMode() : theme === 'light' ? activateLightMode() : null
+        
+      
+      const asideStatus = saveToLocal.get('aside-status')
+      if (asideStatus !== undefined) {
+        document.documentElement.classList.toggle('hide-aside', asideStatus === 'hide')
+      }
+    
+      
+    const detectApple = () => {
+      if (/iPad|iPhone|iPod|Macintosh/.test(navigator.userAgent)) {
+        document.documentElement.classList.add('apple')
+      }
+    }
+    detectApple()
+  
+    })()
+  </script><script>const GLOBAL_CONFIG = {
+  root: '/',
+  algolia: undefined,
+  localSearch: {"path":"/search.json","preload":false,"top_n_per_article":1,"unescape":false,"pagination":{"enable":false,"hitsPerPage":8},"languages":{"hits_empty":"未找到符合您查询的内容：${query}","hits_stats":"共找到 ${hits} 篇文章"}},
+  translate: undefined,
+  highlight: {"plugin":"highlight.js","highlightCopy":true,"highlightLang":true,"highlightHeightLimit":200,"highlightFullpage":true,"highlightMacStyle":true},
+  copy: {
+    success: '复制成功',
+    error: '复制失败',
+    noSupport: '浏览器不支持'
+  },
+  relativeDate: {
+    homepage: false,
+    post: false
+  },
+  runtime: '',
+  dateSuffix: {
+    just: '刚刚',
+    min: '分钟前',
+    hour: '小时前',
+    day: '天前',
+    month: '个月前'
+  },
+  copyright: undefined,
+  lightbox: 'fancybox',
+  Snackbar: {"chs_to_cht":"已切换为繁体中文","cht_to_chs":"已切换为简体中文","day_to_night":"已切换为深色模式","night_to_day":"已切换为浅色模式","bgLight":"#49b1f5","bgDark":"#1f1f1f","position":"bottom-left"},
+  infinitegrid: {
+    js: 'https://fastly.jsdelivr.net/npm/@egjs/infinitegrid@4.13.1/dist/infinitegrid.min.js',
+    buttonText: '加载更多',
+    errorText: '画廊加载失败'
+  },
+  isPhotoFigcaption: false,
+  islazyloadPlugin: false,
+  isAnchor: false,
+  percent: {
+    toc: true,
+    rightside: false,
+  },
+  autoDarkmode: false
+}</script><script id="config-diff">var GLOBAL_CONFIG_SITE = {
+  title: '一节课搞定马哲 · 思维导图全梳理',
+  isHighlightShrink: false,
+  isToc: true,
+  pageType: 'post'
+}</script><link rel="stylesheet" href="/Inject/CSS/my.css?1"><!-- hexo injector head_end start --><link rel="stylesheet" href="https://npm.elemecdn.com/hexo-butterfly-tag-plugins-plus@latest/lib/assets/font-awesome-animation.min.css" media="defer" onload="this.media='all'"><link rel="stylesheet" href="https://npm.elemecdn.com/hexo-butterfly-tag-plugins-plus@latest/lib/tag_plugins.css" media="defer" onload="this.media='all'"><!-- hexo injector head_end end --><meta name="generator" content="Hexo 8.1.2"></head><body><div id="loading-box"><div class="loading-left-bg"></div><div class="loading-right-bg"></div><div class="spinner-box"><div class="configure-border-1"><div class="configure-core"></div></div><div class="configure-border-2"><div class="configure-core"></div></div><div class="loading-word">加载中...</div></div></div><script>(()=>{
+  const $loadingBox = document.getElementById('loading-box')
+  const $body = document.body
+  const preloader = {
+    endLoading: () => {
+      if ($loadingBox.classList.contains('loaded')) return
+      $body.style.overflow = ''
+      $loadingBox.classList.add('loaded')
+    },
+    initLoading: () => {
+      $body.style.overflow = 'hidden'
+      $loadingBox.classList.remove('loaded')
+    }
+  }
+
+  preloader.initLoading()
+
+  if (document.readyState === 'complete') {
+    preloader.endLoading()
+  } else {
+    window.addEventListener('load', preloader.endLoading)
+    document.addEventListener('DOMContentLoaded', preloader.endLoading)
+    // Add timeout protection: force end after 7 seconds
+    setTimeout(preloader.endLoading, 7000)
+  }
+
+  if (true) {
+    btf.addGlobalFn('pjaxSend', preloader.initLoading, 'preloader_init')
+    btf.addGlobalFn('pjaxComplete', preloader.endLoading, 'preloader_end')
+  }
+})()</script><div class="bg-animation" id="web_bg" style="background-image: url(/img/background.webp);"></div><div id="sidebar"><div id="menu-mask"></div><div id="sidebar-menus"><div class="avatar-img text-center"><img src="/img/avatar.webp" onerror="this.onerror=null;this.src='/img/friend_404.gif'" alt="avatar" loading='lazy'/></div><div class="site-data text-center"><a href="/articles/archives/"><div class="headline">文章</div><div class="length-num">20</div></a><a href="/articles/tags/"><div class="headline">标签</div><div class="length-num">5</div></a><a href="/articles/categories/"><div class="headline">分类</div><div class="length-num">13</div></a></div><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-home"></i><span> 首页</span></a></div><div class="menus_item"><a class="site-page" href="/timeline/"><i class="fa-fw fas fa-hourglass-half"></i><span> 时间轴</span></a></div><div class="menus_item"><span class="site-page group"><i class="fa-fw fas fa-list"></i><span> 文章</span><i class="fas fa-chevron-down"></i></span><ul class="menus_item_child"><li><a class="site-page child" href="/articles/archives/"><i class="fa-fw fas fa-archive"></i><span> 归档</span></a></li><li><a class="site-page child" href="/articles/tags/"><i class="fa-fw fas fa-tags"></i><span> 标签</span></a></li><li><a class="site-page child" href="/articles/categories/"><i class="fa-fw fas fa-folder-open"></i><span> 分类</span></a></li><li><a class="site-page child" href="/articles/charts/"><i class="fa-fw fas fa-chart-bar"></i><span> 统计</span></a></li></ul></div><div class="menus_item"><span class="site-page group"><i class="fa-fw fas fa-book"></i><span> 柳溪书院</span><i class="fas fa-chevron-down"></i></span><ul class="menus_item_child"><li><a class="site-page child" href="/liuxishuyuan/Gallery/"><i class="fa-fw fas fa-images"></i><span> 照片</span></a></li><li><a class="site-page child" href="/liuxishuyuan/collect/"><i class="fa-fw fas fa-book-open"></i><span> 书架</span></a></li><li><a class="site-page child" href="/liuxishuyuan/shuoshuo/"><i class="fa-fw fas fa-comment-dots"></i><span> 说说</span></a></li></ul></div><div class="menus_item"><span class="site-page group"><i class="fa-fw fa fa-heartbeat"></i><span> 清单</span><i class="fas fa-chevron-down"></i></span><ul class="menus_item_child"><li><a class="site-page child" href="/list/bilibili/"><i class="fa-fw fab fa-bilibili"></i><span> 追番</span></a></li><li><a class="site-page child" href="/list/music/"><i class="fa-fw fas fa-music"></i><span> 音乐</span></a></li></ul></div><div class="menus_item"><a class="site-page" href="/link/"><i class="fa-fw fas fa-address-book"></i><span> 友人帐</span></a></div><div class="menus_item"><a class="site-page" href="/about/"><i class="fa-fw fas fa-user-circle"></i><span> 关于</span></a></div></div></div></div><div class="post" id="body-wrap"><header class="post-bg" id="page-header" style="background-image: url(/img/default-top.webp);"><nav id="nav"><span id="blog-info"><a class="nav-site-title" href="/"><img class="site-icon" src="/img/logo.webp" alt="Logo" loading='lazy'><span class="site-name">柳溪斋</span></a><a class="nav-page-title" href="/"><span class="site-name">一节课搞定马哲 · 思维导图全梳理</span><span class="site-name"><i class="fa-solid fa-circle-arrow-left"></i><span>  返回首页</span></span></a></span><div id="menus"><div id="search-button"><span class="site-page social-icon search"><i class="fas fa-search fa-fw"></i><span> 搜索</span></span></div><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-home"></i><span> 首页</span></a></div><div class="menus_item"><a class="site-page" href="/timeline/"><i class="fa-fw fas fa-hourglass-half"></i><span> 时间轴</span></a></div><div class="menus_item"><span class="site-page group"><i class="fa-fw fas fa-list"></i><span> 文章</span><i class="fas fa-chevron-down"></i></span><ul class="menus_item_child"><li><a class="site-page child" href="/articles/archives/"><i class="fa-fw fas fa-archive"></i><span> 归档</span></a></li><li><a class="site-page child" href="/articles/tags/"><i class="fa-fw fas fa-tags"></i><span> 标签</span></a></li><li><a class="site-page child" href="/articles/categories/"><i class="fa-fw fas fa-folder-open"></i><span> 分类</span></a></li><li><a class="site-page child" href="/articles/charts/"><i class="fa-fw fas fa-chart-bar"></i><span> 统计</span></a></li></ul></div><div class="menus_item"><span class="site-page group"><i class="fa-fw fas fa-book"></i><span> 柳溪书院</span><i class="fas fa-chevron-down"></i></span><ul class="menus_item_child"><li><a class="site-page child" href="/liuxishuyuan/Gallery/"><i class="fa-fw fas fa-images"></i><span> 照片</span></a></li><li><a class="site-page child" href="/liuxishuyuan/collect/"><i class="fa-fw fas fa-book-open"></i><span> 书架</span></a></li><li><a class="site-page child" href="/liuxishuyuan/shuoshuo/"><i class="fa-fw fas fa-comment-dots"></i><span> 说说</span></a></li></ul></div><div class="menus_item"><span class="site-page group"><i class="fa-fw fa fa-heartbeat"></i><span> 清单</span><i class="fas fa-chevron-down"></i></span><ul class="menus_item_child"><li><a class="site-page child" href="/list/bilibili/"><i class="fa-fw fab fa-bilibili"></i><span> 追番</span></a></li><li><a class="site-page child" href="/list/music/"><i class="fa-fw fas fa-music"></i><span> 音乐</span></a></li></ul></div><div class="menus_item"><a class="site-page" href="/link/"><i class="fa-fw fas fa-address-book"></i><span> 友人帐</span></a></div><div class="menus_item"><a class="site-page" href="/about/"><i class="fa-fw fas fa-user-circle"></i><span> 关于</span></a></div></div><div id="toggle-menu"><span class="site-page"><i class="fas fa-bars fa-fw"></i></span></div></div></nav><div id="post-info"><h1 class="post-title">一节课搞定马哲 · 思维导图全梳理<a class="post-edit-link" href="https://github.com/Donis2/hexocode/tree/main/source_posts/考研政治-马哲思维导图.md" title="编辑" target="_blank"><i class="fas fa-pencil-alt"></i></a></h1><div id="post-meta"><div class="meta-firstline"><span class="post-meta-date"><i class="far fa-calendar-alt fa-fw post-meta-icon"></i><span class="post-meta-label">发表于</span><time class="post-meta-date-created" datetime="2026-11-26T03:41:24.000Z" title="发表于 2026-11-26 11:41:24">2026-11-26</time><span class="post-meta-separator">|</span><i class="fas fa-history fa-fw post-meta-icon"></i><span class="post-meta-label">更新于</span><time class="post-meta-date-updated" datetime="2026-11-26T03:41:24.000Z" title="更新于 2026-11-26 11:41:24">2026-11-26</time></span><span class="post-meta-categories"><span class="post-meta-separator">|</span><i class="fas fa-inbox fa-fw post-meta-icon"></i><a class="post-meta-categories" href="/articles/categories/%E8%80%83%E7%A0%94/">考研</a><i class="fas fa-angle-right post-meta-separator"></i><i class="fas fa-inbox fa-fw post-meta-icon"></i><a class="post-meta-categories" href="/articles/categories/%E8%80%83%E7%A0%94/%E6%94%BF%E6%B2%BB/">政治</a><i class="fas fa-angle-right post-meta-separator"></i><i class="fas fa-inbox fa-fw post-meta-icon"></i><a class="post-meta-categories" href="/articles/categories/%E8%80%83%E7%A0%94/%E6%94%BF%E6%B2%BB/%E9%A9%AC%E5%8E%9F/">马原</a></span></div><div class="meta-secondline"><span class="post-meta-separator">|</span><span class="post-meta-wordcount"><i class="far fa-file-word fa-fw post-meta-icon"></i><span class="post-meta-label">总字数:</span><span class="word-count">8988</span><span class="post-meta-separator">|</span><i class="far fa-clock fa-fw post-meta-icon"></i><span class="post-meta-label">阅读时长:</span><span>35 分钟</span></span><span class="post-meta-separator">|</span><span class="post-meta-pv-cv" id="" data-flag-title=""><i class="far fa-eye fa-fw post-meta-icon"></i><span class="post-meta-label">浏览量:</span><span id="busuanzi_value_page_pv"><i class="fa-solid fa-spinner fa-spin"></i></span></span></div></div></div></header><main class="layout" id="content-inner"><div id="post"><article class="container post-content" id="article-container"><blockquote>
+<p>UP：考研政治张修齐 ｜ 时长 56m14s ｜ 27 考研<br>视频本身是”对着思维导图讲一遍全部考点”，所以笔记按导图结构重建，每个节点下补上老师口播里真正有用的判断句和考情。</p>
+</blockquote>
+<hr>
+<h2 id="0-开篇：这门课怎么算分、怎么学"><a href="#0-开篇：这门课怎么算分、怎么学" class="headerlink" title="0. 开篇：这门课怎么算分、怎么学"></a>0. 开篇：这门课怎么算分、怎么学</h2><h3 id="分值账"><a href="#分值账" class="headerlink" title="分值账"></a>分值账</h3><table>
+<thead>
+<tr>
+<th>项目</th>
+<th>分值</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>马原总分</td>
+<td>24 分（选择 14 + 分析 10）</td>
+</tr>
+<tr>
+<td><strong>马哲</strong>正常年份</td>
+<td><strong>18 分 &#x3D; 选择 8（2 单选 + 3 多选）+ 分析 10</strong></td>
+</tr>
+<tr>
+<td>去年（特殊年份）</td>
+<td><strong>18 分 &#x3D; 选择 13（3 单选 + 5 多选）+ 分析 5</strong></td>
+</tr>
+</tbody></table>
+<p>去年分析题有半道考了政治经济学，马哲分析只剩 5 分，命题老师就把选择题加码到 3 单选 + 5 多选（五道多选全考马哲），硬凑回 18 分。老师的判断：命题那里大概有个”怎么着也得 18 分”的隐性要求。</p>
+<p><strong>结论：马哲 ≈ 整个马原的四分之三。比重非常高。</strong></p>
+<h3 id="三条”别做梦”的提醒"><a href="#三条”别做梦”的提醒" class="headerlink" title="三条”别做梦”的提醒"></a>三条”别做梦”的提醒</h3><ol>
+<li><strong>马哲永远不可能押中选择题。</strong> 材料不可能一样（老师看报纸找的材料，命题老师肯定不一样），就算材料撞了，考的点也不会一样，就算点也一样，<strong>选项的表述也不可能一样</strong>。</li>
+<li><strong>单纯背书毫无作用。</strong> 只能靠理解 + 技巧。刷 1000 题、800 题、刷 1 万题都没用。</li>
+<li><strong>模拟题的对错毫无意义。</strong> 原话类比：”你去考研，然后说我的大拇指头比别人的粗一点”——就是这么可笑。做对了做错了都不说明问题。</li>
+</ol>
+<h3 id="思维导图只有马哲真的有用"><a href="#思维导图只有马哲真的有用" class="headerlink" title="思维导图只有马哲真的有用"></a>思维导图只有马哲真的有用</h3><p>政治里其他科目（政经、科社、毛中特、新思想、史纲、道法）的”思维导图”只是把书上知识点换个表现形式；<strong>只有马哲的思维导图是真框架</strong>，因为马哲本身就是一套概念关系网。</p>
+<h3 id="技巧从哪来"><a href="#技巧从哪来" class="headerlink" title="技巧从哪来"></a>技巧从哪来</h3><ul>
+<li>1000 题带刷里已经讲过”真题可能用到的排除干扰选项”的全部手法</li>
+<li>10 月有专门的<strong>真题技巧课</strong>（6 次：马原 2 次、毛特 1、新思想 1、史纲 1、道法 1，只讲真题）</li>
+</ul>
+<hr>
+<h2 id="1-全书总框架（三章）"><a href="#1-全书总框架（三章）" class="headerlink" title="1. 全书总框架（三章）"></a>1. 全书总框架（三章）</h2><figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br></pre></td><td class="code"><pre><span class="line">马克思主义哲学（课本马原第一、二、三章）</span><br><span class="line">│</span><br><span class="line">├─ 第一章 世界的物质性及发展规律</span><br><span class="line">│   ├─ 哲学分类 ······························ 考点 5</span><br><span class="line">│   ├─ 唯物论（物质观 / 意识观 / 三原理）···· 考点 6~12  ★★★</span><br><span class="line">│   └─ 辩证法（两特征 / 三规律 / 五范畴）···· 考点 13~20 ★★★</span><br><span class="line">│</span><br><span class="line">├─ 第二章 实践与认识及其发展规律</span><br><span class="line">│   ├─ 实践与认识（实践观 / 认识观）········· 考点 21~25  ★★★</span><br><span class="line">│   ├─ 真理与价值（真理观 / 价值观）········· 考点 26~31  ★★★</span><br><span class="line">│   └─ 认识世界和改造世界 ··················· 考点 32~33</span><br><span class="line">│</span><br><span class="line">└─ 第三章 人类社会及其发展规律</span><br><span class="line">    ├─ 唯物史观（社会存在 / 社会意识 / 生产力 / 生产关系 / 经济基础 / 上层建筑）· 考点 34~38 ★★★</span><br><span class="line">    ├─ 社会历史发展的动力 ··················· 考点 39~41</span><br><span class="line">    └─ 群众史观（人民群众 / 个人作用）······· 考点 42~44  ★★★</span><br></pre></td></tr></table></figure>
+
+<blockquote>
+<p>星号（★★★）是老师在导图上标的重点章节。</p>
+</blockquote>
+<hr>
+<h2 id="2-第一章-·-哲学分类（考点-5）"><a href="#2-第一章-·-哲学分类（考点-5）" class="headerlink" title="2. 第一章 · 哲学分类（考点 5）"></a>2. 第一章 · 哲学分类（考点 5）</h2><h3 id="2-1-哲学基本问题"><a href="#2-1-哲学基本问题" class="headerlink" title="2.1 哲学基本问题"></a>2.1 哲学基本问题</h3><p>恩格斯：<strong>全部哲学，尤其是近代哲学的基本问题，就是思维和存在的关系问题。</strong></p>
+<p>记住这句话没用，要把它<strong>同义替换成”物质和意识的关系”</strong>，然后拆成两个方面：</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br></pre></td><td class="code"><pre><span class="line">哲学基本问题（思维和存在的关系）</span><br><span class="line">│</span><br><span class="line">├─ 第一方面：何为第一性（谁是本原）</span><br><span class="line">│   ├─ 唯物主义 —— 物质是世界的本原</span><br><span class="line">│   └─ 唯心主义 —— 精神/意识是世界的本原</span><br><span class="line">│</span><br><span class="line">└─ 第二方面：有无同一性（思维能否正确认识存在）</span><br><span class="line">    ├─ 可知论 —— 能认识世界</span><br><span class="line">    └─ 不可知论 —— 无法（完全）认识世界</span><br></pre></td></tr></table></figure>
+
+<p><strong>要点：</strong></p>
+<ul>
+<li>唯物主义<strong>都是</strong>可知论；唯心主义<strong>有的可知、有的不可知</strong>（具体哪些不用管，没人问）。</li>
+<li>“我们无法认识事物的本质”——这就是不可知论。</li>
+</ul>
+<h3 id="2-2-考情提醒（重要）"><a href="#2-2-考情提醒（重要）" class="headerlink" title="2.2 考情提醒（重要）"></a>2.2 考情提醒（重要）</h3><ul>
+<li>老师说：<strong>17 年真题里没考过这一块</strong>。小橙书上标了 17 年的考评。</li>
+<li>为什么从 17 年说起：2010 年之前马哲是<strong>单独一门课</strong>，2010 年才合并成”马克思主义基本原理”。所以能查的真题只有 2010 年之后的。</li>
+<li><strong>结论：搞不清唯物主义&#x2F;唯心主义、可知&#x2F;不可知、辩证法&#x2F;形而上学，不用太纠结。</strong> 这块能出题，但不是重点。</li>
+</ul>
+<h3 id="2-3-“怎样存在”：辩证法-vs-形而上学"><a href="#2-3-“怎样存在”：辩证法-vs-形而上学" class="headerlink" title="2.3 “怎样存在”：辩证法 vs 形而上学"></a>2.3 “怎样存在”：辩证法 vs 形而上学</h3><figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br></pre></td><td class="code"><pre><span class="line">怎样存在</span><br><span class="line">├─ 辩证法：用联系、发展的观点看世界，</span><br><span class="line">│          认为发展的根本原因在于事物的内部矛盾</span><br><span class="line">└─ 形而上学：用孤立、静止的观点看世界，</span><br><span class="line">             否认事物内部矛盾的存在和作用</span><br></pre></td></tr></table></figure>
+
+<p><strong>核心技巧：同义替换。</strong></p>
+<ul>
+<li>看到”辩证法” → 换成 <strong>全面、联系、发展</strong></li>
+<li>看到”形而上学” → 换成 <strong>片面、孤立、静止</strong></li>
+</ul>
+<p><strong>形而上学词源</strong>（老师讲的，纯涨知识，不考）：亚里士多德死后，后人整理遗稿，研究”有形东西”的编成《物理学》，研究灵魂这类”无形东西”的放在物理学<strong>之后</strong>，英文 metaphysics 就是”物理学之后”。明治维新时日本学者用《易经》”形而上者谓之道，形而下者谓之器”翻译成”形而上学”。</p>
+<p><strong>生活化理解</strong>：班主任说”你今天这么混，以后能有什么出息”——你可以回：”老师您这就有点形而上学了，今天的我不代表明天的我。”看爆米花电影只问”谁是好人谁是坏蛋”也是形而上学；能看出 DC 蝙蝠侠”代表正义却凌驾法律”这种复杂性的，就是辩证法了。</p>
+<h3 id="2-4-最容易混的一点：这是两个不同层面"><a href="#2-4-最容易混的一点：这是两个不同层面" class="headerlink" title="2.4 最容易混的一点：这是两个不同层面"></a>2.4 最容易混的一点：这是两个不同层面</h3><p><strong>唯物&#x2F;唯心</strong> 和 <strong>辩证&#x2F;形而上学</strong> 是两个独立维度，像”智商高”和”颜值高”——可以各种组合：</p>
+<ul>
+<li>辩证唯物主义 ✅（我们）</li>
+<li>形而上学唯物主义（机械唯物主义）</li>
+<li>辩证唯心主义（黑格尔）</li>
+<li>形而上学唯心主义</li>
+</ul>
+<p><strong>“合起来才叫哲学。”</strong></p>
+<hr>
+<h2 id="3-第一章-·-唯物论（考点-6-12）★★★"><a href="#3-第一章-·-唯物论（考点-6-12）★★★" class="headerlink" title="3. 第一章 · 唯物论（考点 6~12）★★★"></a>3. 第一章 · 唯物论（考点 6~12）★★★</h2><h3 id="3-0-记忆口诀：两观三原理"><a href="#3-0-记忆口诀：两观三原理" class="headerlink" title="3.0 记忆口诀：两观三原理"></a>3.0 记忆口诀：两观三原理</h3><ul>
+<li><strong>两观</strong> &#x3D; 物质观 + 意识观</li>
+<li><strong>三原理</strong> &#x3D; 物质与意识的辩证关系、主观能动性与客观规律性的关系、世界的物质统一性</li>
+</ul>
+<blockquote>
+<p>老师原话：”你问别人’你知道什么是两观三原理吗’，唬他一下。”</p>
+</blockquote>
+<h3 id="3-1-物质观（考点-6-9）"><a href="#3-1-物质观（考点-6-9）" class="headerlink" title="3.1 物质观（考点 6~9）"></a>3.1 物质观（考点 6~9）</h3><figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br></pre></td><td class="code"><pre><span class="line">物质观</span><br><span class="line">├─ *物质 ················· 考点6</span><br><span class="line">├─ *运动</span><br><span class="line">├─ *静止 ················· 考点7</span><br><span class="line">├─ *时空</span><br><span class="line">├─ *物质世界二重化 ······· 考点8（新增，还没出过题）</span><br><span class="line">└─ *物质与意识的辩证关系 · 考点9</span><br></pre></td></tr></table></figure>
+
+<h4 id="物质"><a href="#物质" class="headerlink" title="物质"></a>物质</h4><p>书上四个字：<strong>客观实在</strong>。列宁的定义解决了”什么叫客观实在”——<strong>不依赖于人的意识的就是客观的，就是客观实在</strong>。</p>
+<h4 id="运动"><a href="#运动" class="headerlink" title="运动"></a>运动</h4><p>&#x3D; <strong>一切变化</strong>（位置变化、想法变化、变高变胖都算）。</p>
+<p><strong>物质与运动不可分割</strong>——这是最容易出题的关系：</p>
+<ul>
+<li>只讲物质、不讲运动 → 你讲的是绝对静止的物质 → <strong>形而上学</strong></li>
+<li>只讲运动、不讲物质 → 抽象空洞的运动 → <strong>唯心主义</strong></li>
+</ul>
+<h4 id="静止"><a href="#静止" class="headerlink" title="静止"></a>静止</h4><p><strong>相对静止</strong>。运动是绝对的，静止是相对的。</p>
+<ul>
+<li>否认相对静止、只承认绝对运动 → <strong>相对主义诡辩论</strong></li>
+<li>老师举的例子：渣男说”我只爱你一个人，否则天打雷劈”，被抓包后说”发誓的那个是<strong>昨天的我</strong>，今天的我没发”——这就是”昨日之我非今日之我”的诡辩。</li>
+<li>正面例子：社会主义”处于并将长期处于初级阶段”&#x3D; 相对静止，但每天都在发展 &#x3D; 绝对运动。</li>
+</ul>
+<h4 id="时空"><a href="#时空" class="headerlink" title="时空"></a>时空</h4><ul>
+<li><strong>时间空间是物质运动的存在形式</strong>（这句话要背，可能考原句也可能考变体）</li>
+<li>时空的<strong>客观实在性是绝对的</strong>（不以人的意志为转移）</li>
+<li>但具体事物的时空是<strong>相对的</strong>（在一定条件下）</li>
+</ul>
+<h4 id="物质世界二重化（新增考点，还没出过题，要特别注意）"><a href="#物质世界二重化（新增考点，还没出过题，要特别注意）" class="headerlink" title="物质世界二重化（新增考点，还没出过题，要特别注意）"></a>物质世界二重化（新增考点，还没出过题，要特别注意）</h4><p>人类诞生之后，<strong>自然界中分化出了人类社会，客观世界中分化出了主观世界</strong>。</p>
+<h4 id="物质与意识的辩证关系"><a href="#物质与意识的辩证关系" class="headerlink" title="物质与意识的辩证关系"></a>物质与意识的辩证关系</h4><p>物质决定意识，意识反作用于物质。（”小朋友都会讲”，从来不难）</p>
+<h3 id="3-2-意识观（考点-9-12）"><a href="#3-2-意识观（考点-9-12）" class="headerlink" title="3.2 意识观（考点 9~12）"></a>3.2 意识观（考点 9~12）</h3><figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br></pre></td><td class="code"><pre><span class="line">意识观</span><br><span class="line">├─ *意识</span><br><span class="line">├─ *起源</span><br><span class="line">├─ *本质</span><br><span class="line">├─ *作用 ················· 考点9</span><br><span class="line">├─ *意识与人工智能 ······· 考点11</span><br><span class="line">└─ *世界的物质统一性 ····· 考点12</span><br></pre></td></tr></table></figure>
+
+<h4 id="意识的本质"><a href="#意识的本质" class="headerlink" title="意识的本质"></a>意识的本质</h4><p><strong>人脑的机能和属性</strong>。→ 石头没有意识，人工智能再聪明在书上也没有意识，机器人也没有意识。</p>
+<blockquote>
+<p>“机器人现在也能跳舞、能后空翻，我都不能后空翻，但他没有意识。”<br><strong>考试口径：意识是人所特有的专属产品。</strong></p>
+</blockquote>
+<h4 id="意识的起源"><a href="#意识的起源" class="headerlink" title="意识的起源"></a>意识的起源</h4><p>自然界发展的产物 + 人类社会发展的产物。（没什么可处理的）</p>
+<h4 id="意识的本质（内容-形式）"><a href="#意识的本质（内容-形式）" class="headerlink" title="意识的本质（内容&#x2F;形式）"></a>意识的本质（内容&#x2F;形式）</h4><ul>
+<li><strong>内容是客观的</strong>（你想的所有东西都来自客观世界）</li>
+<li><strong>形式是主观的</strong>（你在想什么，别人不知道，只有你自己知道）</li>
+</ul>
+<p>反证：如果生下来就关小黑屋，只给营养液养到 50 岁，看不见听不见——你脑子里什么都没有，因为没接触过客观世界。</p>
+<h4 id="意识的作用：能动"><a href="#意识的作用：能动" class="headerlink" title="意识的作用：能动"></a>意识的作用：能动</h4><p><strong>注意：是”能动”，不是”主动”。</strong></p>
+<ul>
+<li>能动 &#x3D; <strong>有计划、有目的、有创造性</strong> &#x3D; 有意识</li>
+<li>因为意识是人所特有的，所以”能动”这个词<strong>只能用在人身上</strong></li>
+</ul>
+<p><strong>两个必错表述（考过）：</strong></p>
+<ul>
+<li>❌ “自然界能动的……” —— 自然界没有意识</li>
+<li>❌ “机器人能动的……” —— 机器人没有意识</li>
+<li>✅ 只有”人有意识地&#x2F;能动地……”</li>
+</ul>
+<h4 id="意识与人工智能（2021-版教材新增，连续考多年，今年大概率还考）"><a href="#意识与人工智能（2021-版教材新增，连续考多年，今年大概率还考）" class="headerlink" title="意识与人工智能（2021 版教材新增，连续考多年，今年大概率还考）"></a>意识与人工智能（2021 版教材新增，连续考多年，今年大概率还考）</h4><p><strong>把握一个点就够：人工智能无法超越人类。</strong></p>
+<blockquote>
+<p>原话：”你认不认可不重要，反正你考试的时候按书上的去选就行了。”</p>
+</blockquote>
+<p>老师感慨：2021 版教材加这个考点时，讲课连例子都举不出来；几年后 AI 都能出短剧了，当年被嘲笑”人工智障”，现在看很有前瞻性。</p>
+<h4 id="世界的物质统一性"><a href="#世界的物质统一性" class="headerlink" title="世界的物质统一性"></a>世界的物质统一性</h4><p><strong>世界是统一的，统一于物质；它的统一是多样性的统一。</strong></p>
+<p>追本溯源，自然界、人类社会、人的意识最终都是物质的。选择题会带一句，记住”世界统一于物质”就够了。</p>
+<h3 id="3-3-三原理（考点-9-12）"><a href="#3-3-三原理（考点-9-12）" class="headerlink" title="3.3 三原理（考点 9~12）"></a>3.3 三原理（考点 9~12）</h3><table>
+<thead>
+<tr>
+<th>原理</th>
+<th>一句话</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>物质与意识的辩证关系</td>
+<td>物质决定意识，意识反作用于物质</td>
+</tr>
+<tr>
+<td>主观能动性与客观规律性</td>
+<td>要尊重客观规律，又要发挥主观能动性</td>
+</tr>
+<tr>
+<td>世界的物质统一性</td>
+<td>世界统一于物质（唯物论”一锤定音”的收尾）</td>
+</tr>
+</tbody></table>
+<hr>
+<h2 id="4-第一章-·-辩证法（考点-13-20）★★★"><a href="#4-第一章-·-辩证法（考点-13-20）★★★" class="headerlink" title="4. 第一章 · 辩证法（考点 13~20）★★★"></a>4. 第一章 · 辩证法（考点 13~20）★★★</h2><h3 id="4-0-记忆口诀：二三五"><a href="#4-0-记忆口诀：二三五" class="headerlink" title="4.0 记忆口诀：二三五"></a>4.0 记忆口诀：二三五</h3><figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br></pre></td><td class="code"><pre><span class="line">辩证法</span><br><span class="line">├─ 二特征</span><br><span class="line">│   ├─ *原理-普遍联系 ······· 考点13</span><br><span class="line">│   └─ *原理-变化发展 ······· 考点14</span><br><span class="line">├─ 三规律</span><br><span class="line">│   ├─ *对立统一规律 ········ 考点15 &amp; 16</span><br><span class="line">│   ├─ *量变质变规律 ········ 考点17</span><br><span class="line">│   └─ *否定之否定规律 ······ 考点17</span><br><span class="line">├─ 五范畴（考点18）</span><br><span class="line">│   ├─ *内容 VS 形式</span><br><span class="line">│   ├─ *本质 VS 现象</span><br><span class="line">│   ├─ *原因 VS 结果</span><br><span class="line">│   ├─ *必然 VS 偶然</span><br><span class="line">│   └─ *现实 VS 可能</span><br><span class="line">├─ *唯物辩证法 ·············· 考点19</span><br><span class="line">└─ *六大思维能力 ············ 考点20</span><br></pre></td></tr></table></figure>
+
+<blockquote>
+<p>2 + 3 &#x3D; 5，所以叫”二三五”。</p>
+</blockquote>
+<h3 id="4-1-两大特征"><a href="#4-1-两大特征" class="headerlink" title="4.1 两大特征"></a>4.1 两大特征</h3><h4 id="普遍联系（考点-13）"><a href="#普遍联系（考点-13）" class="headerlink" title="普遍联系（考点 13）"></a>普遍联系（考点 13）</h4><p><strong>四个”性”：</strong></p>
+<ol>
+<li><strong>客观性</strong> —— 联系不是你想出来的，不是主观臆想的</li>
+<li><strong>普遍性</strong> —— 万事万物都普遍联系</li>
+<li><strong>多样性</strong> —— 有必然的&#x2F;偶然的、直接的&#x2F;间接的、本质的&#x2F;非本质的</li>
+<li><strong>条件性</strong> —— 有有利条件、不利条件</li>
+</ol>
+<p><strong>老师举的例子（很生动，可当分析题素材）</strong>：美国 AI 公司建数据中心 → 大量订芯片 → 芯片厂产能就那么多（投入巨大 + 技术门槛）→ 8 个车间 7 个做 AI 芯片 → 其他芯片产能没了 → 你买手机涨 1000~2000 块。”你说这跟我有什么关系？”——世界是普遍联系的。</p>
+<p><strong>方法论</strong>：看问题要有全局观，别只盯着自己一亩三分地。进公司看一个人，不能只看他能力，还要看他跟谁关系好、人脉网络什么样（”有些人能力很差，可能是老板的外甥”）。</p>
+<h4 id="变化发展（考点-14）"><a href="#变化发展（考点-14）" class="headerlink" title="变化发展（考点 14）"></a>变化发展（考点 14）</h4><p><strong>新事物的产生、旧事物的灭亡。</strong></p>
+<p><strong>关键：判断新事物用的是”历史的维度”——符合历史发展方向的才是新事物。</strong></p>
+<blockquote>
+<p>反例：新出的 iPhone 28，如果连 5G 都用不了、存储装不下游戏、拍照像马赛克、看视频一直转圈——那它也只能叫<strong>旧事物</strong>，因为不符合历史发展方向。</p>
+</blockquote>
+<p><strong>方法论</strong>：看人不要只看当下。别人突然起号了、发达了，你要看看人家之前承受了什么。<strong>“没有根基的成功一定不持久。了解过去才能更好地预见未来。”</strong></p>
+<p><strong>易错题示例</strong>：”事物之间的联系是主观的” —— 这句话就是唯心主义，一看就该知道错。老师原话：”如果你此时此刻还完全感觉不到他有问题，听书一句劝——吃点好的。”</p>
+<h3 id="4-2-三大规律"><a href="#4-2-三大规律" class="headerlink" title="4.2 三大规律"></a>4.2 三大规律</h3><h4 id="对立统一规律（考点-15-16）"><a href="#对立统一规律（考点-15-16）" class="headerlink" title="对立统一规律（考点 15 &amp; 16）"></a>对立统一规律（考点 15 &amp; 16）</h4><p>矛盾 &#x3D; 对立统一 &#x3D; <strong>同一性 + 斗争性</strong></p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>含义</th>
+<th>关键词</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>同一性</td>
+<td>矛盾双方相互依存、相互贯通、相互转化</td>
+<td>依存</td>
+</tr>
+<tr>
+<td>斗争性</td>
+<td>相互排斥、相互分离</td>
+<td>排斥</td>
+</tr>
+</tbody></table>
+<p>例子：没有观众就没有演员，没有学生就没有老师；没有坏人也就无所谓好人，没有战争也就无所谓和平。</p>
+<p><strong>考情（重要）</strong>：</p>
+<ul>
+<li><strong>选择题不怎么考这一块</strong>。17 年只考过一道单选题”白马非马”，考的其实是共性个性。</li>
+<li><strong>分析题特别喜欢考矛盾</strong>，而且分析题<strong>有套路模板</strong>——“他们既有区别又有联系，区别是……同一性指……斗争性指……”，套公式背下来就能拿下。</li>
+<li>原话：”最难的永远是选择题。”</li>
+</ul>
+<p><strong>矛盾普遍性 &#x2F; 特殊性 &#x3D; 共性 &#x2F; 个性。</strong> 矛盾无处不在、无时不有。</p>
+<p>老师延伸：人生就是遇到问题、解决问题的过程。有钱的有有钱的烦恼，没工作的有没工作的烦恼——“哪怕你说我人生太顺了，最终也有时间来惩罚你，到今天为止也没有谁长生不老。”（追求长生的皇帝最后结局都一样，反而更痛苦。）所以哲学家普遍长寿——<strong>格局</strong>。</p>
+<h4 id="量变质变规律（考点-17）"><a href="#量变质变规律（考点-17）" class="headerlink" title="量变质变规律（考点 17）"></a>量变质变规律（考点 17）</h4><ul>
+<li><strong>量变</strong>：数量的改变、排列秩序的改变</li>
+<li><strong>质变</strong>：性质的变化</li>
+</ul>
+<p>老师的例子：买漫画——七龙珠、圣传（90 年代老二次元，代购一套正版一千块）、GTO 麻辣教师（”我之所以成为老师，就是因为看了这套漫画”）、死亡笔记、进击的巨人、压人、死神……”你看，量变引起质变，我现在基本上小有收藏。”</p>
+<h4 id="否定之否定规律（考点-17）"><a href="#否定之否定规律（考点-17）" class="headerlink" title="否定之否定规律（考点 17）"></a>否定之否定规律（考点 17）</h4><p><strong>肯定 → 否定 → 否定之否定。</strong></p>
+<p><strong>关键问题：为什么不是”肯定→否定→肯定→否定”这样循环？</strong></p>
+<p>因为<strong>否定之否定已经不是原来的肯定了</strong>。老师用恋爱解释：</p>
+<ul>
+<li>喜欢一个人时，他干什么都好，缺点全被屏蔽（<strong>肯定</strong>，片面的）</li>
+<li>关系破裂、形象崩塌，只想到最不堪的那一面，走到另一个极端（<strong>否定</strong>，还是片面的）</li>
+<li>时间抚平伤口，又想起当年的好，世纪大和解（<strong>否定之否定</strong>）——但这时你<strong>既知道好也知道不好，既知道优点也知道缺点</strong>，你成熟了，不再是原来那个片面的肯定</li>
+</ul>
+<p><strong>“螺旋式上升、波浪式前进。”</strong></p>
+<p><strong>考情：从来没考过</strong>，只作为<strong>干扰选项</strong>出现，分析题也不考。原理本身复杂，性价比低。</p>
+<h3 id="4-3-五大范畴（考点-18）"><a href="#4-3-五大范畴（考点-18）" class="headerlink" title="4.3 五大范畴（考点 18）"></a>4.3 五大范畴（考点 18）</h3><table>
+<thead>
+<tr>
+<th>范畴</th>
+<th>定义</th>
+<th>老师的例子</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>内容 VS 形式</strong></td>
+<td>内容是组成事物的要素；形式是要素排列的方式</td>
+<td>一个人的学历、爱好、工作 &#x3D; 内容；他穿休闲装还是西装 &#x3D; 形式</td>
+</tr>
+<tr>
+<td><strong>本质 VS 现象</strong></td>
+<td>本质是事物内在联系，稳定不变；现象是外在表现，多变易逝</td>
+<td>穿带领子还是不带 &#x3D; 现象（变）；”我就是 real” &#x3D; 本质（不变）</td>
+</tr>
+<tr>
+<td><strong>原因 VS 结果</strong></td>
+<td>引起现象的现象叫原因；被现象引起的现象叫结果</td>
+<td>看了那套漫画 + 家庭 + 人际关系 → 造就今天的我</td>
+</tr>
+<tr>
+<td><strong>必然 VS 偶然</strong></td>
+<td>必然是确定不移的趋势；偶然是可能这样也可能那样的趋势</td>
+<td>只要考研还在，我必然继续教；但如果粉丝涨起来，我有可能去开蛋饼店（”张三蛋饼”，门口贴马克思主义标语，套餐叫”对立统一””否定之否定”）</td>
+</tr>
+<tr>
+<td><strong>现实 VS 可能</strong></td>
+<td>现实是当下的客观存在</td>
+<td>我现在是考研政治老师；未来也许蛋饼集团港股上市</td>
+</tr>
+</tbody></table>
+<p><strong>考情</strong>：</p>
+<ul>
+<li><strong>分析题只考过”必然偶然”</strong>（而且是很偶然的原因考的）</li>
+<li><strong>选择题近十年只考过”必然偶然”</strong>；往前十年”原因和结果”也考过</li>
+<li>其余基本没出过题，重点是理解它们内在逻辑一以贯之</li>
+</ul>
+<h3 id="4-4-唯物辩证法-六大思维能力（考点-19、20）"><a href="#4-4-唯物辩证法-六大思维能力（考点-19、20）" class="headerlink" title="4.4 唯物辩证法 &#x2F; 六大思维能力（考点 19、20）"></a>4.4 唯物辩证法 &#x2F; 六大思维能力（考点 19、20）</h3><p>导图上有节点，视频里没展开讲。</p>
+<hr>
+<h2 id="5-第二章-·-实践与认识及其发展规律"><a href="#5-第二章-·-实践与认识及其发展规律" class="headerlink" title="5. 第二章 · 实践与认识及其发展规律"></a>5. 第二章 · 实践与认识及其发展规律</h2><h3 id="5-0-章框架"><a href="#5-0-章框架" class="headerlink" title="5.0 章框架"></a>5.0 章框架</h3><figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br></pre></td><td class="code"><pre><span class="line">第二章 实践与认识及其发展规律</span><br><span class="line">│</span><br><span class="line">├─ 实践与认识 ·············· 考点21~25  ★★★</span><br><span class="line">│   ├─ 实践观 —— 本质 / 特征 / 要素 / 关系 / 类型</span><br><span class="line">│   └─ 认识观 —— 本质 / 路线 / 阶段 / 因素 / 飞跃</span><br><span class="line">│</span><br><span class="line">├─ 真理与价值 ·············· 考点26~31  ★★★</span><br><span class="line">│   ├─ 真理观 —— 本质 / 特性 / 标准</span><br><span class="line">│   └─ 价值观 —— 本质 / 特性 / 评价</span><br><span class="line">│</span><br><span class="line">└─ 认识世界和改造世界 ······ 考点32~33</span><br><span class="line">    ├─ 必然 VS 自由</span><br><span class="line">    ├─ 守正 VS 创新</span><br><span class="line">    └─ 改造客观世界 VS 改造主观世界</span><br></pre></td></tr></table></figure>
+
+<blockquote>
+<p>老师自评：”我这个才叫真正的思维导图——<strong>要把不重要的都剥离开来，露出最核心最内核的东西</strong>。只是把书上考点换个形式表现出来的，看上去乱七八糟的，那不叫思维导图。”</p>
+</blockquote>
+<h3 id="5-1-实践观（考点-21-25）"><a href="#5-1-实践观（考点-21-25）" class="headerlink" title="5.1 实践观（考点 21~25）"></a>5.1 实践观（考点 21~25）</h3><h4 id="本质（必背，分析题考过）"><a href="#本质（必背，分析题考过）" class="headerlink" title="本质（必背，分析题考过）"></a>本质（必背，分析题考过）</h4><p><strong>实践是人类能动地改造世界的社会性的物质活动。</strong></p>
+<h4 id="三特征"><a href="#三特征" class="headerlink" title="三特征"></a>三特征</h4><p><strong>客观实在性、自觉能动性、社会历史性</strong></p>
+<h4 id="三要素"><a href="#三要素" class="headerlink" title="三要素"></a>三要素</h4><p><strong>主体、客体、中介</strong> —— “主体通过中介作用于客体，就是实践”</p>
+<h4 id="三关系"><a href="#三关系" class="headerlink" title="三关系"></a>三关系</h4><p><strong>实践关系（改造与被改造，最重要）、认识关系、价值关系</strong></p>
+<h4 id="三类型"><a href="#三类型" class="headerlink" title="三类型"></a>三类型</h4><ol>
+<li><strong>物质生产实践</strong>（最重要，马克思最关注——“你得先活下来，再考虑别的事情”）</li>
+<li>社会政治实践</li>
+<li>科学文化实践</li>
+</ol>
+<blockquote>
+<p>老师反复强调：<strong>“书上都是三个特征、三个要素、三个关系、三个类型，每个东西你理解了就行，记住了、理解了就行，不要去背——又没有名词解释，你背它干什么。”</strong></p>
+</blockquote>
+<h3 id="5-2-认识观（考点-24-25）"><a href="#5-2-认识观（考点-24-25）" class="headerlink" title="5.2 认识观（考点 24~25）"></a>5.2 认识观（考点 24~25）</h3><h4 id="本质（必背，分析题考过）-1"><a href="#本质（必背，分析题考过）-1" class="headerlink" title="本质（必背，分析题考过）"></a>本质（必背，分析题考过）</h4><p><strong>认识是主体在实践基础上对客体的能动反映。</strong></p>
+<h4 id="两条路线"><a href="#两条路线" class="headerlink" title="两条路线"></a>两条路线</h4><table>
+<thead>
+<tr>
+<th></th>
+<th>路线</th>
+<th>含义</th>
+<th>例子</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>唯物</td>
+<td><strong>反映论</strong></td>
+<td>先接触事物，才有意识</td>
+<td>先摸到鼠标，才有”鼠标”这个概念</td>
+</tr>
+<tr>
+<td>唯心</td>
+<td><strong>先验论</strong></td>
+<td>生而知之 &#x2F; 上帝启示</td>
+<td>宿舍里的”恋爱大师”，自己没谈过恋爱却指导别人</td>
+</tr>
+</tbody></table>
+<h4 id="两个阶段"><a href="#两个阶段" class="headerlink" title="两个阶段"></a>两个阶段</h4><table>
+<thead>
+<tr>
+<th></th>
+<th>阶段</th>
+<th>特点</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>感性认识</td>
+<td>初级阶段</td>
+<td><strong>直接性</strong></td>
+</tr>
+<tr>
+<td>理性认识</td>
+<td>高级阶段</td>
+<td><strong>间接性</strong></td>
+</tr>
+</tbody></table>
+<p>老师自嘲式举例：被外表和声音吸引 &#x3D; 感性认识（肤浅）；听多了课、理解深了，发现”不光有一个有趣的皮囊，更重要的是有一个有趣的灵魂” &#x3D; 理性认识。</p>
+<h4 id="两个因素"><a href="#两个因素" class="headerlink" title="两个因素"></a>两个因素</h4><ul>
+<li><strong>理性因素</strong></li>
+<li><strong>非理性因素</strong>（最新教材只强调这个）：情感、意志<ul>
+<li>例子：热血漫主角被打到奄奄一息，靠”亲情友情爱情”重新站起来——这就是非理性因素</li>
+<li><strong>非理性有推动作用也有阻碍作用</strong>（看问题要辩证）</li>
+</ul>
+</li>
+</ul>
+<h4 id="两次飞跃"><a href="#两次飞跃" class="headerlink" title="两次飞跃"></a>两次飞跃</h4><ol>
+<li><strong>感性认识 → 理性认识</strong>（第一次飞跃）</li>
+<li><strong>理性认识 → 实践</strong>（第二次飞跃，<strong>更重要</strong>——认识世界是为了改造世界，认识要靠实践检验）</li>
+</ol>
+<h4 id="实践决定认识"><a href="#实践决定认识" class="headerlink" title="实践决定认识"></a>实践决定认识</h4><p><strong>实践是认识的来源、动力、目的、检验标准。</strong></p>
+<blockquote>
+<p>“实践、认识、再实践、再认识，循环往复以至无穷。”</p>
+</blockquote>
+<h3 id="5-3-真理观（考点-26-29）"><a href="#5-3-真理观（考点-26-29）" class="headerlink" title="5.3 真理观（考点 26~29）"></a>5.3 真理观（考点 26~29）</h3><h4 id="本质"><a href="#本质" class="headerlink" title="本质"></a>本质</h4><p><strong>真理是对客观事物及其规律的正确反映。</strong></p>
+<h4 id="三个特性"><a href="#三个特性" class="headerlink" title="三个特性"></a>三个特性</h4><ol>
+<li><strong>客观性</strong>（我们是唯物主义战士）</li>
+<li><strong>一元性</strong> —— “真相只有一个”（对特定事物的正确认识只有一个）</li>
+<li><strong>绝对性和相对性</strong> —— 例子：”在实数域里 1+1&#x3D;2” 绝对正确，但前面有”在实数域里”这个条件，所以是相对的</li>
+</ol>
+<h4 id="标准"><a href="#标准" class="headerlink" title="标准"></a>标准</h4><p><strong>实践是检验真理的唯一标准。</strong></p>
+<h4 id="真理和谬误"><a href="#真理和谬误" class="headerlink" title="真理和谬误"></a>真理和谬误</h4><p>既有区别又有联系：真理是正确的认识，谬误是歪曲的反映，<strong>相互依存、相互转化</strong>。</p>
+<h3 id="5-4-价值观（考点-30-31）"><a href="#5-4-价值观（考点-30-31）" class="headerlink" title="5.4 价值观（考点 30~31）"></a>5.4 价值观（考点 30~31）</h3><h4 id="价值的本质"><a href="#价值的本质" class="headerlink" title="价值的本质"></a>价值的本质</h4><p><strong>价值 &#x3D; 主体的需要 + 客体的特性（能满足需要）</strong>，两者”一拍即合”才叫有价值。</p>
+<p>老师的例子：老二次元不需要小叶紫檀手串（”你送我这个我也不喜欢，对我毫无价值”），但送手办、送阿尼亚就非常喜欢。</p>
+<h4 id="价值的特性"><a href="#价值的特性" class="headerlink" title="价值的特性"></a>价值的特性</h4><ol>
+<li><strong>主体性</strong>（以主体为中心）</li>
+<li><strong>客观性</strong>（有没有这个需要、能不能满足，是客观的，不以人的意志为转移）</li>
+<li><strong>多维性</strong>（同一个东西，不同人需求不同）</li>
+<li><strong>社会历史性</strong>（随历史阶段和社会条件变化）</li>
+</ol>
+<p><strong>多维性的经典例子（iPhone 折叠屏）</strong>：你打电话真的需要两万、八万块的东西吗？小灵通也能打电话。买这种手机的人，价值<strong>一定不是手机本身</strong>——是打开那一刻，在饭局上”唰”地展开、护在脸上接电话，让所有人都看见。<strong>“你以为苹果卖的是手机吗？它非常清楚自己卖的是情绪价值。”</strong></p>
+<p><strong>社会历史性的例子</strong>：过两年出了更新的手机，你拿今年这款出来，反而成了被嘲笑的对象。</p>
+<h4 id="价值评价"><a href="#价值评价" class="headerlink" title="价值评价"></a>价值评价</h4><p><strong>“这是我们考试最喜欢考的部分，这两年天天考。”</strong></p>
+<h3 id="5-5-认识世界和改造世界（考点-32-33）"><a href="#5-5-认识世界和改造世界（考点-32-33）" class="headerlink" title="5.5 认识世界和改造世界（考点 32~33）"></a>5.5 认识世界和改造世界（考点 32~33）</h3><ul>
+<li>必然 VS 自由</li>
+<li>守正 VS 创新</li>
+<li>改造客观世界 VS 改造主观世界</li>
+</ul>
+<p><strong>总结句：任何实践都是真理性和价值性的统一，即合规律性和合目的性的统一。</strong></p>
+<hr>
+<h2 id="6-第三章-·-人类社会及其发展规律"><a href="#6-第三章-·-人类社会及其发展规律" class="headerlink" title="6. 第三章 · 人类社会及其发展规律"></a>6. 第三章 · 人类社会及其发展规律</h2><h3 id="6-0-章框架"><a href="#6-0-章框架" class="headerlink" title="6.0 章框架"></a>6.0 章框架</h3><figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br></pre></td><td class="code"><pre><span class="line">第三章</span><br><span class="line">├─ 唯物史观 ················ 考点34~38  ★★★</span><br><span class="line">│   ├─ 社会存在</span><br><span class="line">│   └─ 社会意识</span><br><span class="line">├─ 社会历史发展的动力 ······ 考点39~41</span><br><span class="line">│   ├─ 根本动力 / 直接动力 / 重要动力 / 重要力量</span><br><span class="line">└─ 群众史观 ················ 考点42~44  ★★★</span><br><span class="line">    ├─ 人民群众</span><br><span class="line">    └─ 个人作用</span><br></pre></td></tr></table></figure>
+
+<h3 id="6-1-唯物史观（考点-34-38）"><a href="#6-1-唯物史观（考点-34-38）" class="headerlink" title="6.1 唯物史观（考点 34~38）"></a>6.1 唯物史观（考点 34~38）</h3><h4 id="考点分布"><a href="#考点分布" class="headerlink" title="考点分布"></a>考点分布</h4><table>
+<thead>
+<tr>
+<th>考点</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>考点 34</td>
+<td>社会存在 &#x2F; 社会意识</td>
+</tr>
+<tr>
+<td>考点 35</td>
+<td>生产力 &#x2F; 生产关系</td>
+</tr>
+<tr>
+<td>考点 36</td>
+<td>经济基础 &#x2F; 上层建筑</td>
+</tr>
+<tr>
+<td>考点 37</td>
+<td><strong>普遍交往和世界历史</strong>（新增，还没考过，注意）</td>
+</tr>
+<tr>
+<td>考点 38</td>
+<td>社会形态的内涵更替 &#x2F; 社会进步和人的发展 &#x2F; 文明及其文明多样性（新增）</td>
+</tr>
+</tbody></table>
+<h4 id="总结构图（这张图最重要，逐层看）"><a href="#总结构图（这张图最重要，逐层看）" class="headerlink" title="总结构图（这张图最重要，逐层看）"></a>总结构图（这张图最重要，逐层看）</h4><figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br></pre></td><td class="code"><pre><span class="line">社会存在（物质方面）</span><br><span class="line">├─ 自然地理环境</span><br><span class="line">├─ 人口因素</span><br><span class="line">└─ 物质生产方式 ──── 决定 ────→ 生产力 / 生产关系</span><br><span class="line">                                  │</span><br><span class="line">        ┌─────────────────────────┘</span><br><span class="line">        ↓ 决定</span><br><span class="line">   社会意识（精神方面）          ↑ 反作用</span><br><span class="line">├─ 社会心理</span><br><span class="line">└─ 社会意识形式</span><br><span class="line">    ├─ 意识形态 ──────── 观念上层建筑（同一个东西）</span><br><span class="line">    └─ 非意识形态</span><br></pre></td></tr></table></figure>
+
+<h4 id="社会存在-vs-社会意识"><a href="#社会存在-vs-社会意识" class="headerlink" title="社会存在 vs 社会意识"></a>社会存在 vs 社会意识</h4><ul>
+<li><strong>社会存在 &#x3D; 社会生活的物质方面</strong>：自然地理环境、人口因素、物质生产方式</li>
+<li><strong>社会意识 &#x3D; 社会生活的精神方面</strong>：社会心理、社会意识形式</li>
+<li><strong>社会存在决定社会意识，社会意识反作用于社会存在</strong></li>
+<li>地理环境和人口因素只能起<strong>加速或延缓</strong>作用，<strong>物质生产方式起决定作用</strong><ul>
+<li>原话：”人多人少不重要，只要生产力足够先进；自然环境好差不重要，生产方式的先进才是关键。”</li>
+</ul>
+</li>
+</ul>
+<h4 id="生产力（三要素）"><a href="#生产力（三要素）" class="headerlink" title="生产力（三要素）"></a>生产力（三要素）</h4><figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><span class="line">生产力</span><br><span class="line">├─ 劳动资料 ─┐</span><br><span class="line">├─ 劳动对象 ─┴→ 合称「生产资料」</span><br><span class="line">└─ 劳动者</span><br></pre></td></tr></table></figure>
+<p>“人拿着工具作用在一个对象上，这就是生产力。”水平差距：一个人一亩地用手刨 &#x2F; 一百亩地用拖拉机 &#x2F; 一千亩地用高科技。</p>
+<h4 id="生产关系（三方面）"><a href="#生产关系（三方面）" class="headerlink" title="生产关系（三方面）"></a>生产关系（三方面）</h4><ol>
+<li><strong>生产资料所有制关系</strong>（最重要——公有还是私有）</li>
+<li>生产中人与人的关系（私有制 → 雇佣关系；公有制 → 同志，平等）</li>
+<li>产品分配关系</li>
+</ol>
+<p><strong>生产关系 &#x3D; 经济基础</strong>（”它还有一个名字叫经济基础”）</p>
+<h4 id="上层建筑"><a href="#上层建筑" class="headerlink" title="上层建筑"></a>上层建筑</h4><figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">上层建筑</span><br><span class="line">├─ 政治上层建筑</span><br><span class="line">└─ 观念上层建筑（= 意识形态）</span><br></pre></td></tr></table></figure>
+<ul>
+<li><strong>意识形态</strong>：政治法律、哲学、道德、艺术、宗教等，<strong>成体系的、带阶级性</strong></li>
+<li><strong>非意识形态</strong>：自然科学、语言学，<strong>没有阶级性</strong></li>
+</ul>
+<h4 id="两组”决定-反作用”"><a href="#两组”决定-反作用”" class="headerlink" title="两组”决定&#x2F;反作用”"></a>两组”决定&#x2F;反作用”</h4><ul>
+<li>生产力 <strong>决定</strong> 生产关系，生产关系 <strong>反作用</strong> 生产力</li>
+<li>经济基础 <strong>决定</strong> 上层建筑，上层建筑 <strong>反作用</strong> 经济基础</li>
+</ul>
+<h4 id="新增考点提醒（重点）"><a href="#新增考点提醒（重点）" class="headerlink" title="新增考点提醒（重点）"></a>新增考点提醒（重点）</h4><ul>
+<li><strong>普遍交往和世界历史</strong>（考点 37）—— 新增，还没考过</li>
+<li><strong>社会进步和人的发展</strong> —— 新增，还没考过</li>
+<li><strong>社会形态的内涵更替</strong>（考点 38）、<strong>文明及其文明多样性</strong> —— 新增</li>
+<li>老师特别说明：”课本上有四个新增考点，<strong>这个考过了，这个还没考过</strong>，要特别注意。没有什么花里胡哨的。”</li>
+</ul>
+<h3 id="6-2-社会历史发展的动力（考点-39-41）"><a href="#6-2-社会历史发展的动力（考点-39-41）" class="headerlink" title="6.2 社会历史发展的动力（考点 39~41）"></a>6.2 社会历史发展的动力（考点 39~41）</h3><figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br></pre></td><td class="code"><pre><span class="line">社会发展的动力系统</span><br><span class="line">├─ 根本动力 ─── 社会基本矛盾：生产力和生产关系、</span><br><span class="line">│                            经济基础和上层建筑的矛盾</span><br><span class="line">├─ 直接动力 ─── 阶级斗争（阶级社会发展）</span><br><span class="line">├─ 重要动力 ─── 社会革命</span><br><span class="line">│   ├─ 革命：推翻旧制度旧社会，建立新制度新社会（狭义，不考）</span><br><span class="line">│   └─ 改革：虽然不变更根本制度，但对体制机制进行深刻改造，</span><br><span class="line">│            并对社会进步有深远影响（广义）</span><br><span class="line">└─ 重要力量</span><br><span class="line">    ├─ 科学技术：推动经济和社会发展的强大杠杆</span><br><span class="line">    └─ 文化：广义的文化指人类的社会实践活动及其产物，</span><br><span class="line">              狭义的文化指人类的精神生产活动及其结果</span><br></pre></td></tr></table></figure>
+
+<p><strong>考情</strong>：这一节”这不考、那也不考”，真正考的是<strong>根本动力</strong>和<strong>重要力量（文化）</strong>。老师提到”文化自信现在很流行”。</p>
+<h3 id="6-3-群众史观（考点-42-44）★★★"><a href="#6-3-群众史观（考点-42-44）★★★" class="headerlink" title="6.3 群众史观（考点 42~44）★★★"></a>6.3 群众史观（考点 42~44）★★★</h3><figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br></pre></td><td class="code"><pre><span class="line">群众史观  VS  英雄史观</span><br><span class="line">     │</span><br><span class="line">     └─ 作用</span><br><span class="line">         ├─ 群众（人民群众）—— 创造历史</span><br><span class="line">         └─ 个人</span><br><span class="line">             ├─ 普通个人 —— 作用小些</span><br><span class="line">             └─ 历史人物 —— 作用大些</span><br><span class="line">                 ├─ 杰出人物 —— 推动历史前进的进步作用</span><br><span class="line">                 └─ 反动人物 —— 阻碍历史进步的反动作用</span><br></pre></td></tr></table></figure>
+
+<p><strong>核心一句话：人民群众创造历史，所以叫群众史观。</strong></p>
+<blockquote>
+<p>老师提醒：这一节”就是搞清楚一些概念，不难，就是烦”。看《小橙书》第 58 页。</p>
+</blockquote>
+<hr>
+<h2 id="7-老师给的做题技巧（散落在全片，集中列一遍）"><a href="#7-老师给的做题技巧（散落在全片，集中列一遍）" class="headerlink" title="7. 老师给的做题技巧（散落在全片，集中列一遍）"></a>7. 老师给的做题技巧（散落在全片，集中列一遍）</h2><table>
+<thead>
+<tr>
+<th>#</th>
+<th>技巧</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1</td>
+<td><strong>同义替换</strong></td>
+<td>辩证法 &#x3D; 全面&#x2F;联系&#x2F;发展；形而上学 &#x3D; 片面&#x2F;孤立&#x2F;静止。看到术语先翻译成大白话</td>
+</tr>
+<tr>
+<td>2</td>
+<td><strong>看表述定立场</strong></td>
+<td>“事物之间的联系是主观的” → 一看就是唯心主义，错</td>
+</tr>
+<tr>
+<td>3</td>
+<td><strong>“能动”只能给人</strong></td>
+<td>“自然界能动的””机器人能动的”必错（考过）</td>
+</tr>
+<tr>
+<td>4</td>
+<td><strong>AI 题按书上选</strong></td>
+<td>人工智能无法超越人类——“你认不认可不重要”</td>
+</tr>
+<tr>
+<td>5</td>
+<td><strong>新事物看历史维度</strong></td>
+<td>不符合历史发展方向的，再新也是旧事物</td>
+</tr>
+<tr>
+<td>6</td>
+<td><strong>新增考点优先</strong></td>
+<td>物质世界二重化、普遍交往和世界历史、社会进步和人的发展，还没出过题</td>
+</tr>
+<tr>
+<td>7</td>
+<td><strong>不考的地方别纠结</strong></td>
+<td>可知&#x2F;不可知（17 年后没考过）、否定之否定（从没考过，只当干扰项）、辩证法五范畴（只考必然偶然）</td>
+</tr>
+<tr>
+<td>8</td>
+<td><strong>分析题有模板</strong></td>
+<td>矛盾分析题就是”既有区别又有联系 + 同一性 + 斗争性”，套公式能拿下</td>
+</tr>
+<tr>
+<td>9</td>
+<td><strong>选择题才是难点</strong></td>
+<td>“最难的永远是选择题”</td>
+</tr>
+</tbody></table>
+<hr>
+<h2 id="8-复习方法：这张图怎么用"><a href="#8-复习方法：这张图怎么用" class="headerlink" title="8. 复习方法：这张图怎么用"></a>8. 复习方法：这张图怎么用</h2><p>老师最后给的具体动作（重要，别只收藏不做）：</p>
+<ol>
+<li><strong>先记框架</strong>，不要一上来背细节。先能默出”三章 → 各章分几块 → 每块有哪些考点”。</li>
+<li><strong>看图说话</strong>：对着导图，不用一字不差，把大概意思说出来，说得出来就说明通了。</li>
+<li><strong>手写一遍</strong>：把标红标粗的部分，用自己的话在<strong>大白纸</strong>上展开手写。原话——“现在的人考试最后还靠你写，不要借助电脑。你把东西存在手机上、存在电脑上，他再也不打开了。<strong>自己写的才是自己的。</strong>“</li>
+<li><strong>每天抄一句</strong>：”你花什么时间呢？今天写一句，明天写一句，我 90 多天写不完吗？没有遗憾了。”</li>
+<li><strong>别要求完美</strong>：”没有一个人可以做到完美了才能去（考试）。就像打游戏新赛季，我不可能对新英雄了解得多透彻，先选先耍嘛。”</li>
+</ol>
+<hr>
+<h2 id="9-资料获取"><a href="#9-资料获取" class="headerlink" title="9. 资料获取"></a>9. 资料获取</h2><p>视频里反复出现的一行字：<strong>在”老地方”回复关键词【马哲】，领取同款思维导图。</strong></p>
+<p>（UP 主自己的渠道，视频没说具体是哪个平台，评论区也有学员在问。）</p>
+<hr>
+<h2 id="附：一页速查表"><a href="#附：一页速查表" class="headerlink" title="附：一页速查表"></a>附：一页速查表</h2><table>
+<thead>
+<tr>
+<th>章节</th>
+<th>板块</th>
+<th>核心记忆点</th>
+<th>考点</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>一</td>
+<td>哲学分类</td>
+<td>何为第一性（唯物&#x2F;唯心）+ 有无同一性（可知&#x2F;不可知）；怎样存在（辩证法&#x2F;形而上学）</td>
+<td>5</td>
+</tr>
+<tr>
+<td>一</td>
+<td>唯物论</td>
+<td>两观三原理；物质&#x3D;客观实在；运动&#x3D;一切变化；静止&#x3D;相对；意识&#x3D;人脑机能；能动只能给人</td>
+<td>6~12</td>
+</tr>
+<tr>
+<td>一</td>
+<td>辩证法</td>
+<td>二三五：普遍联系+变化发展 &#x2F; 对立统一+量变质变+否定之否定 &#x2F; 五范畴</td>
+<td>13~20</td>
+</tr>
+<tr>
+<td>二</td>
+<td>实践观</td>
+<td>本质必背：能动改造世界的社会性物质活动；三特征三要素三关系三类型</td>
+<td>21~25</td>
+</tr>
+<tr>
+<td>二</td>
+<td>认识观</td>
+<td>本质必背：实践基础上对客体的能动反映；反映论 vs 先验论；感性→理性→实践</td>
+<td>24~25</td>
+</tr>
+<tr>
+<td>二</td>
+<td>真理观</td>
+<td>正确反映；客观性&#x2F;一元性&#x2F;绝对相对；实践是唯一标准</td>
+<td>26~29</td>
+</tr>
+<tr>
+<td>二</td>
+<td>价值观</td>
+<td>主体需要 + 客体特性；主体性&#x2F;客观性&#x2F;多维性&#x2F;社会历史性；价值评价最爱考</td>
+<td>30~31</td>
+</tr>
+<tr>
+<td>三</td>
+<td>唯物史观</td>
+<td>社会存在决定社会意识；生产力三要素；生产关系&#x3D;经济基础；上层建筑&#x3D;政治+观念</td>
+<td>34~38</td>
+</tr>
+<tr>
+<td>三</td>
+<td>动力系统</td>
+<td>根本&#x3D;基本矛盾；直接&#x3D;阶级斗争；重要动力&#x3D;革命&#x2F;改革；重要力量&#x3D;科技&#x2F;文化</td>
+<td>39~41</td>
+</tr>
+<tr>
+<td>三</td>
+<td>群众史观</td>
+<td>人民群众创造历史；普通个人 vs 历史人物（杰出&#x2F;反动）</td>
+<td>42~44</td>
+</tr>
+</tbody></table>
+</article><div class="post-copyright"><div class="post-copyright__author"><span class="post-copyright-meta"><i class="fas fa-circle-user fa-fw"></i>文章作者: </span><span class="post-copyright-info"><a href="https://donis2.github.io">柳溪斋主</a></span></div><div class="post-copyright__type"><span class="post-copyright-meta"><i class="fas fa-square-arrow-up-right fa-fw"></i>文章链接: </span><span class="post-copyright-info"><a href="https://donis2.github.io/posts/12">https://donis2.github.io/posts/12</a></span></div><div class="post-copyright__notice"><span class="post-copyright-meta"><i class="fas fa-circle-exclamation fa-fw"></i>版权声明: </span><span class="post-copyright-info">本博客所有文章除特别声明外，均采用 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank">CC BY-NC-SA 4.0</a> 许可协议。转载请注明来源 <a href="https://donis2.github.io" target="_blank">柳溪斋</a>！</span></div></div><div class="tag_share"><div class="post-meta__tag-list"><a class="post-meta__tags" href="/articles/tags/%E8%83%8C%E8%AF%B5/">背诵</a><a class="post-meta__tags" href="/articles/tags/%E9%80%9F%E6%9F%A5%E8%A1%A8/">速查表</a></div><div class="post-share"><div class="social-share" data-image="/img/default-top.webp" data-sites="facebook,twitter,wechat,weibo,qq"></div><link rel="stylesheet" href="https://fastly.jsdelivr.net/npm/butterfly-extsrc@1.1.6/sharejs/dist/css/share.min.css" media="print" onload="this.media='all'"><script src="https://fastly.jsdelivr.net/npm/butterfly-extsrc@1.1.6/sharejs/dist/js/social-share.min.js" defer></script></div></div><nav class="pagination-post" id="pagination"><a class="pagination-related" href="/posts/7" title="考研阅读态度词总表（76 词 + 方向分类）"><img class="cover" src="/img/default-top.webp" onerror="onerror=null;src='/img/404.jpg'" alt="cover of previous post" loading='lazy'><div class="info"><div class="info-1"><div class="info-item-1">上一篇</div><div class="info-item-2">考研阅读态度词总表（76 词 + 方向分类）</div></div><div class="info-2"><div class="info-item-1"> 来源：B站 @颉斌斌老师《【8分钟搞定】考研阅读态度词总结与分类方向！》BV1HBst67Eqi，8m08s视频结构：先按序号过 76 个历年真题态度词（每词一屏：单词 + 音标 + 词性释义），再给 25 词方向分类（积极 9 &#x2F; 中立 4 &#x2F; 消极 12）。本表由逐帧 OCR 还原。音标在 OCR 中全部损坏（如 /Λn:cd,es/），故从略；英文词与中文释义已逐词核对。视频原表只按序号排列、不标方向，第 3 节的”近义词簇”是本表按词义归纳的，非视频原有分组。   一、76 词总表★ &#x3D; 该词同时出现在视频后半段的 25 词方向分类中（属”真题高频”子集）。    # 单词 词性·释义 ★    1 tolerant a. 宽容的 ★   2 critical a. 批判的，不赞成的 ★   3 supportive a. 支持的    4 skepticism n. 怀疑态度 ★   5 optimistic a. 乐观的 ★   6 tolerance n. 宽容 ★   7 ambiguous a. 模棱两可的    8 approv...</div></div></div></a><a class="pagination-related" href="/posts/13" title="考研数学选填技巧 · 方法手册"><img class="cover" src="/img/default-top.webp" onerror="onerror=null;src='/img/404.jpg'" alt="cover of next post" loading='lazy'><div class="info text-right"><div class="info-1"><div class="info-item-1">下一篇</div><div class="info-item-2">考研数学选填技巧 · 方法手册</div></div><div class="info-2"><div class="info-item-1"> 来源：B站 @小崔说数《这一小时能帮你多拿10分！考研数学【选填技巧】》BV1ujsv61Eue，70m13s整理口径：只抽方法，不复述题目讲解。例题仅作”取什么特殊值”的锚点，一句话带过。讲义里反复强调的一组数据：2025 数二 16 道选填里有 6 道能纯靠技巧解决（30 分）；每年光选择题就有 2~3 道能用特殊值。   0. 总览：三招 + 一个元技巧   招式 本质 什么时候上 威力    特殊值法 排除法 题干抽象、条件约束少 ★★★★★ 用得最多   数形结合 特殊值的一种（用函数&#x2F;图形） 有几何暗示 ★★★★   选项反带 把选项当代入题设验证 选项是具体数值或范围 ★★★★   猜选项（元技巧） 利用选项的条件递进 走投无路时 ★★ 保底   一句话总纲：“特殊值只帮你排除，不帮你选；能排除到只剩一个，那才是答案。”  1. 特殊值法1.1 思想按题干条件（包括选项）找一个满足要求的特殊对象代进去。这个”值”不限于数值——函数、矩阵、向量组、图形都可以是特殊值。  核心适用面：抽象的函数、抽象的矩阵、抽象的向量组。这三类出现时，优先想能不能取特殊值。...</div></div></div></a></nav><div class="relatedPosts"><div class="headline"><i class="fas fa-thumbs-up fa-fw"></i><span>相关推荐</span></div><div class="relatedPosts-list"><a class="pagination-related" href="/posts/16" title="韩雪·史纲周年纪念总结 · 2026 与 2027 整数年份事件"><img class="cover" src="/img/default-top.webp" alt="cover" loading='lazy'><div class="info text-center"><div class="info-1"><div class="info-item-1"><i class="far fa-calendar-alt fa-fw"></i> 2026-11-14</div><div class="info-item-2">韩雪·史纲周年纪念总结 · 2026 与 2027 整数年份事件</div></div><div class="info-2"><div class="info-item-1">史纲的选择题和材料题，最爱拿「整数周年」做锚点。这份总结把 2026、2027 两个年份的周年事件按时间顺序排开，每一条都写清楚这个周年考什么——不是让你背年份，是让你看到「115 周年」四个字就能立刻想到该答哪几句。 来源：韩雪老师急救提分营《选择题技巧·史纲周年纪念总结》。 一、2026 年整数年份事件1. 孙中山诞辰 160 周年孙中山具有顽强的革命精神。他首先喊出「振兴中华」的口号，不断摸索救国救民的道路，并始终坚持奋斗，在领导人民推翻帝制、建立共和国的斗争中建立了历史功勋。 孙中山是中国民主革命的伟大的先行者，是伟大的民族英雄、伟大的爱国主义者、中国民主革命的伟大先驱，是 20 世纪初期推动中国发生历史性巨变的主要代表。 2. 辛亥革命 115 周年辛亥革命是资产阶级领导的以反对君主专制制度、建立资产阶级共和国为目的的革命，是一次比较完全意义上的资产阶级民主革命。在近代历史上，辛亥革命是中国人民为救亡图存、振兴中华而奋起革命的一个里程碑，它使中国发生了历史性的巨变，具有伟大的历史意义。 历史意义五条：  推翻了封建势力的政治代表、帝国主义在中国的代理人清王朝的统治，沉重...</div></div></div></a><a class="pagination-related" href="/posts/19" title="考研数学 · 什么等于秩（线代全部「等于秩」的量）"><img class="cover" src="/img/default-top.webp" alt="cover" loading='lazy'><div class="info text-center"><div class="info-1"><div class="info-item-1"><i class="far fa-calendar-alt fa-fw"></i> 2026-11-26</div><div class="info-item-2">考研数学 · 什么等于秩（线代全部「等于秩」的量）</div></div><div class="info-2"><div class="info-item-1">把线性代数里所有「数出来恰好就是秩」的量收在一起。按考研数学二的范围。 记号：r(A) 表示矩阵 A 的秩，|A| 表示行列式，E 表示单位矩阵，A^T 表示转置，A* 表示伴随矩阵，n 是未知量（列）的个数。  一、矩阵身上数出来的1. 最高阶非零子式的阶数1r(A) = max &#123; k ：A 中存在 k 阶子式不为零 &#125;  这是定义式。m×n 矩阵共有 C(m,k)·C(n,k) 个 k 阶子式；k 从小到大试，一旦某个 k 阶子式全为零，秩就是 k − 1。 2. 行阶梯形中非零行的行数1r(A) = 行阶梯形中非零行的行数  这是算法式，做题最常用。初等行变换不改变秩，化成阶梯形直接数。 3. 行阶梯形中主元的个数1r(A) = 阶梯形中主元（每行第一个非零元）的个数  和第 2 条是同一件事，换个说法是为了对得上「主元列 &#x2F; 自由列」那套语言。 4. 等价标准形里单位阵的阶数12A ～ [ Er  0 ]    [ 0   0 ]  任何 m×n 矩阵都能用初等变换化成这个形状，其中的 r 就是秩。矩阵等价 ⟺ 秩相同。 5. 列秩：列向量...</div></div></div></a><a class="pagination-related" href="/posts/20" title="考研数学 · 特征值等于什么，什么等于特征值"><img class="cover" src="/img/default-top.webp" alt="cover" loading='lazy'><div class="info text-center"><div class="info-1"><div class="info-item-1"><i class="far fa-calendar-alt fa-fw"></i> 2026-11-26</div><div class="info-item-2">考研数学 · 特征值等于什么，什么等于特征值</div></div><div class="info-2"><div class="info-item-1">把线性代数里所有关于特征值的「等号」收在一起：特征值本身等于什么、哪些量数出来等于特征值、做完运算后特征值变成什么、特殊矩阵的特征值直接是什么，最后是计算特征值和特征向量的完整方法。按考研数学二的范围。 记号：A 为 n 阶方阵，E 为单位矩阵，λ 为特征值，ξ 为特征向量，|A| 为行列式，迹(A) 为主对角线元素之和，r(A) 为秩，A* 为伴随矩阵。  一、特征值的定义：λ 等于什么1. 四个等价说法1234λ 是 A 的特征值⟺ 存在非零向量 ξ 使 Aξ = λξ⟺ 齐次方程组 (λE − A)x = 0 有非零解⟺ |λE − A| = 0  最后一条把「求特征值」变成了「解一个关于 λ 的 n 次方程」。|λE − A| 叫特征多项式，|λE − A| = 0 叫特征方程。 2. 几何含义：λ 是伸缩倍数Aξ = λξ 的意思是：把矩阵 A 看作一个线性变换，绝大多数向量被它转过方向，唯独 ξ 这个方向不变，只是被拉长（或压短、或反向）了 λ 倍。λ 就是这个方向的伸缩倍数。  λ &gt; 1：沿 ξ 拉长 0 &lt; λ &lt; 1：沿 ξ 压短 λ &lt...</div></div></div></a><a class="pagination-related" href="/posts/23" title="考研英语小作文 · 书信模板（公务 + 私人，附两篇范文）"><img class="cover" src="/img/default-top.webp" alt="cover" loading='lazy'><div class="info text-center"><div class="info-1"><div class="info-item-1"><i class="far fa-calendar-alt fa-fw"></i> 2026-12-05</div><div class="info-item-2">考研英语小作文 · 书信模板（公务 + 私人，附两篇范文）</div></div><div class="info-2"><div class="info-item-1">小作文（书信 &#x2F; 应用文）只考两件事：格式对不对、三个逻辑词有没有把段落撑开。格式错一句就扣分，逻辑词少一个就写不满 100 词。 这份模板分成公务书信和私人书信两条线，正文句式基本共用，差别只在开头问候和结尾祝福。文末附两篇完整范文：公务书信（给校长提建议） 与 私人书信（2023 英语二给 David 回信），对照着看就知道两条线差在哪。   英文书信（应用文）模板。原 PDF 共 6 页，第 1 页为封面，正文见第 2–6 页。结构：公务&#x2F;正式书信（第 2–4 页）+ 私人书信（第 5–6 页）。   一、公务书信格式1234567891011Dear xxx,                          ← 逗号；Dear + 名称                                    ← 不知名称写 Dear Sir or Madam,    ×××                             ← 每段顶格（段首不空格）                                    ← 段间空一行    ××...</div></div></div></a><a class="pagination-related" href="/posts/7" title="考研阅读态度词总表（76 词 + 方向分类）"><img class="cover" src="/img/default-top.webp" alt="cover" loading='lazy'><div class="info text-center"><div class="info-1"><div class="info-item-1"><i class="far fa-calendar-alt fa-fw"></i> 2026-11-26</div><div class="info-item-2">考研阅读态度词总表（76 词 + 方向分类）</div></div><div class="info-2"><div class="info-item-1"> 来源：B站 @颉斌斌老师《【8分钟搞定】考研阅读态度词总结与分类方向！》BV1HBst67Eqi，8m08s视频结构：先按序号过 76 个历年真题态度词（每词一屏：单词 + 音标 + 词性释义），再给 25 词方向分类（积极 9 &#x2F; 中立 4 &#x2F; 消极 12）。本表由逐帧 OCR 还原。音标在 OCR 中全部损坏（如 /Λn:cd,es/），故从略；英文词与中文释义已逐词核对。视频原表只按序号排列、不标方向，第 3 节的”近义词簇”是本表按词义归纳的，非视频原有分组。   一、76 词总表★ &#x3D; 该词同时出现在视频后半段的 25 词方向分类中（属”真题高频”子集）。    # 单词 词性·释义 ★    1 tolerant a. 宽容的 ★   2 critical a. 批判的，不赞成的 ★   3 supportive a. 支持的    4 skepticism n. 怀疑态度 ★   5 optimistic a. 乐观的 ★   6 tolerance n. 宽容 ★   7 ambiguous a. 模棱两可的    8 approv...</div></div></div></a><a class="pagination-related" href="/posts/4" title="考研英语小作文「只背 9 句，速成 82%」体系"><img class="cover" src="/img/default-top.webp" alt="cover" loading='lazy'><div class="info text-center"><div class="info-1"><div class="info-item-1"><i class="far fa-calendar-alt fa-fw"></i> 2026-11-28</div><div class="info-item-2">考研英语小作文「只背 9 句，速成 82%」体系</div></div><div class="info-2"><div class="info-item-1"> UP：八哥smilebar　系列共三集第1集 活动3句（19m09s）· 第2集 万能建议3句（12m15s）· 第3集 事物优点3句（11m20s）讲义领取：公众号【八哥smile】回复关键词「小作文」（评论区同学给的路径，视频里只提”主页&#x2F;小程序”）   0 · 82% 是怎么算出来的2010–2026 共 17 年，英语一 17 篇 + 英语二 17 篇 &#x3D; 34 篇小作文。    模板 覆盖年数 占比    活动三句 14 年 43%   建议三句 9 年 28%（官方口播口径，与”28&#x2F;34”算法略有出入）   事物优点三句 5 年 —   合计 28 年 28 ÷ 34 ≈ 82%   剩下 18% 要再背 10 句，UP 说放在系列最后一集讲。 分数预期（小作文满分 10 分）：字体没问题、语法错误控制得住 → 8 分；字体一般 → 7 分；字体差或错误多 → 6 分。零基础冲 40~50 分，这个分数够用。 放弃阅读的分数账（UP 用来劝你别轻视作文）：完形全蒙 A 3 分（会红花词 4 分）+ 新题型全蒙 2 分 + 翻译写满 3...</div></div></div></a></div></div><hr class="custom-hr"/><div id="post-comment"><div class="comment-head"><div class="comment-headline"><i class="fas fa-comments fa-fw"></i><span> 评论</span></div></div><div class="comment-wrap"><div><div id="waline-wrap"></div></div></div></div></div><div class="aside-content" id="aside-content"><div class="card-widget card-info text-center"><div class="avatar-img"><img src="/img/avatar.webp" onerror="this.onerror=null;this.src='/img/friend_404.gif'" alt="avatar" loading='lazy'/></div><div class="author-info-name">柳溪斋主</div><div class="author-info-description">一个宝藏屌丝</div><div class="site-data"><a href="/articles/archives/"><div class="headline">文章</div><div class="length-num">20</div></a><a href="/articles/tags/"><div class="headline">标签</div><div class="length-num">5</div></a><a href="/articles/categories/"><div class="headline">分类</div><div class="length-num">13</div></a></div><a id="card-info-btn" target="_blank" rel="noopener" href="https://github.com/Donis2"><i class="fab fa-github"></i><span>Follow Me</span></a><div class="card-info-social-icons"><a class="social-icon" href="https://github.com/Donis2" target="_blank" title="Github"><i class="fab fa-github" style="color: “#24292e”;"></i></a><a class="social-icon" href="mailto:liuxizhaizhu@gmail.com" target="_blank" title="电子邮件"><i class="fas fa-envelope" style="color: “#4a7dbe”;"></i></a></div></div><div class="card-widget card-announcement"><div class="item-headline"><i class="fas fa-bullhorn fa-shake"></i><span>公告</span></div><div class="announcement_content">This is my Blog</div></div><div class="sticky_layout"><div class="card-widget" id="card-toc"><div class="item-headline"><i class="fas fa-stream"></i><span>目录</span><span class="toc-percentage"></span></div><div class="toc-content"><ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#0-%E5%BC%80%E7%AF%87%EF%BC%9A%E8%BF%99%E9%97%A8%E8%AF%BE%E6%80%8E%E4%B9%88%E7%AE%97%E5%88%86%E3%80%81%E6%80%8E%E4%B9%88%E5%AD%A6"><span class="toc-number">1.</span> <span class="toc-text">0. 开篇：这门课怎么算分、怎么学</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%88%86%E5%80%BC%E8%B4%A6"><span class="toc-number">1.1.</span> <span class="toc-text">分值账</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%B8%89%E6%9D%A1%E2%80%9D%E5%88%AB%E5%81%9A%E6%A2%A6%E2%80%9D%E7%9A%84%E6%8F%90%E9%86%92"><span class="toc-number">1.2.</span> <span class="toc-text">三条”别做梦”的提醒</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%80%9D%E7%BB%B4%E5%AF%BC%E5%9B%BE%E5%8F%AA%E6%9C%89%E9%A9%AC%E5%93%B2%E7%9C%9F%E7%9A%84%E6%9C%89%E7%94%A8"><span class="toc-number">1.3.</span> <span class="toc-text">思维导图只有马哲真的有用</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%8A%80%E5%B7%A7%E4%BB%8E%E5%93%AA%E6%9D%A5"><span class="toc-number">1.4.</span> <span class="toc-text">技巧从哪来</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#1-%E5%85%A8%E4%B9%A6%E6%80%BB%E6%A1%86%E6%9E%B6%EF%BC%88%E4%B8%89%E7%AB%A0%EF%BC%89"><span class="toc-number">2.</span> <span class="toc-text">1. 全书总框架（三章）</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#2-%E7%AC%AC%E4%B8%80%E7%AB%A0-%C2%B7-%E5%93%B2%E5%AD%A6%E5%88%86%E7%B1%BB%EF%BC%88%E8%80%83%E7%82%B9-5%EF%BC%89"><span class="toc-number">3.</span> <span class="toc-text">2. 第一章 · 哲学分类（考点 5）</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#2-1-%E5%93%B2%E5%AD%A6%E5%9F%BA%E6%9C%AC%E9%97%AE%E9%A2%98"><span class="toc-number">3.1.</span> <span class="toc-text">2.1 哲学基本问题</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#2-2-%E8%80%83%E6%83%85%E6%8F%90%E9%86%92%EF%BC%88%E9%87%8D%E8%A6%81%EF%BC%89"><span class="toc-number">3.2.</span> <span class="toc-text">2.2 考情提醒（重要）</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#2-3-%E2%80%9C%E6%80%8E%E6%A0%B7%E5%AD%98%E5%9C%A8%E2%80%9D%EF%BC%9A%E8%BE%A9%E8%AF%81%E6%B3%95-vs-%E5%BD%A2%E8%80%8C%E4%B8%8A%E5%AD%A6"><span class="toc-number">3.3.</span> <span class="toc-text">2.3 “怎样存在”：辩证法 vs 形而上学</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#2-4-%E6%9C%80%E5%AE%B9%E6%98%93%E6%B7%B7%E7%9A%84%E4%B8%80%E7%82%B9%EF%BC%9A%E8%BF%99%E6%98%AF%E4%B8%A4%E4%B8%AA%E4%B8%8D%E5%90%8C%E5%B1%82%E9%9D%A2"><span class="toc-number">3.4.</span> <span class="toc-text">2.4 最容易混的一点：这是两个不同层面</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#3-%E7%AC%AC%E4%B8%80%E7%AB%A0-%C2%B7-%E5%94%AF%E7%89%A9%E8%AE%BA%EF%BC%88%E8%80%83%E7%82%B9-6-12%EF%BC%89%E2%98%85%E2%98%85%E2%98%85"><span class="toc-number">4.</span> <span class="toc-text">3. 第一章 · 唯物论（考点 6~12）★★★</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#3-0-%E8%AE%B0%E5%BF%86%E5%8F%A3%E8%AF%80%EF%BC%9A%E4%B8%A4%E8%A7%82%E4%B8%89%E5%8E%9F%E7%90%86"><span class="toc-number">4.1.</span> <span class="toc-text">3.0 记忆口诀：两观三原理</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#3-1-%E7%89%A9%E8%B4%A8%E8%A7%82%EF%BC%88%E8%80%83%E7%82%B9-6-9%EF%BC%89"><span class="toc-number">4.2.</span> <span class="toc-text">3.1 物质观（考点 6~9）</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#%E7%89%A9%E8%B4%A8"><span class="toc-number">4.2.1.</span> <span class="toc-text">物质</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E8%BF%90%E5%8A%A8"><span class="toc-number">4.2.2.</span> <span class="toc-text">运动</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E9%9D%99%E6%AD%A2"><span class="toc-number">4.2.3.</span> <span class="toc-text">静止</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E6%97%B6%E7%A9%BA"><span class="toc-number">4.2.4.</span> <span class="toc-text">时空</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E7%89%A9%E8%B4%A8%E4%B8%96%E7%95%8C%E4%BA%8C%E9%87%8D%E5%8C%96%EF%BC%88%E6%96%B0%E5%A2%9E%E8%80%83%E7%82%B9%EF%BC%8C%E8%BF%98%E6%B2%A1%E5%87%BA%E8%BF%87%E9%A2%98%EF%BC%8C%E8%A6%81%E7%89%B9%E5%88%AB%E6%B3%A8%E6%84%8F%EF%BC%89"><span class="toc-number">4.2.5.</span> <span class="toc-text">物质世界二重化（新增考点，还没出过题，要特别注意）</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E7%89%A9%E8%B4%A8%E4%B8%8E%E6%84%8F%E8%AF%86%E7%9A%84%E8%BE%A9%E8%AF%81%E5%85%B3%E7%B3%BB"><span class="toc-number">4.2.6.</span> <span class="toc-text">物质与意识的辩证关系</span></a></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link" href="#3-2-%E6%84%8F%E8%AF%86%E8%A7%82%EF%BC%88%E8%80%83%E7%82%B9-9-12%EF%BC%89"><span class="toc-number">4.3.</span> <span class="toc-text">3.2 意识观（考点 9~12）</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#%E6%84%8F%E8%AF%86%E7%9A%84%E6%9C%AC%E8%B4%A8"><span class="toc-number">4.3.1.</span> <span class="toc-text">意识的本质</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E6%84%8F%E8%AF%86%E7%9A%84%E8%B5%B7%E6%BA%90"><span class="toc-number">4.3.2.</span> <span class="toc-text">意识的起源</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E6%84%8F%E8%AF%86%E7%9A%84%E6%9C%AC%E8%B4%A8%EF%BC%88%E5%86%85%E5%AE%B9-%E5%BD%A2%E5%BC%8F%EF%BC%89"><span class="toc-number">4.3.3.</span> <span class="toc-text">意识的本质（内容&#x2F;形式）</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E6%84%8F%E8%AF%86%E7%9A%84%E4%BD%9C%E7%94%A8%EF%BC%9A%E8%83%BD%E5%8A%A8"><span class="toc-number">4.3.4.</span> <span class="toc-text">意识的作用：能动</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E6%84%8F%E8%AF%86%E4%B8%8E%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%EF%BC%882021-%E7%89%88%E6%95%99%E6%9D%90%E6%96%B0%E5%A2%9E%EF%BC%8C%E8%BF%9E%E7%BB%AD%E8%80%83%E5%A4%9A%E5%B9%B4%EF%BC%8C%E4%BB%8A%E5%B9%B4%E5%A4%A7%E6%A6%82%E7%8E%87%E8%BF%98%E8%80%83%EF%BC%89"><span class="toc-number">4.3.5.</span> <span class="toc-text">意识与人工智能（2021 版教材新增，连续考多年，今年大概率还考）</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E4%B8%96%E7%95%8C%E7%9A%84%E7%89%A9%E8%B4%A8%E7%BB%9F%E4%B8%80%E6%80%A7"><span class="toc-number">4.3.6.</span> <span class="toc-text">世界的物质统一性</span></a></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link" href="#3-3-%E4%B8%89%E5%8E%9F%E7%90%86%EF%BC%88%E8%80%83%E7%82%B9-9-12%EF%BC%89"><span class="toc-number">4.4.</span> <span class="toc-text">3.3 三原理（考点 9~12）</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#4-%E7%AC%AC%E4%B8%80%E7%AB%A0-%C2%B7-%E8%BE%A9%E8%AF%81%E6%B3%95%EF%BC%88%E8%80%83%E7%82%B9-13-20%EF%BC%89%E2%98%85%E2%98%85%E2%98%85"><span class="toc-number">5.</span> <span class="toc-text">4. 第一章 · 辩证法（考点 13~20）★★★</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#4-0-%E8%AE%B0%E5%BF%86%E5%8F%A3%E8%AF%80%EF%BC%9A%E4%BA%8C%E4%B8%89%E4%BA%94"><span class="toc-number">5.1.</span> <span class="toc-text">4.0 记忆口诀：二三五</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#4-1-%E4%B8%A4%E5%A4%A7%E7%89%B9%E5%BE%81"><span class="toc-number">5.2.</span> <span class="toc-text">4.1 两大特征</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#%E6%99%AE%E9%81%8D%E8%81%94%E7%B3%BB%EF%BC%88%E8%80%83%E7%82%B9-13%EF%BC%89"><span class="toc-number">5.2.1.</span> <span class="toc-text">普遍联系（考点 13）</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E5%8F%98%E5%8C%96%E5%8F%91%E5%B1%95%EF%BC%88%E8%80%83%E7%82%B9-14%EF%BC%89"><span class="toc-number">5.2.2.</span> <span class="toc-text">变化发展（考点 14）</span></a></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link" href="#4-2-%E4%B8%89%E5%A4%A7%E8%A7%84%E5%BE%8B"><span class="toc-number">5.3.</span> <span class="toc-text">4.2 三大规律</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#%E5%AF%B9%E7%AB%8B%E7%BB%9F%E4%B8%80%E8%A7%84%E5%BE%8B%EF%BC%88%E8%80%83%E7%82%B9-15-16%EF%BC%89"><span class="toc-number">5.3.1.</span> <span class="toc-text">对立统一规律（考点 15 &amp; 16）</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E9%87%8F%E5%8F%98%E8%B4%A8%E5%8F%98%E8%A7%84%E5%BE%8B%EF%BC%88%E8%80%83%E7%82%B9-17%EF%BC%89"><span class="toc-number">5.3.2.</span> <span class="toc-text">量变质变规律（考点 17）</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E5%90%A6%E5%AE%9A%E4%B9%8B%E5%90%A6%E5%AE%9A%E8%A7%84%E5%BE%8B%EF%BC%88%E8%80%83%E7%82%B9-17%EF%BC%89"><span class="toc-number">5.3.3.</span> <span class="toc-text">否定之否定规律（考点 17）</span></a></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link" href="#4-3-%E4%BA%94%E5%A4%A7%E8%8C%83%E7%95%B4%EF%BC%88%E8%80%83%E7%82%B9-18%EF%BC%89"><span class="toc-number">5.4.</span> <span class="toc-text">4.3 五大范畴（考点 18）</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#4-4-%E5%94%AF%E7%89%A9%E8%BE%A9%E8%AF%81%E6%B3%95-%E5%85%AD%E5%A4%A7%E6%80%9D%E7%BB%B4%E8%83%BD%E5%8A%9B%EF%BC%88%E8%80%83%E7%82%B9-19%E3%80%8120%EF%BC%89"><span class="toc-number">5.5.</span> <span class="toc-text">4.4 唯物辩证法 &#x2F; 六大思维能力（考点 19、20）</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#5-%E7%AC%AC%E4%BA%8C%E7%AB%A0-%C2%B7-%E5%AE%9E%E8%B7%B5%E4%B8%8E%E8%AE%A4%E8%AF%86%E5%8F%8A%E5%85%B6%E5%8F%91%E5%B1%95%E8%A7%84%E5%BE%8B"><span class="toc-number">6.</span> <span class="toc-text">5. 第二章 · 实践与认识及其发展规律</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#5-0-%E7%AB%A0%E6%A1%86%E6%9E%B6"><span class="toc-number">6.1.</span> <span class="toc-text">5.0 章框架</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#5-1-%E5%AE%9E%E8%B7%B5%E8%A7%82%EF%BC%88%E8%80%83%E7%82%B9-21-25%EF%BC%89"><span class="toc-number">6.2.</span> <span class="toc-text">5.1 实践观（考点 21~25）</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#%E6%9C%AC%E8%B4%A8%EF%BC%88%E5%BF%85%E8%83%8C%EF%BC%8C%E5%88%86%E6%9E%90%E9%A2%98%E8%80%83%E8%BF%87%EF%BC%89"><span class="toc-number">6.2.1.</span> <span class="toc-text">本质（必背，分析题考过）</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E4%B8%89%E7%89%B9%E5%BE%81"><span class="toc-number">6.2.2.</span> <span class="toc-text">三特征</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E4%B8%89%E8%A6%81%E7%B4%A0"><span class="toc-number">6.2.3.</span> <span class="toc-text">三要素</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E4%B8%89%E5%85%B3%E7%B3%BB"><span class="toc-number">6.2.4.</span> <span class="toc-text">三关系</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E4%B8%89%E7%B1%BB%E5%9E%8B"><span class="toc-number">6.2.5.</span> <span class="toc-text">三类型</span></a></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link" href="#5-2-%E8%AE%A4%E8%AF%86%E8%A7%82%EF%BC%88%E8%80%83%E7%82%B9-24-25%EF%BC%89"><span class="toc-number">6.3.</span> <span class="toc-text">5.2 认识观（考点 24~25）</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#%E6%9C%AC%E8%B4%A8%EF%BC%88%E5%BF%85%E8%83%8C%EF%BC%8C%E5%88%86%E6%9E%90%E9%A2%98%E8%80%83%E8%BF%87%EF%BC%89-1"><span class="toc-number">6.3.1.</span> <span class="toc-text">本质（必背，分析题考过）</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E4%B8%A4%E6%9D%A1%E8%B7%AF%E7%BA%BF"><span class="toc-number">6.3.2.</span> <span class="toc-text">两条路线</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E4%B8%A4%E4%B8%AA%E9%98%B6%E6%AE%B5"><span class="toc-number">6.3.3.</span> <span class="toc-text">两个阶段</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E4%B8%A4%E4%B8%AA%E5%9B%A0%E7%B4%A0"><span class="toc-number">6.3.4.</span> <span class="toc-text">两个因素</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E4%B8%A4%E6%AC%A1%E9%A3%9E%E8%B7%83"><span class="toc-number">6.3.5.</span> <span class="toc-text">两次飞跃</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E5%AE%9E%E8%B7%B5%E5%86%B3%E5%AE%9A%E8%AE%A4%E8%AF%86"><span class="toc-number">6.3.6.</span> <span class="toc-text">实践决定认识</span></a></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link" href="#5-3-%E7%9C%9F%E7%90%86%E8%A7%82%EF%BC%88%E8%80%83%E7%82%B9-26-29%EF%BC%89"><span class="toc-number">6.4.</span> <span class="toc-text">5.3 真理观（考点 26~29）</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#%E6%9C%AC%E8%B4%A8"><span class="toc-number">6.4.1.</span> <span class="toc-text">本质</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E4%B8%89%E4%B8%AA%E7%89%B9%E6%80%A7"><span class="toc-number">6.4.2.</span> <span class="toc-text">三个特性</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E6%A0%87%E5%87%86"><span class="toc-number">6.4.3.</span> <span class="toc-text">标准</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E7%9C%9F%E7%90%86%E5%92%8C%E8%B0%AC%E8%AF%AF"><span class="toc-number">6.4.4.</span> <span class="toc-text">真理和谬误</span></a></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link" href="#5-4-%E4%BB%B7%E5%80%BC%E8%A7%82%EF%BC%88%E8%80%83%E7%82%B9-30-31%EF%BC%89"><span class="toc-number">6.5.</span> <span class="toc-text">5.4 价值观（考点 30~31）</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#%E4%BB%B7%E5%80%BC%E7%9A%84%E6%9C%AC%E8%B4%A8"><span class="toc-number">6.5.1.</span> <span class="toc-text">价值的本质</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E4%BB%B7%E5%80%BC%E7%9A%84%E7%89%B9%E6%80%A7"><span class="toc-number">6.5.2.</span> <span class="toc-text">价值的特性</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E4%BB%B7%E5%80%BC%E8%AF%84%E4%BB%B7"><span class="toc-number">6.5.3.</span> <span class="toc-text">价值评价</span></a></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link" href="#5-5-%E8%AE%A4%E8%AF%86%E4%B8%96%E7%95%8C%E5%92%8C%E6%94%B9%E9%80%A0%E4%B8%96%E7%95%8C%EF%BC%88%E8%80%83%E7%82%B9-32-33%EF%BC%89"><span class="toc-number">6.6.</span> <span class="toc-text">5.5 认识世界和改造世界（考点 32~33）</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#6-%E7%AC%AC%E4%B8%89%E7%AB%A0-%C2%B7-%E4%BA%BA%E7%B1%BB%E7%A4%BE%E4%BC%9A%E5%8F%8A%E5%85%B6%E5%8F%91%E5%B1%95%E8%A7%84%E5%BE%8B"><span class="toc-number">7.</span> <span class="toc-text">6. 第三章 · 人类社会及其发展规律</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#6-0-%E7%AB%A0%E6%A1%86%E6%9E%B6"><span class="toc-number">7.1.</span> <span class="toc-text">6.0 章框架</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#6-1-%E5%94%AF%E7%89%A9%E5%8F%B2%E8%A7%82%EF%BC%88%E8%80%83%E7%82%B9-34-38%EF%BC%89"><span class="toc-number">7.2.</span> <span class="toc-text">6.1 唯物史观（考点 34~38）</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#%E8%80%83%E7%82%B9%E5%88%86%E5%B8%83"><span class="toc-number">7.2.1.</span> <span class="toc-text">考点分布</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E6%80%BB%E7%BB%93%E6%9E%84%E5%9B%BE%EF%BC%88%E8%BF%99%E5%BC%A0%E5%9B%BE%E6%9C%80%E9%87%8D%E8%A6%81%EF%BC%8C%E9%80%90%E5%B1%82%E7%9C%8B%EF%BC%89"><span class="toc-number">7.2.2.</span> <span class="toc-text">总结构图（这张图最重要，逐层看）</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E7%A4%BE%E4%BC%9A%E5%AD%98%E5%9C%A8-vs-%E7%A4%BE%E4%BC%9A%E6%84%8F%E8%AF%86"><span class="toc-number">7.2.3.</span> <span class="toc-text">社会存在 vs 社会意识</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E7%94%9F%E4%BA%A7%E5%8A%9B%EF%BC%88%E4%B8%89%E8%A6%81%E7%B4%A0%EF%BC%89"><span class="toc-number">7.2.4.</span> <span class="toc-text">生产力（三要素）</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E7%94%9F%E4%BA%A7%E5%85%B3%E7%B3%BB%EF%BC%88%E4%B8%89%E6%96%B9%E9%9D%A2%EF%BC%89"><span class="toc-number">7.2.5.</span> <span class="toc-text">生产关系（三方面）</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E4%B8%8A%E5%B1%82%E5%BB%BA%E7%AD%91"><span class="toc-number">7.2.6.</span> <span class="toc-text">上层建筑</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E4%B8%A4%E7%BB%84%E2%80%9D%E5%86%B3%E5%AE%9A-%E5%8F%8D%E4%BD%9C%E7%94%A8%E2%80%9D"><span class="toc-number">7.2.7.</span> <span class="toc-text">两组”决定&#x2F;反作用”</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E6%96%B0%E5%A2%9E%E8%80%83%E7%82%B9%E6%8F%90%E9%86%92%EF%BC%88%E9%87%8D%E7%82%B9%EF%BC%89"><span class="toc-number">7.2.8.</span> <span class="toc-text">新增考点提醒（重点）</span></a></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link" href="#6-2-%E7%A4%BE%E4%BC%9A%E5%8E%86%E5%8F%B2%E5%8F%91%E5%B1%95%E7%9A%84%E5%8A%A8%E5%8A%9B%EF%BC%88%E8%80%83%E7%82%B9-39-41%EF%BC%89"><span class="toc-number">7.3.</span> <span class="toc-text">6.2 社会历史发展的动力（考点 39~41）</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#6-3-%E7%BE%A4%E4%BC%97%E5%8F%B2%E8%A7%82%EF%BC%88%E8%80%83%E7%82%B9-42-44%EF%BC%89%E2%98%85%E2%98%85%E2%98%85"><span class="toc-number">7.4.</span> <span class="toc-text">6.3 群众史观（考点 42~44）★★★</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#7-%E8%80%81%E5%B8%88%E7%BB%99%E7%9A%84%E5%81%9A%E9%A2%98%E6%8A%80%E5%B7%A7%EF%BC%88%E6%95%A3%E8%90%BD%E5%9C%A8%E5%85%A8%E7%89%87%EF%BC%8C%E9%9B%86%E4%B8%AD%E5%88%97%E4%B8%80%E9%81%8D%EF%BC%89"><span class="toc-number">8.</span> <span class="toc-text">7. 老师给的做题技巧（散落在全片，集中列一遍）</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#8-%E5%A4%8D%E4%B9%A0%E6%96%B9%E6%B3%95%EF%BC%9A%E8%BF%99%E5%BC%A0%E5%9B%BE%E6%80%8E%E4%B9%88%E7%94%A8"><span class="toc-number">9.</span> <span class="toc-text">8. 复习方法：这张图怎么用</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#9-%E8%B5%84%E6%96%99%E8%8E%B7%E5%8F%96"><span class="toc-number">10.</span> <span class="toc-text">9. 资料获取</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E9%99%84%EF%BC%9A%E4%B8%80%E9%A1%B5%E9%80%9F%E6%9F%A5%E8%A1%A8"><span class="toc-number">11.</span> <span class="toc-text">附：一页速查表</span></a></li></ol></div></div><div class="card-widget card-recent-post"><div class="item-headline"><i class="fas fa-history"></i><span>最新文章</span></div><div class="aside-list"><div class="aside-list-item"><a class="thumbnail" href="/posts/23" title="考研英语小作文 · 书信模板（公务 + 私人，附两篇范文）"><img src="/img/default-top.webp" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="考研英语小作文 · 书信模板（公务 + 私人，附两篇范文）" loading='lazy'/></a><div class="content"><a class="title" href="/posts/23" title="考研英语小作文 · 书信模板（公务 + 私人，附两篇范文）">考研英语小作文 · 书信模板（公务 + 私人，附两篇范文）</a><time datetime="2026-12-05T14:31:00.000Z" title="发表于 2026-12-05 22:31:00">2026-12-05</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/posts/22" title="考研英语大作文 · 图画图表三段式模板（附 2023 真题范文）"><img src="/img/default-top.webp" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="考研英语大作文 · 图画图表三段式模板（附 2023 真题范文）" loading='lazy'/></a><div class="content"><a class="title" href="/posts/22" title="考研英语大作文 · 图画图表三段式模板（附 2023 真题范文）">考研英语大作文 · 图画图表三段式模板（附 2023 真题范文）</a><time datetime="2026-12-05T14:30:00.000Z" title="发表于 2026-12-05 22:30:00">2026-12-05</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/posts/15" title="颉斌斌考研阅读方法论全解 · 理论篇 + 应用篇 + 做题步骤"><img src="/img/default-top.webp" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="颉斌斌考研阅读方法论全解 · 理论篇 + 应用篇 + 做题步骤" loading='lazy'/></a><div class="content"><a class="title" href="/posts/15" title="颉斌斌考研阅读方法论全解 · 理论篇 + 应用篇 + 做题步骤">颉斌斌考研阅读方法论全解 · 理论篇 + 应用篇 + 做题步骤</a><time datetime="2026-12-01T14:19:45.000Z" title="发表于 2026-12-01 22:19:45">2026-12-01</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/posts/5" title="考研英语大作文 · 图表数据描述词总结"><img src="/img/default-top.webp" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="考研英语大作文 · 图表数据描述词总结" loading='lazy'/></a><div class="content"><a class="title" href="/posts/5" title="考研英语大作文 · 图表数据描述词总结">考研英语大作文 · 图表数据描述词总结</a><time datetime="2026-12-01T09:46:02.000Z" title="发表于 2026-12-01 17:46:02">2026-12-01</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/posts/6" title="考研完形「保命 4 分」红花词 / 绿叶词"><img src="/img/default-top.webp" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="考研完形「保命 4 分」红花词 / 绿叶词" loading='lazy'/></a><div class="content"><a class="title" href="/posts/6" title="考研完形「保命 4 分」红花词 / 绿叶词">考研完形「保命 4 分」红花词 / 绿叶词</a><time datetime="2026-12-01T03:16:47.000Z" title="发表于 2026-12-01 11:16:47">2026-12-01</time></div></div></div></div></div></div></main><footer id="footer" style="background: transparent;"><div class="footer-other"><div class="footer-copyright"><span class="copyright">&copy;&nbsp;2024 - 2026 By 柳溪斋主</span><span class="framework-info"><span>框架 </span><a target="_blank" rel="noopener" href="https://hexo.io">Hexo 8.1.2</a><span class="footer-separator">|</span><span>主题 </span><a target="_blank" rel="noopener" href="https://github.com/jerryc127/hexo-theme-butterfly">Butterfly 5.7.3</a></span></div><div class="footer_custom_text">Hi, welcome to <a href="https://donis2.github.io/">柳溪斋</a>!</div></div></footer></div><div id="rightside"><div id="rightside-config-hide"><button id="readmode" type="button" title="阅读模式"><i class="fas fa-book-open"></i></button><button id="darkmode" type="button" title="日间和夜间模式切换"><i class="fas fa-adjust"></i></button><button id="hide-aside-btn" type="button" title="单栏和双栏切换"><i class="fas fa-arrows-alt-h"></i></button></div><div id="rightside-config-show"><button id="rightside-config" type="button" title="设置"><i class="fas fa-cog fa-spin"></i></button><button class="close" id="mobile-toc-button" type="button" title="目录"><i class="fas fa-list-ul"></i></button><button id="chat-btn" type="button" title="聊天" style="display:none"><i class="fas fa-message"></i></button><a id="to_comment" href="#post-comment" title="前往评论"><i class="fas fa-comments"></i></a><button id="go-up" type="button" title="回到顶部"><span class="scroll-percent"></span><i class="fas fa-arrow-up"></i></button></div></div><div><script src="/js/utils.js"></script><script src="/js/main.js"></script><script src="https://fastly.jsdelivr.net/npm/@fancyapps/ui@6.1.15/dist/fancybox/fancybox.umd.min.js"></script><script src="https://fastly.jsdelivr.net/npm/instant.page@5.2.0/instantpage.min.js" type="module"></script><script src="https://fastly.jsdelivr.net/npm/node-snackbar@0.1.16/dist/snackbar.min.js"></script><div class="js-pjax"><script>(() => {
+  const parseViewBox = viewBox => {
+    if (!viewBox) return null
+    const parts = viewBox.trim().split(/[\s,]+/).map(n => Number(n))
+    if (parts.length !== 4 || parts.some(n => Number.isNaN(n))) return null
+    return parts
+  }
+
+  const getSvgViewBox = svg => {
+    const attr = parseViewBox(svg.getAttribute('viewBox'))
+    if (attr) return attr
+
+    // Fallback: use bbox to build a viewBox
+    try {
+      const bbox = svg.getBBox()
+      if (bbox && bbox.width && bbox.height) return [bbox.x, bbox.y, bbox.width, bbox.height]
+    } catch (e) {
+      // getBBox may fail on some edge cases; ignore
+    }
+
+    const w = Number(svg.getAttribute('width')) || 0
+    const h = Number(svg.getAttribute('height')) || 0
+    if (w > 0 && h > 0) return [0, 0, w, h]
+    return [0, 0, 100, 100]
+  }
+
+  const setSvgViewBox = (svg, vb) => {
+    svg.setAttribute('viewBox', `${vb[0]} ${vb[1]} ${vb[2]} ${vb[3]}`)
+  }
+
+  const clamp = (v, min, max) => Math.max(min, Math.min(max, v))
+
+  const openSvgInNewTab = ({ source, initViewBox }) => {
+    const getClonedSvg = () => {
+      if (typeof source === 'string') {
+        const template = document.createElement('template')
+        template.innerHTML = source.trim()
+        const svg = template.content.querySelector('svg')
+        return svg ? svg.cloneNode(true) : null
+      }
+      if (source && typeof source.cloneNode === 'function') {
+        return source.cloneNode(true)
+      }
+      return null
+    }
+
+    const clone = getClonedSvg()
+    if (!clone) return
+    if (initViewBox && initViewBox.length === 4) {
+      clone.setAttribute('viewBox', initViewBox.join(' '))
+    }
+    if (!clone.getAttribute('xmlns')) clone.setAttribute('xmlns', 'http://www.w3.org/2000/svg')
+    if (!clone.getAttribute('xmlns:xlink') && clone.innerHTML.includes('xlink:')) {
+      clone.setAttribute('xmlns:xlink', 'http://www.w3.org/1999/xlink')
+    }
+    // inject background to match current theme
+    const isDark = document.documentElement.getAttribute('data-theme') === 'dark'
+    const bg = getComputedStyle(document.body).backgroundColor || (isDark ? '#1e1e1e' : '#ffffff')
+    if (!clone.style.background) clone.style.background = bg
+
+    const serializer = new XMLSerializer()
+    const svgSource = serializer.serializeToString(clone)
+    const htmlSource = `<!doctype html><html><head><meta charset="utf-8" />
+      <style>
+        html, body { width: 100%; height: 100%; margin: 0; display: flex; align-items: center; justify-content: center; background: ${bg}; }
+        svg { max-width: 100%; max-height: 100%; height: auto; width: auto; }
+      </style>
+      </head><body>${svgSource}<\/body><\/html>`
+    const blob = new Blob([htmlSource], { type: 'text/html;charset=utf-8' })
+    const url = URL.createObjectURL(blob)
+    window.open(url, '_blank', 'noopener')
+
+    setTimeout(() => URL.revokeObjectURL(url), 5000)
+  }
+
+  const attachMermaidViewerButton = wrap => {
+    let btn = wrap.querySelector('.mermaid-open-btn')
+    if (!btn) {
+      btn = document.createElement('button')
+      btn.type = 'button'
+      btn.className = 'mermaid-open-btn'
+      wrap.appendChild(btn)
+    }
+
+    btn.innerHTML = '<i class="fa fa-search fa-fw" aria-hidden="true"></i>'
+
+    if (!btn.__mermaidViewerBound) {
+      btn.addEventListener('click', e => {
+        e.preventDefault()
+        e.stopPropagation()
+        const svg = wrap.__mermaidOriginalSvg || wrap.querySelector('svg')
+        if (!svg) return
+        const initViewBox = wrap.__mermaidInitViewBox
+        openSvgInNewTab({ source: svg, initViewBox })
+      })
+      btn.__mermaidViewerBound = true
+    }
+  }
+
+  // Zoom around a point (px, py) in the SVG viewport (in viewBox coordinates)
+  const zoomAtPoint = (vb, factor, px, py) => {
+    const w = vb[2] * factor
+    const h = vb[3] * factor
+    const nx = px - (px - vb[0]) * factor
+    const ny = py - (py - vb[1]) * factor
+    return [nx, ny, w, h]
+  }
+
+  const initMermaidGestures = wrap => {
+    // Clean up previous event listeners and pending frames
+    if (wrap.__mermaidAbortController) {
+      wrap.__mermaidAbortController.abort()
+      if (wrap.__mermaidRafId) cancelAnimationFrame(wrap.__mermaidRafId)
+    }
+    const ac = new AbortController()
+    wrap.__mermaidAbortController = ac
+    const svg = wrap.querySelector('svg')
+    if (!svg) return
+
+    // Ensure viewBox exists so gestures always work
+    const initVb = getSvgViewBox(svg)
+    wrap.__mermaidInitViewBox = initVb
+    wrap.__mermaidCurViewBox = initVb.slice()
+    setSvgViewBox(svg, initVb)
+    // Disable default gestures to prevent scroll chaining and pinch-zoom penetration in Chrome
+    svg.style.touchAction = 'none'
+
+    // Cache BoundingClientRect, throttled on scroll to reduce reflow
+    let cachedRect = svg.getBoundingClientRect()
+    let rectDirty = false
+    const markRectDirty = () => { rectDirty = true }
+    window.addEventListener('resize', markRectDirty, { signal: ac.signal })
+    window.addEventListener('scroll', markRectDirty, { signal: ac.signal, capture: true })
+    const getRect = () => {
+      if (rectDirty) {
+        cachedRect = svg.getBoundingClientRect()
+        rectDirty = false
+      }
+      return cachedRect
+    }
+
+    // Precompute clamp bounds from initial viewBox
+    const minW = initVb[2] * 0.1
+    const maxW = initVb[2] * 10
+    const minH = initVb[3] * 0.1
+    const maxH = initVb[3] * 10
+    const clampVb = vb => {
+      const out = vb.slice()
+      out[2] = clamp(out[2], minW, maxW)
+      out[3] = clamp(out[3], minH, maxH)
+      return out
+    }
+
+    // Throttle DOM updates using requestAnimationFrame
+    let pendingVb = null
+    let rafId = null
+    const applyVb = () => {
+      if (pendingVb) {
+        wrap.__mermaidCurViewBox = pendingVb
+        setSvgViewBox(svg, pendingVb)
+        pendingVb = null
+      }
+      rafId = null
+      wrap.__mermaidRafId = null
+    }
+    const setCurVb = vb => {
+      pendingVb = clampVb(vb)
+      if (!rafId) {
+        rafId = requestAnimationFrame(applyVb)
+        wrap.__mermaidRafId = rafId
+      }
+    }
+
+    const state = {
+      pointers: new Map(),
+      startVb: null,
+      startDist: 0,
+      lastPointerX: 0,
+      lastPointerY: 0
+    }
+
+    const onPointerDown = e => {
+      if (e.pointerType === 'mouse' && e.button !== 0) return
+      svg.setPointerCapture(e.pointerId)
+      const curVb = wrap.__mermaidCurViewBox
+      state.pointers.set(e.pointerId, { x: e.clientX, y: e.clientY })
+      if (state.pointers.size === 1) {
+        state.startVb = curVb.slice()
+        state.lastPointerX = e.clientX
+        state.lastPointerY = e.clientY
+      } else if (state.pointers.size === 2) {
+        const pts = [...state.pointers.values()]
+        const dx = pts[0].x - pts[1].x
+        const dy = pts[0].y - pts[1].y
+        state.startDist = Math.hypot(dx, dy)
+        state.startVb = curVb.slice()
+      }
+    }
+
+    const onPointerMove = e => {
+      if (!state.pointers.has(e.pointerId)) return
+      state.pointers.set(e.pointerId, { x: e.clientX, y: e.clientY })
+      const curVb = wrap.__mermaidCurViewBox
+      const rect = getRect()
+      if (state.pointers.size === 1 && state.startVb) {
+        const p = state.pointers.values().next().value
+        const dxClient = p.x - state.lastPointerX
+        const dyClient = p.y - state.lastPointerY
+        state.lastPointerX = p.x
+        state.lastPointerY = p.y
+        const dx = dxClient * (curVb[2] / rect.width)
+        const dy = dyClient * (curVb[3] / rect.height)
+        setCurVb([curVb[0] - dx, curVb[1] - dy, curVb[2], curVb[3]])
+        return
+      }
+      if (state.pointers.size === 2 && state.startVb && state.startDist > 0) {
+        const pts = [...state.pointers.values()]
+        const dx = pts[0].x - pts[1].x
+        const dy = pts[0].y - pts[1].y
+        const dist = Math.hypot(dx, dy)
+        if (!dist) return
+        const factor = state.startDist / dist
+        const cx = (pts[0].x + pts[1].x) / 2
+        const cy = (pts[0].y + pts[1].y) / 2
+        const px = curVb[0] + (cx - rect.left) * (curVb[2] / rect.width)
+        const py = curVb[1] + (cy - rect.top) * (curVb[3] / rect.height)
+        setCurVb(zoomAtPoint(state.startVb, factor, px, py))
+      }
+    }
+
+    const onPointerUpOrCancel = e => {
+      // Release PointerCapture to avoid event capture anomalies
+      if (svg.hasPointerCapture && svg.hasPointerCapture(e.pointerId)) {
+        svg.releasePointerCapture(e.pointerId)
+      }
+      state.pointers.delete(e.pointerId)
+      if (state.pointers.size === 0) {
+        state.startVb = null
+        state.startDist = 0
+      } else if (state.pointers.size === 1) {
+        const p = state.pointers.values().next().value
+        state.lastPointerX = p.x
+        state.lastPointerY = p.y
+      }
+    }
+
+    const onWheel = e => {
+      // Prevent event bubbling from triggering external scroll
+      e.preventDefault()
+      e.stopPropagation()
+      // Normalize deltaY across deltaMode (Chrome uses pixels, Safari uses lines)
+      let delta = e.deltaY
+      if (e.deltaMode === 1) delta *= 16
+      else if (e.deltaMode === 2) delta *= 400
+
+      // Continuous zoom factor: smoother than fixed 1.1/0.9 steps
+      const zoomFactor = Math.pow(1.001, delta)
+
+      const curVb = wrap.__mermaidCurViewBox
+      const rect = getRect()
+      const px = curVb[0] + (e.clientX - rect.left) * (curVb[2] / rect.width)
+      const py = curVb[1] + (e.clientY - rect.top) * (curVb[3] / rect.height)
+      setCurVb(zoomAtPoint(curVb, zoomFactor, px, py))
+    }
+
+    const onDblClick = () => {
+      const init = wrap.__mermaidInitViewBox
+      if (init) setCurVb(init)
+    }
+
+    svg.addEventListener('pointerdown', onPointerDown, { signal: ac.signal })
+    svg.addEventListener('pointermove', onPointerMove, { signal: ac.signal })
+    svg.addEventListener('pointerup', onPointerUpOrCancel, { signal: ac.signal })
+    svg.addEventListener('pointercancel', onPointerUpOrCancel, { signal: ac.signal })
+    svg.addEventListener('wheel', onWheel, { passive: false, signal: ac.signal })
+    svg.addEventListener('dblclick', onDblClick, { signal: ac.signal })
+  }
+
+  const runMermaid = ele => {
+    window.loadMermaid = true
+    const theme = document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'default'
+    ele.forEach((item, index) => {
+      const mermaidSrc = item.firstElementChild
+      // Clean up event listeners and stale content before re-rendering
+      if (item.__mermaidAbortController) {
+        item.__mermaidAbortController.abort()
+      }
+      const oldSvg = item.querySelector('svg')
+      if (oldSvg) oldSvg.remove()
+      const oldError = item.querySelector('.mermaid-error')
+      if (oldError) oldError.remove()
+      let config = {}
+      try {
+        config = mermaidSrc.dataset.config ? JSON.parse(mermaidSrc.dataset.config) : {}
+      } catch (e) {
+        console.warn('[mermaid] failed to parse dataset.config:', e)
+      }
+      if (!config.theme) {
+        config.theme = theme
+      }
+      const mermaidThemeConfig = `%%{init: ${JSON.stringify(config)}}%%\n`
+      const mermaidID = `mermaid-${index}`
+      const mermaidDefinition = mermaidThemeConfig + mermaidSrc.textContent
+
+      const renderMermaid = svg => {
+        mermaidSrc.insertAdjacentHTML('afterend', svg)
+        if (true) initMermaidGestures(item)
+        item.__mermaidOriginalSvg = svg
+        if (true) attachMermaidViewerButton(item)
+      }
+
+      const handleError = err => {
+        console.error(`[mermaid] render failed for block #${index}:`, err)
+        const errorEl = document.createElement('div')
+        errorEl.className = 'mermaid-error'
+        errorEl.textContent = `Mermaid render error: ${err.message || err}`
+        mermaidSrc.insertAdjacentElement('afterend', errorEl)
+      }
+
+      try {
+        const renderFn = mermaid.render(mermaidID, mermaidDefinition)
+        // mermaid v9 and v10 compatibility
+        if (typeof renderFn === 'string') {
+          renderMermaid(renderFn)
+        } else {
+          renderFn.then(({ svg }) => renderMermaid(svg)).catch(handleError)
+        }
+      } catch (err) {
+        handleError(err)
+      }
+    })
+  }
+
+  const codeToMermaid = $article => {
+    const codeMermaidEle = $article.querySelectorAll('pre > code.mermaid')
+    if (codeMermaidEle.length === 0) return
+
+    codeMermaidEle.forEach(ele => {
+      const preEle = document.createElement('pre')
+      preEle.className = 'mermaid-src'
+      preEle.hidden = true
+      preEle.textContent = ele.textContent
+      const newEle = document.createElement('div')
+      newEle.className = 'mermaid-wrap'
+      newEle.appendChild(preEle)
+      ele.parentNode.replaceWith(newEle)
+    })
+  }
+
+  const loadMermaid = () => {
+    const $article = document.getElementById('article-container')
+    if (!$article) return
+
+    if (true) codeToMermaid($article)
+    const $mermaid = $article.querySelectorAll('.mermaid-wrap')
+    if ($mermaid.length === 0) return
+
+    const runMermaidFn = () => runMermaid($mermaid)
+    btf.addGlobalFn('themeChange', runMermaidFn, 'mermaid')
+    window.loadMermaid ? runMermaidFn() : btf.getScript('https://fastly.jsdelivr.net/npm/mermaid@12.4.0/dist/mermaid.min.js').then(runMermaidFn)
+  }
+
+  btf.addGlobalFn('encrypt', loadMermaid, 'mermaid')
+  window.pjax ? loadMermaid() : document.addEventListener('DOMContentLoaded', loadMermaid)
+})()</script><script>(() => {
+  let initFn = window.walineFn || null
+  const isShuoshuo = GLOBAL_CONFIG_SITE.pageType === 'shuoshuo'
+  const option = null
+
+  const destroyWaline = ele => ele.destroy()
+
+  const initWaline = (Fn, el = document, path = window.location.pathname) => {
+    const waline = Fn({
+      el: el.querySelector('#waline-wrap'),
+      serverURL: 'https://hexo-comments-wheat.vercel.app',
+      pageview: false,
+      dark: 'html[data-theme="dark"]',
+      comment: false,
+      ...option,
+      path: isShuoshuo ? path : (option && option.path) || path
+    })
+
+    let lightboxObserver = null
+    if (GLOBAL_CONFIG.lightbox !== 'null') {
+      const wrap = el.querySelector('#waline-wrap')
+      if (wrap) {
+        lightboxObserver = new MutationObserver(mutations => {
+          const imgs = []
+          mutations.forEach(mutation => {
+            mutation.addedNodes.forEach(node => {
+              if (node.nodeType !== 1) return
+              const nodeImgs = node.matches && node.matches('img') ? [node] : node.querySelectorAll('img')
+              nodeImgs.forEach(img => imgs.push(img))
+            })
+          })
+          const lightboxImgs = imgs.filter(img => img.closest('.wl-content') && !img.classList.contains('wl-emoji'))
+          if (lightboxImgs.length) btf.loadLightbox(lightboxImgs)
+        })
+        lightboxObserver.observe(wrap, { childList: true, subtree: true })
+      }
+    }
+
+    if (isShuoshuo) {
+      window.shuoshuoComment.destroyWaline = () => {
+        lightboxObserver && lightboxObserver.disconnect()
+        destroyWaline(waline)
+        if (el.children.length) {
+          el.innerHTML = ''
+          el.classList.add('no-comment')
+        }
+      }
+    }
+  }
+
+  const loadWaline = (el, path) => {
+    if (initFn) initWaline(initFn, el, path)
+    else {
+      btf.getCSS('https://fastly.jsdelivr.net/npm/@waline/client@3.16.3/dist/waline.min.css')
+        .then(() => import('https://fastly.jsdelivr.net/npm/@waline/client@3.16.3/dist/waline.min.js'))
+        .then(({ init }) => {
+          initFn = init || Waline.init
+          initWaline(initFn, el, path)
+          window.walineFn = initFn
+        })
+    }
+  }
+
+  if (isShuoshuo) {
+    'Waline' === 'Waline'
+      ? window.shuoshuoComment = { loadComment: loadWaline }
+      : window.loadOtherComment = loadWaline
+    return
+  }
+
+  if ('Waline' === 'Waline' || !true) {
+    if (true) btf.loadComment(document.getElementById('waline-wrap'),loadWaline)
+    else setTimeout(loadWaline, 0)
+  } else {
+    window.loadOtherComment = loadWaline
+  }
+})()</script></div><script src="/Inject/JS/my.js?1"></script><div class="aplayer no-destroy" data-id="4939918079" data-server="netease" data-type="playlist" data-fixed="true" data-autoplay="true" data-lrcType="-1"> </div><script defer="defer" id="ribbon" src="https://fastly.jsdelivr.net/npm/butterfly-extsrc@1.1.6/dist/canvas-ribbon.min.js" size="150" alpha="0.6" zIndex="-1" mobile="false" data-click="true"></script><script defer="defer" id="fluttering_ribbon" mobile="false" src="https://fastly.jsdelivr.net/npm/butterfly-extsrc@1.1.6/dist/canvas-fluttering-ribbon.min.js"></script><script>(() => {
+  btf.getScript('https://code.tidio.co/rkuidi1dataavat5mfkeosevghhgo8ce.js').then(() => {
+    const isChatBtn = true
+    const isChatHideShow = true
+
+    if (isChatBtn) {
+      let isShow = false
+      const close = () => {
+        window.tidioChatApi.hide()
+        isShow = false
+      }
+
+      const open = () => {
+        window.tidioChatApi.open()
+        window.tidioChatApi.show()
+        isShow = true
+      }
+
+      const onTidioChatApiReady = () => {
+        window.tidioChatApi.hide()
+        window.tidioChatApi.on("close", close)
+      }
+      if (window.tidioChatApi) {
+        window.tidioChatApi.on("ready", onTidioChatApiReady)
+      } else {
+        document.addEventListener("tidioChat-ready", onTidioChatApiReady)
+      }
+
+      window.chatBtnFn = () => {
+        if (!window.tidioChatApi) return
+        isShow ? close() : open()
+      }
+
+      const chatBtn = document.getElementById('chat-btn')
+      if (chatBtn) chatBtn.style.display = 'block'
+    } else if (isChatHideShow) {
+      window.chatBtn = {
+        hide: () => window.tidioChatApi && window.tidioChatApi.hide(),
+        show: () => window.tidioChatApi && window.tidioChatApi.show()
+      }
+    }
+  })
+})()</script><link rel="stylesheet" href="https://fastly.jsdelivr.net/npm/aplayer@1.10.1/dist/APlayer.min.css" media="print" onload="this.media='all'"><script>var meting_api = 'https://api.injahow.cn/meting/?server=:server&type=:type&id=:id&r=:r'</script><script src="https://fastly.jsdelivr.net/npm/aplayer@1.10.1/dist/APlayer.min.js"></script><script src="https://fastly.jsdelivr.net/npm/butterfly-extsrc@1.1.6/metingjs/dist/Meting.min.js"></script><script>(() => {
+  const destroyAplayer = () => {
+    if (window.aplayers) {
+      for (let i = 0; i < window.aplayers.length; i++) {
+        if (!window.aplayers[i].options.fixed) {
+          window.aplayers[i].destroy()
+        }
+      }
+    }
+  }
+
+  const runMetingJS = () => {
+    typeof loadMeting === 'function' && document.getElementsByClassName('aplayer').length && loadMeting()
+  }
+
+  btf.addGlobalFn('pjaxSend', destroyAplayer, 'destroyAplayer')
+  btf.addGlobalFn('pjaxComplete', loadMeting, 'runMetingJS')
+})()</script><script src="https://fastly.jsdelivr.net/npm/pjax@0.2.8/pjax.min.js" defer="defer"></script><script>document.addEventListener('DOMContentLoaded', () => {
+  const pjaxSelectors = ["head > title","#config-diff","#body-wrap","#rightside-config-hide","#rightside-config-show",".js-pjax"]
+
+  window.pjax = new Pjax({
+    elements: 'a:not([target="_blank"]):not([data-fancybox])',
+    selectors: pjaxSelectors,
+    cacheBust: false,
+    analytics: false,
+    scrollRestoration: false
+  })
+
+  const triggerPjaxFn = (val) => {
+    if (!val) return
+    Object.values(val).forEach(fn => {
+      try {
+        fn()
+      } catch (err) {
+        console.debug('Pjax callback failed:', err)
+      }
+    })
+  }
+
+  document.addEventListener('pjax:send', () => {
+    // removeEventListener
+    btf.removeGlobalFnEvent('pjaxSendOnce')
+    btf.removeGlobalFnEvent('themeChange')
+
+    // reset readmode
+    const $bodyClassList = document.body.classList
+    if ($bodyClassList.contains('read-mode')) $bodyClassList.remove('read-mode')
+
+    triggerPjaxFn(window.globalFn.pjaxSend)
+  })
+
+  document.addEventListener('pjax:complete', () => {
+    btf.removeGlobalFnEvent('pjaxCompleteOnce')
+    document.querySelectorAll('script[data-pjax]').forEach(item => {
+      if (!item.parentNode) return
+      const newScript = document.createElement('script')
+      const content = item.text || item.textContent || ''
+      Array.from(item.attributes).forEach(attr => newScript.setAttribute(attr.name, attr.value))
+      newScript.appendChild(document.createTextNode(content))
+      item.parentNode.replaceChild(newScript, item)
+    })
+
+    triggerPjaxFn(window.globalFn.pjaxComplete)
+  })
+
+  document.addEventListener('pjax:error', e => {
+    const responseURL = e.request && e.request.responseURL
+    if (e.request && e.request.status === 404) {
+      true
+        ? pjax.loadUrl('/404.html')
+        : responseURL && (window.location.href = responseURL)
+    } else if (responseURL) {
+      window.location.href = responseURL
+    }
+  })
+})</script><script async data-pjax src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script><div id="local-search"><div class="search-dialog"><nav class="search-nav"><span class="search-dialog-title">搜索</span><i class="fas fa-spinner fa-pulse" id="loading-status" hidden="hidden"></i><button class="search-close-button"><i class="fas fa-times"></i></button></nav><div class="text-center" id="loading-database"><i class="fas fa-spinner fa-pulse"></i><span>  数据加载中</span></div><div class="local-search-input"><input placeholder="输入搜索内容" type="text"/></div><hr/><div id="local-search-results"></div><div class="ais-Pagination" id="local-search-pagination" style="display:none;"><ul class="ais-Pagination-list"></ul></div><div id="local-search-stats"></div></div><div id="search-mask"></div><script src="/js/search/local-search.js"></script></div></div></body></html>

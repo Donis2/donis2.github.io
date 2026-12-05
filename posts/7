@@ -1,0 +1,1540 @@
+<!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><meta charset="UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width, initial-scale=1.0,viewport-fit=cover"><title>考研阅读态度词总表（76 词 + 方向分类） | 柳溪斋</title><meta name="author" content="柳溪斋主"><meta name="copyright" content="柳溪斋主"><meta name="format-detection" content="telephone=no"><meta name="theme-color" content="ffffff"><meta name="description" content="态度题考的就是这 76 个词。分成正面、负面、中性、保留四类，看到就能定方向。">
+<meta property="og:type" content="article">
+<meta property="og:title" content="考研阅读态度词总表（76 词 + 方向分类）">
+<meta property="og:url" content="https://donis2.github.io/posts/7">
+<meta property="og:site_name" content="柳溪斋">
+<meta property="og:description" content="态度题考的就是这 76 个词。分成正面、负面、中性、保留四类，看到就能定方向。">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://donis2.github.io/img/default-top.webp">
+<meta property="article:published_time" content="2026-11-26T06:30:50.000Z">
+<meta property="article:modified_time" content="2026-11-26T06:30:50.000Z">
+<meta property="article:author" content="柳溪斋主">
+<meta property="article:tag" content="背诵">
+<meta property="article:tag" content="词汇">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="https://donis2.github.io/img/default-top.webp"><script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "考研阅读态度词总表（76 词 + 方向分类）",
+  "url": "https://donis2.github.io/posts/7",
+  "image": "https://donis2.github.io/img/default-top.webp",
+  "datePublished": "2026-11-26T06:30:50.000Z",
+  "dateModified": "2026-11-26T06:30:50.000Z",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "柳溪斋主",
+      "url": "https://donis2.github.io"
+    }
+  ]
+}</script><link rel="shortcut icon" href="/img/favicon.webp"><link rel="canonical" href="https://donis2.github.io/posts/7"><link rel="preconnect" href="https://fastly.jsdelivr.net"/><link rel="preconnect" href="//busuanzi.ibruce.info"/><meta name="baidu-site-verification" content="xxxxxxx"/><link rel="manifest" href="/manifest.json"/><link rel="apple-touch-icon" sizes="180x180" href="/img/pwa/apple-touch-icon.png"/><link rel="icon" type="image/png" sizes="32x32" href="/img/pwa/32.png"/><link rel="icon" type="image/png" sizes="16x16" href="/img/pwa/16.png"/><link rel="stylesheet" href="/css/index.css"><link rel="stylesheet" href="/css/fontawesome-subset.css"><link rel="stylesheet" href="https://fastly.jsdelivr.net/npm/node-snackbar@0.1.16/dist/snackbar.min.css" media="print" onload="this.media='all'"><link rel="stylesheet" href="https://fastly.jsdelivr.net/npm/@fancyapps/ui@6.1.15/dist/fancybox/fancybox.min.css" media="print" onload="this.media='all'"><script>
+    (() => {
+      
+    const saveToLocal = {
+      set: (key, value, ttl) => {
+        try {
+          const data = { value }
+
+          if (ttl != null) {
+            data.expiry = Date.now() + ttl * 86400000
+          }
+
+          localStorage.setItem(key, JSON.stringify(data))
+        } catch (e) {
+          console.error(e)
+        }
+      },
+      get: key => {
+        const itemStr = localStorage.getItem(key)
+        if (!itemStr) return
+
+        try {
+          const data = JSON.parse(itemStr)
+
+          if (data.expiry && Date.now() > data.expiry) {
+            localStorage.removeItem(key)
+            return
+          }
+
+          return data.value
+        } catch {
+          localStorage.removeItem(key)
+        }
+      }
+    }
+
+    const scriptCache = new Map()
+    const cssCache = new Map()
+    window.btf = {
+      saveToLocal,
+      getScript: (url, attr = {}) => {
+        if (scriptCache.has(url)) {
+          return scriptCache.get(url)
+        }
+
+        const promise = new Promise((resolve, reject) => {
+          const script = document.createElement('script')
+
+          script.src = url
+          script.async = true
+
+          for (const key in attr) {
+            script.setAttribute(key, attr[key])
+          }
+
+          script.onload = resolve
+          script.onerror = reject
+
+          document.head.appendChild(script)
+        })
+
+        scriptCache.set(url, promise)
+
+        return promise
+      },
+      getCSS: (url, id) => {
+        if (cssCache.has(url)) {
+          return cssCache.get(url)
+        }
+
+        const promise = new Promise((resolve, reject) => {
+          const link = document.createElement('link')
+
+          link.rel = 'stylesheet'
+          link.href = url
+
+          if (id) {
+            link.id = id
+          }
+
+          link.onload = resolve
+          link.onerror = reject
+
+          document.head.appendChild(link)
+        })
+
+        cssCache.set(url, promise)
+
+        return promise
+      },
+      addGlobalFn: (key, fn, name = false, parent = window) => {
+        if (!true && key.startsWith('pjax')) return
+        const globalFn = parent.globalFn || {}
+        globalFn[key] = globalFn[key] || {}
+        globalFn[key][name || Object.keys(globalFn[key]).length] = fn
+        parent.globalFn = globalFn
+      }
+    }
+  
+      
+      const metaThemeColor = document.querySelector('meta[name="theme-color"]')
+      const activateDarkMode = () => {
+        document.documentElement.dataset.theme = 'dark'
+        if (metaThemeColor !== null) {
+          metaThemeColor.setAttribute('content', '#0d0d0d')
+        }
+      }
+      const activateLightMode = () => {
+        document.documentElement.dataset.theme = 'light'
+        if (metaThemeColor !== null) {
+          metaThemeColor.setAttribute('content', 'ffffff')
+        }
+      }
+
+      btf.activateDarkMode = activateDarkMode
+      btf.activateLightMode = activateLightMode
+
+      const theme = saveToLocal.get('theme')
+    
+          theme === 'dark' ? activateDarkMode() : theme === 'light' ? activateLightMode() : null
+        
+      
+      const asideStatus = saveToLocal.get('aside-status')
+      if (asideStatus !== undefined) {
+        document.documentElement.classList.toggle('hide-aside', asideStatus === 'hide')
+      }
+    
+      
+    const detectApple = () => {
+      if (/iPad|iPhone|iPod|Macintosh/.test(navigator.userAgent)) {
+        document.documentElement.classList.add('apple')
+      }
+    }
+    detectApple()
+  
+    })()
+  </script><script>const GLOBAL_CONFIG = {
+  root: '/',
+  algolia: undefined,
+  localSearch: {"path":"/search.json","preload":false,"top_n_per_article":1,"unescape":false,"pagination":{"enable":false,"hitsPerPage":8},"languages":{"hits_empty":"未找到符合您查询的内容：${query}","hits_stats":"共找到 ${hits} 篇文章"}},
+  translate: undefined,
+  highlight: {"plugin":"highlight.js","highlightCopy":true,"highlightLang":true,"highlightHeightLimit":200,"highlightFullpage":true,"highlightMacStyle":true},
+  copy: {
+    success: '复制成功',
+    error: '复制失败',
+    noSupport: '浏览器不支持'
+  },
+  relativeDate: {
+    homepage: false,
+    post: false
+  },
+  runtime: '',
+  dateSuffix: {
+    just: '刚刚',
+    min: '分钟前',
+    hour: '小时前',
+    day: '天前',
+    month: '个月前'
+  },
+  copyright: undefined,
+  lightbox: 'fancybox',
+  Snackbar: {"chs_to_cht":"已切换为繁体中文","cht_to_chs":"已切换为简体中文","day_to_night":"已切换为深色模式","night_to_day":"已切换为浅色模式","bgLight":"#49b1f5","bgDark":"#1f1f1f","position":"bottom-left"},
+  infinitegrid: {
+    js: 'https://fastly.jsdelivr.net/npm/@egjs/infinitegrid@4.13.1/dist/infinitegrid.min.js',
+    buttonText: '加载更多',
+    errorText: '画廊加载失败'
+  },
+  isPhotoFigcaption: false,
+  islazyloadPlugin: false,
+  isAnchor: false,
+  percent: {
+    toc: true,
+    rightside: false,
+  },
+  autoDarkmode: false
+}</script><script id="config-diff">var GLOBAL_CONFIG_SITE = {
+  title: '考研阅读态度词总表（76 词 + 方向分类）',
+  isHighlightShrink: false,
+  isToc: true,
+  pageType: 'post'
+}</script><link rel="stylesheet" href="/Inject/CSS/my.css?1"><!-- hexo injector head_end start --><link rel="stylesheet" href="https://npm.elemecdn.com/hexo-butterfly-tag-plugins-plus@latest/lib/assets/font-awesome-animation.min.css" media="defer" onload="this.media='all'"><link rel="stylesheet" href="https://npm.elemecdn.com/hexo-butterfly-tag-plugins-plus@latest/lib/tag_plugins.css" media="defer" onload="this.media='all'"><!-- hexo injector head_end end --><meta name="generator" content="Hexo 8.1.2"></head><body><div id="loading-box"><div class="loading-left-bg"></div><div class="loading-right-bg"></div><div class="spinner-box"><div class="configure-border-1"><div class="configure-core"></div></div><div class="configure-border-2"><div class="configure-core"></div></div><div class="loading-word">加载中...</div></div></div><script>(()=>{
+  const $loadingBox = document.getElementById('loading-box')
+  const $body = document.body
+  const preloader = {
+    endLoading: () => {
+      if ($loadingBox.classList.contains('loaded')) return
+      $body.style.overflow = ''
+      $loadingBox.classList.add('loaded')
+    },
+    initLoading: () => {
+      $body.style.overflow = 'hidden'
+      $loadingBox.classList.remove('loaded')
+    }
+  }
+
+  preloader.initLoading()
+
+  if (document.readyState === 'complete') {
+    preloader.endLoading()
+  } else {
+    window.addEventListener('load', preloader.endLoading)
+    document.addEventListener('DOMContentLoaded', preloader.endLoading)
+    // Add timeout protection: force end after 7 seconds
+    setTimeout(preloader.endLoading, 7000)
+  }
+
+  if (true) {
+    btf.addGlobalFn('pjaxSend', preloader.initLoading, 'preloader_init')
+    btf.addGlobalFn('pjaxComplete', preloader.endLoading, 'preloader_end')
+  }
+})()</script><div class="bg-animation" id="web_bg" style="background-image: url(/img/background.webp);"></div><div id="sidebar"><div id="menu-mask"></div><div id="sidebar-menus"><div class="avatar-img text-center"><img src="/img/avatar.webp" onerror="this.onerror=null;this.src='/img/friend_404.gif'" alt="avatar" loading='lazy'/></div><div class="site-data text-center"><a href="/articles/archives/"><div class="headline">文章</div><div class="length-num">20</div></a><a href="/articles/tags/"><div class="headline">标签</div><div class="length-num">5</div></a><a href="/articles/categories/"><div class="headline">分类</div><div class="length-num">13</div></a></div><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-home"></i><span> 首页</span></a></div><div class="menus_item"><a class="site-page" href="/timeline/"><i class="fa-fw fas fa-hourglass-half"></i><span> 时间轴</span></a></div><div class="menus_item"><span class="site-page group"><i class="fa-fw fas fa-list"></i><span> 文章</span><i class="fas fa-chevron-down"></i></span><ul class="menus_item_child"><li><a class="site-page child" href="/articles/archives/"><i class="fa-fw fas fa-archive"></i><span> 归档</span></a></li><li><a class="site-page child" href="/articles/tags/"><i class="fa-fw fas fa-tags"></i><span> 标签</span></a></li><li><a class="site-page child" href="/articles/categories/"><i class="fa-fw fas fa-folder-open"></i><span> 分类</span></a></li><li><a class="site-page child" href="/articles/charts/"><i class="fa-fw fas fa-chart-bar"></i><span> 统计</span></a></li></ul></div><div class="menus_item"><span class="site-page group"><i class="fa-fw fas fa-book"></i><span> 柳溪书院</span><i class="fas fa-chevron-down"></i></span><ul class="menus_item_child"><li><a class="site-page child" href="/liuxishuyuan/Gallery/"><i class="fa-fw fas fa-images"></i><span> 照片</span></a></li><li><a class="site-page child" href="/liuxishuyuan/collect/"><i class="fa-fw fas fa-book-open"></i><span> 书架</span></a></li><li><a class="site-page child" href="/liuxishuyuan/shuoshuo/"><i class="fa-fw fas fa-comment-dots"></i><span> 说说</span></a></li></ul></div><div class="menus_item"><span class="site-page group"><i class="fa-fw fa fa-heartbeat"></i><span> 清单</span><i class="fas fa-chevron-down"></i></span><ul class="menus_item_child"><li><a class="site-page child" href="/list/bilibili/"><i class="fa-fw fab fa-bilibili"></i><span> 追番</span></a></li><li><a class="site-page child" href="/list/music/"><i class="fa-fw fas fa-music"></i><span> 音乐</span></a></li></ul></div><div class="menus_item"><a class="site-page" href="/link/"><i class="fa-fw fas fa-address-book"></i><span> 友人帐</span></a></div><div class="menus_item"><a class="site-page" href="/about/"><i class="fa-fw fas fa-user-circle"></i><span> 关于</span></a></div></div></div></div><div class="post" id="body-wrap"><header class="post-bg" id="page-header" style="background-image: url(/img/default-top.webp);"><nav id="nav"><span id="blog-info"><a class="nav-site-title" href="/"><img class="site-icon" src="/img/logo.webp" alt="Logo" loading='lazy'><span class="site-name">柳溪斋</span></a><a class="nav-page-title" href="/"><span class="site-name">考研阅读态度词总表（76 词 + 方向分类）</span><span class="site-name"><i class="fa-solid fa-circle-arrow-left"></i><span>  返回首页</span></span></a></span><div id="menus"><div id="search-button"><span class="site-page social-icon search"><i class="fas fa-search fa-fw"></i><span> 搜索</span></span></div><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-home"></i><span> 首页</span></a></div><div class="menus_item"><a class="site-page" href="/timeline/"><i class="fa-fw fas fa-hourglass-half"></i><span> 时间轴</span></a></div><div class="menus_item"><span class="site-page group"><i class="fa-fw fas fa-list"></i><span> 文章</span><i class="fas fa-chevron-down"></i></span><ul class="menus_item_child"><li><a class="site-page child" href="/articles/archives/"><i class="fa-fw fas fa-archive"></i><span> 归档</span></a></li><li><a class="site-page child" href="/articles/tags/"><i class="fa-fw fas fa-tags"></i><span> 标签</span></a></li><li><a class="site-page child" href="/articles/categories/"><i class="fa-fw fas fa-folder-open"></i><span> 分类</span></a></li><li><a class="site-page child" href="/articles/charts/"><i class="fa-fw fas fa-chart-bar"></i><span> 统计</span></a></li></ul></div><div class="menus_item"><span class="site-page group"><i class="fa-fw fas fa-book"></i><span> 柳溪书院</span><i class="fas fa-chevron-down"></i></span><ul class="menus_item_child"><li><a class="site-page child" href="/liuxishuyuan/Gallery/"><i class="fa-fw fas fa-images"></i><span> 照片</span></a></li><li><a class="site-page child" href="/liuxishuyuan/collect/"><i class="fa-fw fas fa-book-open"></i><span> 书架</span></a></li><li><a class="site-page child" href="/liuxishuyuan/shuoshuo/"><i class="fa-fw fas fa-comment-dots"></i><span> 说说</span></a></li></ul></div><div class="menus_item"><span class="site-page group"><i class="fa-fw fa fa-heartbeat"></i><span> 清单</span><i class="fas fa-chevron-down"></i></span><ul class="menus_item_child"><li><a class="site-page child" href="/list/bilibili/"><i class="fa-fw fab fa-bilibili"></i><span> 追番</span></a></li><li><a class="site-page child" href="/list/music/"><i class="fa-fw fas fa-music"></i><span> 音乐</span></a></li></ul></div><div class="menus_item"><a class="site-page" href="/link/"><i class="fa-fw fas fa-address-book"></i><span> 友人帐</span></a></div><div class="menus_item"><a class="site-page" href="/about/"><i class="fa-fw fas fa-user-circle"></i><span> 关于</span></a></div></div><div id="toggle-menu"><span class="site-page"><i class="fas fa-bars fa-fw"></i></span></div></div></nav><div id="post-info"><h1 class="post-title">考研阅读态度词总表（76 词 + 方向分类）<a class="post-edit-link" href="https://github.com/Donis2/hexocode/tree/main/source_posts/考研英语-阅读态度词76词表.md" title="编辑" target="_blank"><i class="fas fa-pencil-alt"></i></a></h1><div id="post-meta"><div class="meta-firstline"><span class="post-meta-date"><i class="far fa-calendar-alt fa-fw post-meta-icon"></i><span class="post-meta-label">发表于</span><time class="post-meta-date-created" datetime="2026-11-26T06:30:50.000Z" title="发表于 2026-11-26 14:30:50">2026-11-26</time><span class="post-meta-separator">|</span><i class="fas fa-history fa-fw post-meta-icon"></i><span class="post-meta-label">更新于</span><time class="post-meta-date-updated" datetime="2026-11-26T06:30:50.000Z" title="更新于 2026-11-26 14:30:50">2026-11-26</time></span><span class="post-meta-categories"><span class="post-meta-separator">|</span><i class="fas fa-inbox fa-fw post-meta-icon"></i><a class="post-meta-categories" href="/articles/categories/%E8%80%83%E7%A0%94/">考研</a><i class="fas fa-angle-right post-meta-separator"></i><i class="fas fa-inbox fa-fw post-meta-icon"></i><a class="post-meta-categories" href="/articles/categories/%E8%80%83%E7%A0%94/%E8%8B%B1%E8%AF%AD/">英语</a><i class="fas fa-angle-right post-meta-separator"></i><i class="fas fa-inbox fa-fw post-meta-icon"></i><a class="post-meta-categories" href="/articles/categories/%E8%80%83%E7%A0%94/%E8%8B%B1%E8%AF%AD/%E9%98%85%E8%AF%BB/">阅读</a></span></div><div class="meta-secondline"><span class="post-meta-separator">|</span><span class="post-meta-wordcount"><i class="far fa-file-word fa-fw post-meta-icon"></i><span class="post-meta-label">总字数:</span><span class="word-count">2560</span><span class="post-meta-separator">|</span><i class="far fa-clock fa-fw post-meta-icon"></i><span class="post-meta-label">阅读时长:</span><span>12 分钟</span></span><span class="post-meta-separator">|</span><span class="post-meta-pv-cv" id="" data-flag-title=""><i class="far fa-eye fa-fw post-meta-icon"></i><span class="post-meta-label">浏览量:</span><span id="busuanzi_value_page_pv"><i class="fa-solid fa-spinner fa-spin"></i></span></span></div></div></div></header><main class="layout" id="content-inner"><div id="post"><article class="container post-content" id="article-container"><blockquote>
+<p>来源：B站 @颉斌斌老师《【8分钟搞定】考研阅读态度词总结与分类方向！》BV1HBst67Eqi，8m08s<br>视频结构：先按序号过 <strong>76 个历年真题态度词</strong>（每词一屏：单词 + 音标 + 词性释义），再给 <strong>25 词方向分类</strong>（积极 9 &#x2F; 中立 4 &#x2F; 消极 12）。<br>本表由逐帧 OCR 还原。音标在 OCR 中全部损坏（如 <code>/Λn:cd,es/</code>），故从略；英文词与中文释义已逐词核对。<br>视频原表只按序号排列、不标方向，第 3 节的”近义词簇”是本表按词义归纳的，非视频原有分组。</p>
+</blockquote>
+<hr>
+<h2 id="一、76-词总表"><a href="#一、76-词总表" class="headerlink" title="一、76 词总表"></a>一、76 词总表</h2><p>★ &#x3D; 该词同时出现在视频后半段的 25 词方向分类中（属”真题高频”子集）。</p>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>单词</th>
+<th>词性·释义</th>
+<th>★</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1</td>
+<td>tolerant</td>
+<td>a. 宽容的</td>
+<td>★</td>
+</tr>
+<tr>
+<td>2</td>
+<td>critical</td>
+<td>a. 批判的，不赞成的</td>
+<td>★</td>
+</tr>
+<tr>
+<td>3</td>
+<td>supportive</td>
+<td>a. 支持的</td>
+<td></td>
+</tr>
+<tr>
+<td>4</td>
+<td>skepticism</td>
+<td>n. 怀疑态度</td>
+<td>★</td>
+</tr>
+<tr>
+<td>5</td>
+<td>optimistic</td>
+<td>a. 乐观的</td>
+<td>★</td>
+</tr>
+<tr>
+<td>6</td>
+<td>tolerance</td>
+<td>n. 宽容</td>
+<td>★</td>
+</tr>
+<tr>
+<td>7</td>
+<td>ambiguous</td>
+<td>a. 模棱两可的</td>
+<td></td>
+</tr>
+<tr>
+<td>8</td>
+<td>approval</td>
+<td>n. 赞成</td>
+<td>★</td>
+</tr>
+<tr>
+<td>9</td>
+<td>biased</td>
+<td>a. 有偏见的</td>
+<td></td>
+</tr>
+<tr>
+<td>10</td>
+<td>cautious</td>
+<td>a. 谨慎的</td>
+<td></td>
+</tr>
+<tr>
+<td>11</td>
+<td>doubtful</td>
+<td>a. 怀疑的</td>
+<td>★</td>
+</tr>
+<tr>
+<td>12</td>
+<td>indifference</td>
+<td>n. 漠不关心</td>
+<td></td>
+</tr>
+<tr>
+<td>13</td>
+<td>positive</td>
+<td>a. 乐观的（积极肯定的）</td>
+<td>★</td>
+</tr>
+<tr>
+<td>14</td>
+<td>sympathetic</td>
+<td>a. 同情的</td>
+<td></td>
+</tr>
+<tr>
+<td>15</td>
+<td>uncertain</td>
+<td>a. 不确定的，不可靠的</td>
+<td></td>
+</tr>
+<tr>
+<td>16</td>
+<td>puzzled</td>
+<td>a. 迷惑的</td>
+<td></td>
+</tr>
+<tr>
+<td>17</td>
+<td>appreciation</td>
+<td>n. 赞赏，重视</td>
+<td></td>
+</tr>
+<tr>
+<td>18</td>
+<td>appreciative</td>
+<td>a. 赞赏的，欣赏的</td>
+<td></td>
+</tr>
+<tr>
+<td>19</td>
+<td>contempt</td>
+<td>n. 蔑视，鄙视</td>
+<td>★</td>
+</tr>
+<tr>
+<td>20</td>
+<td>contemptuous</td>
+<td>a. 鄙视的</td>
+<td></td>
+</tr>
+<tr>
+<td>21</td>
+<td>disappointed</td>
+<td>a. 失望的</td>
+<td>★</td>
+</tr>
+<tr>
+<td>22</td>
+<td>disapproval</td>
+<td>n. 反对</td>
+<td></td>
+</tr>
+<tr>
+<td>23</td>
+<td>enthusiastic</td>
+<td>a. 热情的</td>
+<td>★</td>
+</tr>
+<tr>
+<td>24</td>
+<td>objective</td>
+<td>a. 客观的</td>
+<td>★</td>
+</tr>
+<tr>
+<td>25</td>
+<td>objectiveness</td>
+<td>n. 客观</td>
+<td></td>
+</tr>
+<tr>
+<td>26</td>
+<td>respect</td>
+<td>n. 尊敬</td>
+<td></td>
+</tr>
+<tr>
+<td>27</td>
+<td>scornful</td>
+<td>a. 鄙视的，轻蔑的</td>
+<td></td>
+</tr>
+<tr>
+<td>28</td>
+<td>skeptical</td>
+<td>a. 怀疑的</td>
+<td>★</td>
+</tr>
+<tr>
+<td>29</td>
+<td>relieved</td>
+<td>a. 宽慰的</td>
+<td></td>
+</tr>
+<tr>
+<td>30</td>
+<td>acceptance</td>
+<td>n. 赞同，接受</td>
+<td></td>
+</tr>
+<tr>
+<td>31</td>
+<td>admiring</td>
+<td>a. 赞美的，钦佩的</td>
+<td>★</td>
+</tr>
+<tr>
+<td>32</td>
+<td>affirmation</td>
+<td>n. 肯定</td>
+<td></td>
+</tr>
+<tr>
+<td>33</td>
+<td>aggressive</td>
+<td>a. 攻击性的</td>
+<td></td>
+</tr>
+<tr>
+<td>34</td>
+<td>cautiousness</td>
+<td>n. 谨慎</td>
+<td></td>
+</tr>
+<tr>
+<td>35</td>
+<td>certain</td>
+<td>a. 确定的</td>
+<td></td>
+</tr>
+<tr>
+<td>36</td>
+<td>conceited</td>
+<td>a. 自负的</td>
+<td></td>
+</tr>
+<tr>
+<td>37</td>
+<td>concerned</td>
+<td>a. 担心的，忧虑的</td>
+<td></td>
+</tr>
+<tr>
+<td>38</td>
+<td>confident</td>
+<td>a. 自信的</td>
+<td>★</td>
+</tr>
+<tr>
+<td>39</td>
+<td>criticism</td>
+<td>n. 批评</td>
+<td></td>
+</tr>
+<tr>
+<td>40</td>
+<td>deceptive</td>
+<td>a. 骗人的，误导的</td>
+<td></td>
+</tr>
+<tr>
+<td>41</td>
+<td>defensive</td>
+<td>a. 防御的，辩解的</td>
+<td></td>
+</tr>
+<tr>
+<td>42</td>
+<td>desperate</td>
+<td>a. 绝望的</td>
+<td></td>
+</tr>
+<tr>
+<td>43</td>
+<td>destructive</td>
+<td>a. 否定的，消极的</td>
+<td></td>
+</tr>
+<tr>
+<td>44</td>
+<td>detached</td>
+<td>a. 公正的，冷漠的</td>
+<td>★</td>
+</tr>
+<tr>
+<td>45</td>
+<td>discontent</td>
+<td>n. 不满</td>
+<td></td>
+</tr>
+<tr>
+<td>46</td>
+<td>encouraged</td>
+<td>a. 受到鼓励的</td>
+<td></td>
+</tr>
+<tr>
+<td>47</td>
+<td>favourable</td>
+<td>a. 有利的，赞同的</td>
+<td></td>
+</tr>
+<tr>
+<td>48</td>
+<td>gratitude</td>
+<td>n. 感激</td>
+<td></td>
+</tr>
+<tr>
+<td>49</td>
+<td>hesitancy</td>
+<td>n. 犹豫</td>
+<td></td>
+</tr>
+<tr>
+<td>50</td>
+<td>hopeful</td>
+<td>a. 抱有希望的</td>
+<td></td>
+</tr>
+<tr>
+<td>51</td>
+<td>impartial</td>
+<td>a. 公正的</td>
+<td>★</td>
+</tr>
+<tr>
+<td>52</td>
+<td>impractical</td>
+<td>a. 不明智的，不现实的</td>
+<td></td>
+</tr>
+<tr>
+<td>53</td>
+<td>inconsistent</td>
+<td>a. 相矛盾的</td>
+<td></td>
+</tr>
+<tr>
+<td>54</td>
+<td>indifferent</td>
+<td>a. 漠不关心的</td>
+<td></td>
+</tr>
+<tr>
+<td>55</td>
+<td>indulgence</td>
+<td>n. 宽容，放纵</td>
+<td></td>
+</tr>
+<tr>
+<td>56</td>
+<td>inexcusable</td>
+<td>a. 不可宽恕的</td>
+<td></td>
+</tr>
+<tr>
+<td>57</td>
+<td>negative</td>
+<td>a. 消极的</td>
+<td>★</td>
+</tr>
+<tr>
+<td>58</td>
+<td>neutral</td>
+<td>a. 中立的</td>
+<td>★</td>
+</tr>
+<tr>
+<td>59</td>
+<td>oppose</td>
+<td>v. 反对</td>
+<td>★</td>
+</tr>
+<tr>
+<td>60</td>
+<td>opposed</td>
+<td>a. 反对的</td>
+<td></td>
+</tr>
+<tr>
+<td>61</td>
+<td>permissive</td>
+<td>a. 放纵的</td>
+<td></td>
+</tr>
+<tr>
+<td>62</td>
+<td>pessimistic</td>
+<td>a. 悲观的</td>
+<td>★</td>
+</tr>
+<tr>
+<td>63</td>
+<td>questionable</td>
+<td>a. 可疑的</td>
+<td></td>
+</tr>
+<tr>
+<td>64</td>
+<td>questioning</td>
+<td>a. 表示怀疑的</td>
+<td>★</td>
+</tr>
+<tr>
+<td>65</td>
+<td>rational</td>
+<td>a. 理智的</td>
+<td></td>
+</tr>
+<tr>
+<td>66</td>
+<td>realistic</td>
+<td>a. 现实的</td>
+<td></td>
+</tr>
+<tr>
+<td>67</td>
+<td>sarcastic</td>
+<td>a. 讽刺的</td>
+<td></td>
+</tr>
+<tr>
+<td>68</td>
+<td>satisfaction</td>
+<td>n. 满意</td>
+<td></td>
+</tr>
+<tr>
+<td>69</td>
+<td>self-contradictory</td>
+<td>a. 自相矛盾的</td>
+<td></td>
+</tr>
+<tr>
+<td>70</td>
+<td>sympathy</td>
+<td>n. 同情</td>
+<td></td>
+</tr>
+<tr>
+<td>71</td>
+<td>trivial</td>
+<td>a. 不重要的</td>
+<td></td>
+</tr>
+<tr>
+<td>72</td>
+<td>unafraid</td>
+<td>a. 无畏的</td>
+<td></td>
+</tr>
+<tr>
+<td>73</td>
+<td>uncertainty</td>
+<td>n. 犹豫，无把握</td>
+<td></td>
+</tr>
+<tr>
+<td>74</td>
+<td>understanding</td>
+<td>a. 体谅的，善解人意的</td>
+<td></td>
+</tr>
+<tr>
+<td>75</td>
+<td>unprepared</td>
+<td>a. 不乐意的</td>
+<td></td>
+</tr>
+<tr>
+<td>76</td>
+<td>worried</td>
+<td>a. 担心的</td>
+<td></td>
+</tr>
+</tbody></table>
+<blockquote>
+<p>第 75 词视频写的是 <code>unprepared</code>，释义”不乐意的”（原屏如此，按原样保留；该词更常见的义项是”未准备好的”，考场上以语境为准）。</p>
+</blockquote>
+<hr>
+<h2 id="二、25-词方向分类（视频后半段，真题高频）"><a href="#二、25-词方向分类（视频后半段，真题高频）" class="headerlink" title="二、25 词方向分类（视频后半段，真题高频）"></a>二、25 词方向分类（视频后半段，真题高频）</h2><p>三组之间各有一张分隔页，写着”共 N 词，请结合真题语境记忆”。</p>
+<h3 id="积极态度-Positive（共-9-词）"><a href="#积极态度-Positive（共-9-词）" class="headerlink" title="积极态度 Positive（共 9 词）"></a>积极态度 Positive（共 9 词）</h3><table>
+<thead>
+<tr>
+<th>#</th>
+<th>单词</th>
+<th>释义</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1</td>
+<td>positive</td>
+<td>积极的</td>
+</tr>
+<tr>
+<td>2</td>
+<td>optimistic</td>
+<td>乐观的</td>
+</tr>
+<tr>
+<td>3</td>
+<td>admiring</td>
+<td>钦佩的</td>
+</tr>
+<tr>
+<td>4</td>
+<td>favor</td>
+<td>赞同</td>
+</tr>
+<tr>
+<td>5</td>
+<td>support</td>
+<td>支持</td>
+</tr>
+<tr>
+<td>6</td>
+<td>approval</td>
+<td>赞同</td>
+</tr>
+<tr>
+<td>7</td>
+<td>confident</td>
+<td>自信的</td>
+</tr>
+<tr>
+<td>8</td>
+<td>enthusiastic</td>
+<td>热情的</td>
+</tr>
+<tr>
+<td>9</td>
+<td>tolerance</td>
+<td>宽容，容忍</td>
+</tr>
+</tbody></table>
+<h3 id="中立态度-Neutral（共-4-词）"><a href="#中立态度-Neutral（共-4-词）" class="headerlink" title="中立态度 Neutral（共 4 词）"></a>中立态度 Neutral（共 4 词）</h3><table>
+<thead>
+<tr>
+<th>#</th>
+<th>单词</th>
+<th>释义</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>10</td>
+<td>objective</td>
+<td>客观的</td>
+</tr>
+<tr>
+<td>11</td>
+<td>impartial</td>
+<td>公正的</td>
+</tr>
+<tr>
+<td>12</td>
+<td>detached</td>
+<td>客观的（超然的）</td>
+</tr>
+<tr>
+<td>13</td>
+<td>neutral</td>
+<td>中立的</td>
+</tr>
+</tbody></table>
+<h3 id="消极态度-Negative（共-12-词）"><a href="#消极态度-Negative（共-12-词）" class="headerlink" title="消极态度 Negative（共 12 词）"></a>消极态度 Negative（共 12 词）</h3><table>
+<thead>
+<tr>
+<th>#</th>
+<th>单词</th>
+<th>释义</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>14</td>
+<td>negative</td>
+<td>消极的</td>
+</tr>
+<tr>
+<td>15</td>
+<td>pessimistic</td>
+<td>悲观的</td>
+</tr>
+<tr>
+<td>16</td>
+<td>disappointed</td>
+<td>失望的</td>
+</tr>
+<tr>
+<td>17</td>
+<td>critical</td>
+<td>批判性的</td>
+</tr>
+<tr>
+<td>18</td>
+<td>doubtful</td>
+<td>怀疑的</td>
+</tr>
+<tr>
+<td>19</td>
+<td>suspicious</td>
+<td>怀疑的</td>
+</tr>
+<tr>
+<td>20</td>
+<td>skeptical</td>
+<td>怀疑的</td>
+</tr>
+<tr>
+<td>21</td>
+<td>questioning</td>
+<td>表示怀疑的</td>
+</tr>
+<tr>
+<td>22</td>
+<td>oppose</td>
+<td>反对</td>
+</tr>
+<tr>
+<td>23</td>
+<td>scorn</td>
+<td>轻蔑</td>
+</tr>
+<tr>
+<td>24</td>
+<td>contempt</td>
+<td>轻蔑</td>
+</tr>
+<tr>
+<td>25</td>
+<td>depressed</td>
+<td>沮丧的</td>
+</tr>
+</tbody></table>
+<blockquote>
+<p><strong>注意：25 词里有 5 个词不在 76 词总表中</strong> —— <code>favor</code>、<code>support</code>、<code>suspicious</code>、<code>scorn</code>、<code>depressed</code>。说明方向分类表是对总表的补充，两张表都要背，不能只背一张。</p>
+</blockquote>
+<hr>
+<h2 id="三、按词义归簇背（76-词重组，便于一次记一串）"><a href="#三、按词义归簇背（76-词重组，便于一次记一串）" class="headerlink" title="三、按词义归簇背（76 词重组，便于一次记一串）"></a>三、按词义归簇背（76 词重组，便于一次记一串）</h2><h3 id="1-支持-·-赞同-·-看好（正面）"><a href="#1-支持-·-赞同-·-看好（正面）" class="headerlink" title="1. 支持 · 赞同 · 看好（正面）"></a>1. 支持 · 赞同 · 看好（正面）</h3><p><code>supportive</code> 支持的 · <code>approval</code> 赞成 · <code>acceptance</code> 赞同接受 · <code>affirmation</code> 肯定 · <code>favourable</code> 有利的赞同的 · <code>appreciation</code> 赞赏 · <code>appreciative</code> 赞赏的 · <code>admiring</code> 赞美的 · <code>respect</code> 尊敬 · <code>positive</code> 积极的 · <code>optimistic</code> 乐观的 · <code>hopeful</code> 抱有希望的 · <code>encouraged</code> 受到鼓励的 · <code>confident</code> 自信的 · <code>certain</code> 确定的 · <code>relieved</code> 宽慰的 · <code>satisfaction</code> 满意 · <code>gratitude</code> 感激 · <code>unafraid</code> 无畏的</p>
+<h3 id="2-反对-·-批评-·-看衰（负面）"><a href="#2-反对-·-批评-·-看衰（负面）" class="headerlink" title="2. 反对 · 批评 · 看衰（负面）"></a>2. 反对 · 批评 · 看衰（负面）</h3><p><code>critical</code> 批判的 · <code>criticism</code> 批评 · <code>disapproval</code> 反对 · <code>oppose</code> 反对 · <code>opposed</code> 反对的 · <code>negative</code> 消极的 · <code>discontent</code> 不满 · <code>disappointed</code> 失望的 · <code>pessimistic</code> 悲观的 · <code>desperate</code> 绝望的 · <code>destructive</code> 否定的消极的 · <code>defensive</code> 防御辩解的 · <code>aggressive</code> 攻击性的 · <code>conceited</code> 自负的 · <code>biased</code> 有偏见的 · <code>deceptive</code> 骗人的 · <code>inexcusable</code> 不可宽恕的 · <code>impractical</code> 不明智的 · <code>inconsistent</code> 相矛盾的 · <code>self-contradictory</code> 自相矛盾的 · <code>questionable</code> 可疑的 · <code>trivial</code> 不重要的</p>
+<h3 id="3-怀疑-·-不确定（最大的坑，五六个词都译”怀疑”）"><a href="#3-怀疑-·-不确定（最大的坑，五六个词都译”怀疑”）" class="headerlink" title="3. 怀疑 · 不确定（最大的坑，五六个词都译”怀疑”）"></a>3. 怀疑 · 不确定（最大的坑，五六个词都译”怀疑”）</h3><p><code>skepticism</code> 怀疑态度 · <code>skeptical</code> 怀疑的 · <code>doubtful</code> 怀疑的 · <code>questioning</code> 表示怀疑的 · <code>suspicious</code> 怀疑的（25 词表） · <code>uncertain</code> 不确定的 · <code>uncertainty</code> 犹豫无把握 · <code>hesitancy</code> 犹豫 · <code>puzzled</code> 迷惑的 · <code>ambiguous</code> 模棱两可的</p>
+<blockquote>
+<p>这一簇全是”怀疑&#x2F;不确定”，<strong>方向都是负或半负</strong>，不能当正面选。<code>questionable</code>（可疑的，指对象有问题）≠ <code>questioning</code>（表示怀疑的，指人持怀疑态度），一个评价事物、一个描述作者。</p>
+</blockquote>
+<h3 id="4-轻蔑-·-讽刺（最重的负面）"><a href="#4-轻蔑-·-讽刺（最重的负面）" class="headerlink" title="4. 轻蔑 · 讽刺（最重的负面）"></a>4. 轻蔑 · 讽刺（最重的负面）</h3><p><code>contempt</code> 蔑视 · <code>contemptuous</code> 鄙视的 · <code>scornful</code> 鄙视的轻蔑的 · <code>scorn</code> 轻蔑（25 词表） · <code>sarcastic</code> 讽刺的</p>
+<h3 id="5-冷漠-·-中立（易与”客观”混）"><a href="#5-冷漠-·-中立（易与”客观”混）" class="headerlink" title="5. 冷漠 · 中立（易与”客观”混）"></a>5. 冷漠 · 中立（易与”客观”混）</h3><p><code>indifference</code> 漠不关心 · <code>indifferent</code> 漠不关心的 · <code>detached</code> 公正的&#x2F;冷漠的 · <code>neutral</code> 中立的</p>
+<blockquote>
+<p><code>detached</code> 在 76 表释义是”公正的，冷漠的”，在 25 词表被归进<strong>中立</strong>组。真题里它是”抽离、不带感情”，多数场合算中立&#x2F;客观，但若语境在批评作者冷血，也可能被用作负面——按 25 词表的归类，优先当<strong>中立</strong>。</p>
+</blockquote>
+<h3 id="6-客观-·-理性-·-现实（中立）"><a href="#6-客观-·-理性-·-现实（中立）" class="headerlink" title="6. 客观 · 理性 · 现实（中立）"></a>6. 客观 · 理性 · 现实（中立）</h3><p><code>objective</code> 客观的 · <code>objectiveness</code> 客观 · <code>impartial</code> 公正的 · <code>rational</code> 理智的 · <code>realistic</code> 现实的 · <code>cautious</code> 谨慎的 · <code>cautiousness</code> 谨慎</p>
+<h3 id="7-宽容-·-放纵（一字之差，方向相反）"><a href="#7-宽容-·-放纵（一字之差，方向相反）" class="headerlink" title="7. 宽容 · 放纵（一字之差，方向相反）"></a>7. 宽容 · 放纵（一字之差，方向相反）</h3><p><code>tolerant</code> 宽容的 · <code>tolerance</code> 宽容（25 词表归<strong>积极</strong>） · <code>indulgence</code> 宽容&#x2F;放纵 · <code>permissive</code> 放纵的</p>
+<blockquote>
+<p><code>tolerance</code> 在 25 词表被归为<strong>积极态度</strong>，是唯一一个”容忍类”词进正面组的；<code>indulgence</code> &#x2F; <code>permissive</code> 是”放纵”，属负面（对应”小墓碑词”里的墓碑词）。</p>
+</blockquote>
+<h3 id="8-担心-·-同情-·-体谅（看语境定正负）"><a href="#8-担心-·-同情-·-体谅（看语境定正负）" class="headerlink" title="8. 担心 · 同情 · 体谅（看语境定正负）"></a>8. 担心 · 同情 · 体谅（看语境定正负）</h3><p><code>concerned</code> 担心的忧虑的 · <code>worried</code> 担心的 · <code>sympathetic</code> 同情的 · <code>sympathy</code> 同情 · <code>understanding</code> 体谅的善解人意的</p>
+<blockquote>
+<p>这一簇<strong>不能一律判负</strong>：<code>sympathetic</code>&#x2F;<code>sympathy</code>&#x2F;<code>understanding</code> 在态度题里通常是<strong>正面或同情</strong>（作者站在弱者一边）；<code>concerned</code>&#x2F;<code>worried</code> 则偏负面（对某事担忧）。要看题干问的是”作者对谁的态度”。</p>
+</blockquote>
+<hr>
+<h2 id="四、考场用法（配合”态度题四步”）"><a href="#四、考场用法（配合”态度题四步”）" class="headerlink" title="四、考场用法（配合”态度题四步”）"></a>四、考场用法（配合”态度题四步”）</h2><ol>
+<li><strong>先扫选项砍墓碑词</strong>：<code>contempt / contemptuous / scornful / sarcastic / indulgence / permissive / tolerant / indifferent / trivial / destructive / conceited / desperate / ambiguous / uncertain / puzzled</code> —— 这些是高频”墓碑词”，正确选项极少用（详见同目录《态度题小墓碑词-笔记.md》）。</li>
+<li><strong>剩下的选项按方向归类</strong>：正面 &#x2F; 中立 &#x2F; 消极三档。先把选项分档，再回原文定作者站哪一档。</li>
+<li><strong>同档内比程度</strong>：<code>critical</code>（批判）&gt; <code>doubtful</code>（怀疑）&gt; <code>uncertain</code>（不确定）；<code>approval</code>（赞成）&gt; <code>tolerance</code>（容忍）&gt; <code>indifference</code>（漠不关心）。方向对了但程度错了照样丢分。</li>
+<li><strong>警惕同义陷阱</strong>：<code>objectiveness</code> 客观（名词）vs <code>objection</code> 反对；<code>oppose</code> 反对 vs <code>opposite</code> 相反的；<code>appreciative</code> 赞赏的 vs <code>appreciable</code> 可观的。</li>
+</ol>
+<hr>
+<h2 id="五、易混对照速查"><a href="#五、易混对照速查" class="headerlink" title="五、易混对照速查"></a>五、易混对照速查</h2><table>
+<thead>
+<tr>
+<th>词</th>
+<th>释义</th>
+<th>常被误认成</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>contempt &#x2F; contemptuous</td>
+<td>蔑视 &#x2F; 鄙视的</td>
+<td>contempt 不是”满意”</td>
+</tr>
+<tr>
+<td>scornful</td>
+<td>鄙视的、轻蔑的</td>
+<td>不是”讥讽”那么轻，比 sarcastic 更重</td>
+</tr>
+<tr>
+<td>skeptical &#x2F; doubtful &#x2F; questioning &#x2F; suspicious</td>
+<td>都译”怀疑”</td>
+<td>四个方向一致，程度略异，都不算正面</td>
+</tr>
+<tr>
+<td>questionable</td>
+<td>可疑的（事物有问题）</td>
+<td>≠ questioning（人怀疑）</td>
+</tr>
+<tr>
+<td>detached</td>
+<td>公正的、冷漠的、超然的</td>
+<td>25 词表归<strong>中立</strong>，别当”漠不关心”的负面</td>
+</tr>
+<tr>
+<td>indifferent</td>
+<td>漠不关心的</td>
+<td>是墓碑词，正面选项几乎不用</td>
+</tr>
+<tr>
+<td>tolerance &#x2F; tolerant</td>
+<td>宽容 &#x2F; 宽容的</td>
+<td>25 词表把 tolerance 归<strong>积极</strong></td>
+</tr>
+<tr>
+<td>indulgence &#x2F; permissive</td>
+<td>放纵（的）</td>
+<td>墓碑词，负面</td>
+</tr>
+<tr>
+<td>enthusiastic</td>
+<td>热情的</td>
+<td>25 词表归<strong>积极</strong>，但真题里常作干扰项（程度过强）</td>
+</tr>
+<tr>
+<td>favourable</td>
+<td>有利的、赞同的</td>
+<td>&#x3D; favorable（英式拼写）</td>
+</tr>
+<tr>
+<td>aggressive</td>
+<td>攻击性的</td>
+<td>也可能是”有进取心的”（中性偏正），看语境</td>
+</tr>
+<tr>
+<td>destructive</td>
+<td>否定的、消极的</td>
+<td>程度很重，墓碑词</td>
+</tr>
+<tr>
+<td>deceptive</td>
+<td>骗人的、误导的</td>
+<td>评价事物，不是”失望”</td>
+</tr>
+</tbody></table>
+<hr>
+<h2 id="六、一句话记忆"><a href="#六、一句话记忆" class="headerlink" title="六、一句话记忆"></a>六、一句话记忆</h2><ul>
+<li><strong>正面 9 词</strong>：positive &#x2F; optimistic &#x2F; admiring &#x2F; favor &#x2F; support &#x2F; approval &#x2F; confident &#x2F; enthusiastic &#x2F; tolerance</li>
+<li><strong>中立 4 词</strong>：objective &#x2F; impartial &#x2F; detached &#x2F; neutral</li>
+<li><strong>负面 12 词</strong>：negative &#x2F; pessimistic &#x2F; disappointed &#x2F; critical &#x2F; doubtful &#x2F; suspicious &#x2F; skeptical &#x2F; questioning &#x2F; oppose &#x2F; scorn &#x2F; contempt &#x2F; depressed</li>
+<li>记不住方向时，看词根：<code>dis- / de- / neg- / -less / -ful(贬义如 scornful)</code> 多是负面；<code>sup- / pro- / ap- / con-(fident)</code> 多是正面；<code>-jective / -partial / -tral</code> 多是中立。</li>
+</ul>
+<hr>
+<p><em>整理：逐帧 OCR 还原 + 人工校对。若与视频原屏有出入，以视频为准。</em></p>
+</article><div class="post-copyright"><div class="post-copyright__author"><span class="post-copyright-meta"><i class="fas fa-circle-user fa-fw"></i>文章作者: </span><span class="post-copyright-info"><a href="https://donis2.github.io">柳溪斋主</a></span></div><div class="post-copyright__type"><span class="post-copyright-meta"><i class="fas fa-square-arrow-up-right fa-fw"></i>文章链接: </span><span class="post-copyright-info"><a href="https://donis2.github.io/posts/7">https://donis2.github.io/posts/7</a></span></div><div class="post-copyright__notice"><span class="post-copyright-meta"><i class="fas fa-circle-exclamation fa-fw"></i>版权声明: </span><span class="post-copyright-info">本博客所有文章除特别声明外，均采用 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank">CC BY-NC-SA 4.0</a> 许可协议。转载请注明来源 <a href="https://donis2.github.io" target="_blank">柳溪斋</a>！</span></div></div><div class="tag_share"><div class="post-meta__tag-list"><a class="post-meta__tags" href="/articles/tags/%E8%83%8C%E8%AF%B5/">背诵</a><a class="post-meta__tags" href="/articles/tags/%E8%AF%8D%E6%B1%87/">词汇</a></div><div class="post-share"><div class="social-share" data-image="/img/default-top.webp" data-sites="facebook,twitter,wechat,weibo,qq"></div><link rel="stylesheet" href="https://fastly.jsdelivr.net/npm/butterfly-extsrc@1.1.6/sharejs/dist/css/share.min.css" media="print" onload="this.media='all'"><script src="https://fastly.jsdelivr.net/npm/butterfly-extsrc@1.1.6/sharejs/dist/js/social-share.min.js" defer></script></div></div><nav class="pagination-post" id="pagination"><a class="pagination-related" href="/posts/10" title="考研英语阅读「一张纸」考点笔记"><img class="cover" src="/img/default-top.webp" onerror="onerror=null;src='/img/404.jpg'" alt="cover of previous post" loading='lazy'><div class="info"><div class="info-1"><div class="info-item-1">上一篇</div><div class="info-item-2">考研英语阅读「一张纸」考点笔记</div></div><div class="info-2"><div class="info-item-1"> 视频：我把考研阅读所有考点放在了一张纸上！（UP：厂长考研01，11分38秒，播放 7461）标题页写的是「考研阅读底层逻辑！——用了四十年？！还在用？稳 70 冲 80 必看！逻辑与技巧串讲」本笔记依据：视频字幕全文 + 思维导图逐帧放大 OCR 核对（源帧仅 480×360，图上小字经 6~12 倍放大后逐条确认）   0. 这张纸是什么 &#x2F; 怎么用一张 XMind 思维导图，把考研阅读（英一英二通用，1986 年至今那套底层逻辑）拆成四个一级分支： 12345考研阅读【一张纸】├── ① 题型        —— 每种题「作用 / 特征 / 做法」三件套├── ② 文章结构    —— 哪里是段落主旨、哪里是观点、哪里在举例子├── ③ 选项        —— 选项为什么错（本视频重点，讲了 8 类）└── ④ 标点符号    —— 破折号 / 冒号 / 引号 / 分号 / 问号  这个视频只精讲了第 ③ 块「选项错误原因」（0:47 起），第 ①②④ 块只在开头 47 秒里快速带过，结尾（11:24）说”下一期继续讲阅读一张纸的题型部分”。所以本笔记里，①②...</div></div></div></a><a class="pagination-related" href="/posts/12" title="一节课搞定马哲 · 思维导图全梳理"><img class="cover" src="/img/default-top.webp" onerror="onerror=null;src='/img/404.jpg'" alt="cover of next post" loading='lazy'><div class="info text-right"><div class="info-1"><div class="info-item-1">下一篇</div><div class="info-item-2">一节课搞定马哲 · 思维导图全梳理</div></div><div class="info-2"><div class="info-item-1"> UP：考研政治张修齐 ｜ 时长 56m14s ｜ 27 考研视频本身是”对着思维导图讲一遍全部考点”，所以笔记按导图结构重建，每个节点下补上老师口播里真正有用的判断句和考情。   0. 开篇：这门课怎么算分、怎么学分值账   项目 分值    马原总分 24 分（选择 14 + 分析 10）   马哲正常年份 18 分 &#x3D; 选择 8（2 单选 + 3 多选）+ 分析 10   去年（特殊年份） 18 分 &#x3D; 选择 13（3 单选 + 5 多选）+ 分析 5   去年分析题有半道考了政治经济学，马哲分析只剩 5 分，命题老师就把选择题加码到 3 单选 + 5 多选（五道多选全考马哲），硬凑回 18 分。老师的判断：命题那里大概有个”怎么着也得 18 分”的隐性要求。 结论：马哲 ≈ 整个马原的四分之三。比重非常高。 三条”别做梦”的提醒 马哲永远不可能押中选择题。 材料不可能一样（老师看报纸找的材料，命题老师肯定不一样），就算材料撞了，考的点也不会一样，就算点也一样，选项的表述也不可能一样。 单纯背书毫无作用。 只能靠理解 + 技巧。刷 1000 题、800 ...</div></div></div></a></nav><div class="relatedPosts"><div class="headline"><i class="fas fa-thumbs-up fa-fw"></i><span>相关推荐</span></div><div class="relatedPosts-list"><a class="pagination-related" href="/posts/17" title="考研英语 · 介词固定搭配 159 条"><img class="cover" src="/img/default-top.webp" alt="cover" loading='lazy'><div class="info text-center"><div class="info-1"><div class="info-item-1"><i class="far fa-calendar-alt fa-fw"></i> 2026-11-09</div><div class="info-item-2">考研英语 · 介词固定搭配 159 条</div></div><div class="info-2"><div class="info-item-1">这 159 个短语是阅读和完形里反复出现的「介词 + 名词」骨架。它们不长，但是出现频率高到几乎每篇阅读都会撞上——尤其是 in terms of、at the expense of、by no means 这一类。 按首字母排序，方便考场前扫一遍。中文释义里用「；」分隔的，表示同一个短语在不同语境下的两个意思。    # 短语 释义    1 above all 首先；尤其是   2 after all 毕竟，终究   3 ahead of 在…………之前   4 ahead of time 提前；提早   5 all at once 突然；同时，一起   6 all but 几乎，差不多   7 all of a sudden 突然地   8 allover 到处；全部结束   9 all over again 再一次，重新   10 all the same 仍然，照样地   11 all the time 一直，始终   12 and so on&#x2F;forth 诸如此类   13 anything but 根本不，决不   14 apart from 远离，除……...</div></div></div></a><a class="pagination-related" href="/posts/18" title="考研英语 · 600 个常见词组（去重后 488 条）"><img class="cover" src="/img/default-top.webp" alt="cover" loading='lazy'><div class="info text-center"><div class="info-1"><div class="info-item-1"><i class="far fa-calendar-alt fa-fw"></i> 2026-11-09</div><div class="info-item-2">考研英语 · 600 个常见词组（去重后 488 条）</div></div><div class="info-2"><div class="info-item-1">600 个词组按「中文 → 英文」的方向整理，去掉重复后剩下 488 条唯一搭配。 原始资料是按 50 个一组推进的打卡表，同一个英文短语在不同组里配了不同的中文释义，这里合并了重复项、保留了全部义项（用「；」隔开）。按首字母分组，方便查。 A   英文 中文    admit to 承认   adopt the approach 采用   attract attention 引起注意；吸引兴趣   assist with 协助   apply to 应用；应用到   achieve success 取得成功   attach great importance to 高度重视   attract attention to 引起关注   according to 依据   attach importance to 重视   assess the situation 评估；对… 进行评价   adapt to 适应   assume the responsibility 承担义务   achieve in 在… 方面有所成就   as far as … is concerned 就…...</div></div></div></a><a class="pagination-related" href="/posts/11" title="空卡「政治大题一张纸」背诵讲义"><img class="cover" src="/img/default-top.webp" alt="cover" loading='lazy'><div class="info text-center"><div class="info-1"><div class="info-item-1"><i class="far fa-calendar-alt fa-fw"></i> 2026-11-27</div><div class="info-item-2">空卡「政治大题一张纸」背诵讲义</div></div><div class="info-2"><div class="info-item-1"> 来源：B站 @空卡空卡空空卡 《政治最后一张纸！背不完的人有救了！【期末｜空卡大题一张纸】》视频 17m54s，播放 29.4 万。UP 主为马理论博士生，自称 400+ 分上岸。本文件按画面原文整理（OCR 逐帧核对），并把老师口播的「哪句对哪题」的匹配规则补在每块后面。  这张纸是什么、怎么用 五道大题各一块模板，全部加起来「真的只有一张纸」，目标是写满、不空题，不是押中题。 核心用法：先判块，再搬答案。 马原分不清原理没关系，只要判断出是「唯物辩证法 &#x2F; 认识论 &#x2F; 唯物史观」哪一块，就把那一整块搬上去，「反正多写起来不扣分」。 思修、新思想、史纲、当代同理：认出话题关键词 → 套对应模板 → 抄两句材料。   老师反复强调的三件事：①模板是保底，不是高分；②肖四该背还得背（思修 1-1、2-1，史纲建议直接背肖四）；③这张纸的价值在「没背完也能写出东西」。   一、马原大题（第 34 题）判块只有三种：唯物辩证法 &#x2F; 认识论 &#x2F; 唯物史观。判出来就整块搬。                                    1....</div></div></div></a><a class="pagination-related" href="/posts/22" title="考研英语大作文 · 图画图表三段式模板（附 2023 真题范文）"><img class="cover" src="/img/default-top.webp" alt="cover" loading='lazy'><div class="info text-center"><div class="info-1"><div class="info-item-1"><i class="far fa-calendar-alt fa-fw"></i> 2026-12-05</div><div class="info-item-2">考研英语大作文 · 图画图表三段式模板（附 2023 真题范文）</div></div><div class="info-2"><div class="info-item-1">大作文（图画 &#x2F; 图表作文）的分数几乎全在前两句和最后一句：第一段怎么描述、第二段怎么讲原因、第三段怎么收。这份模板把每一句都写死，考试时只换中间的名词。 下面按「逐段句子 → 背诵版 → 2023 真题范文 → 原 PDF 逐页」排。范文用 2023 英语二真题（健康素养折线图）实测了一遍，用词刻意压在初中水平，看的就是骨架怎么套。   三段式图画作文模板。原 PDF 共 3 页，第 1 页为封面，正文见第 2–3 页。   一、三段结构总览   段落 任务    第一段 图片描述 + 中心总结   第二段 总起（原因 → 另一个原因；因 → 例子；若不这样做的后果 &#x2F; 若这样做的后果）   第三段 总结 + 措施 + 呼吁    第二段的展开逻辑：总起句 → 原因分析 → 另一个促成因素（或举例、名人名言）→ 后果推演。   二、第一段：描述 + 中心总结图画描述   句式 中文    What is clearly shown in the cartoon is that… 图画描述 —— 漫画清楚展示的是……   As is vividly depic...</div></div></div></a><a class="pagination-related" href="/posts/23" title="考研英语小作文 · 书信模板（公务 + 私人，附两篇范文）"><img class="cover" src="/img/default-top.webp" alt="cover" loading='lazy'><div class="info text-center"><div class="info-1"><div class="info-item-1"><i class="far fa-calendar-alt fa-fw"></i> 2026-12-05</div><div class="info-item-2">考研英语小作文 · 书信模板（公务 + 私人，附两篇范文）</div></div><div class="info-2"><div class="info-item-1">小作文（书信 &#x2F; 应用文）只考两件事：格式对不对、三个逻辑词有没有把段落撑开。格式错一句就扣分，逻辑词少一个就写不满 100 词。 这份模板分成公务书信和私人书信两条线，正文句式基本共用，差别只在开头问候和结尾祝福。文末附两篇完整范文：公务书信（给校长提建议） 与 私人书信（2023 英语二给 David 回信），对照着看就知道两条线差在哪。   英文书信（应用文）模板。原 PDF 共 6 页，第 1 页为封面，正文见第 2–6 页。结构：公务&#x2F;正式书信（第 2–4 页）+ 私人书信（第 5–6 页）。   一、公务书信格式1234567891011Dear xxx,                          ← 逗号；Dear + 名称                                    ← 不知名称写 Dear Sir or Madam,    ×××                             ← 每段顶格（段首不空格）                                    ← 段间空一行    ××...</div></div></div></a><a class="pagination-related" href="/posts/6" title="考研完形「保命 4 分」红花词 &#x2F; 绿叶词"><img class="cover" src="/img/default-top.webp" alt="cover" loading='lazy'><div class="info text-center"><div class="info-1"><div class="info-item-1"><i class="far fa-calendar-alt fa-fw"></i> 2026-12-01</div><div class="info-item-2">考研完形「保命 4 分」红花词 &#x2F; 绿叶词</div></div><div class="info-2"><div class="info-item-1"> UP：八哥 smilebar ｜ 视频：BV14v1DznE6g ｜ 时长 9m55s系列定位：27 考研完形 10 分钟极限速成，共 3 集第 1 集（本集）：不看文章直接选 —— 红花绿叶词，保命 4~5 分第 2 集：八大介词顺口溜，要看一点文章，UP 称”保命 6 分”第 3 集：逻辑关系词   0 这套东西到底怎么用适用人群（UP 原话）：最后没时间、基础特别差、零基础、在职考研 —— 本质上就是放弃完形的人。 核心操作，一分钟：  拿到完形，不读文章，只扫 20 个空格的四个选项 脑子里过一遍顺口溜 → 见到红花词直接选 剩下的空格全部填同一个字母（视频推荐全选 A，理由是统计上 A 的正确选项偏多） 时间到就交，绝不回头  预期收益：3 ~ 4.5 分（满分 10 分，20 题 × 0.5 分；全选 A 的基准是 2.5 分）。 UP 自己的免责声明（很重要，别当成铁律）：  “去年八哥很幸运……今年不一定。如果今年这些红花词没有，或者有一个红花词但它不是正确选项、是错的，八哥给你道歉。”  这套是统计规律，不是命题规则。它的价值在于”反正完形你也不会做，不如按概...</div></div></div></a></div></div><hr class="custom-hr"/><div id="post-comment"><div class="comment-head"><div class="comment-headline"><i class="fas fa-comments fa-fw"></i><span> 评论</span></div></div><div class="comment-wrap"><div><div id="waline-wrap"></div></div></div></div></div><div class="aside-content" id="aside-content"><div class="card-widget card-info text-center"><div class="avatar-img"><img src="/img/avatar.webp" onerror="this.onerror=null;this.src='/img/friend_404.gif'" alt="avatar" loading='lazy'/></div><div class="author-info-name">柳溪斋主</div><div class="author-info-description">一个宝藏屌丝</div><div class="site-data"><a href="/articles/archives/"><div class="headline">文章</div><div class="length-num">20</div></a><a href="/articles/tags/"><div class="headline">标签</div><div class="length-num">5</div></a><a href="/articles/categories/"><div class="headline">分类</div><div class="length-num">13</div></a></div><a id="card-info-btn" target="_blank" rel="noopener" href="https://github.com/Donis2"><i class="fab fa-github"></i><span>Follow Me</span></a><div class="card-info-social-icons"><a class="social-icon" href="https://github.com/Donis2" target="_blank" title="Github"><i class="fab fa-github" style="color: “#24292e”;"></i></a><a class="social-icon" href="mailto:liuxizhaizhu@gmail.com" target="_blank" title="电子邮件"><i class="fas fa-envelope" style="color: “#4a7dbe”;"></i></a></div></div><div class="card-widget card-announcement"><div class="item-headline"><i class="fas fa-bullhorn fa-shake"></i><span>公告</span></div><div class="announcement_content">This is my Blog</div></div><div class="sticky_layout"><div class="card-widget" id="card-toc"><div class="item-headline"><i class="fas fa-stream"></i><span>目录</span><span class="toc-percentage"></span></div><div class="toc-content"><ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%B8%80%E3%80%8176-%E8%AF%8D%E6%80%BB%E8%A1%A8"><span class="toc-number">1.</span> <span class="toc-text">一、76 词总表</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%BA%8C%E3%80%8125-%E8%AF%8D%E6%96%B9%E5%90%91%E5%88%86%E7%B1%BB%EF%BC%88%E8%A7%86%E9%A2%91%E5%90%8E%E5%8D%8A%E6%AE%B5%EF%BC%8C%E7%9C%9F%E9%A2%98%E9%AB%98%E9%A2%91%EF%BC%89"><span class="toc-number">2.</span> <span class="toc-text">二、25 词方向分类（视频后半段，真题高频）</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%A7%AF%E6%9E%81%E6%80%81%E5%BA%A6-Positive%EF%BC%88%E5%85%B1-9-%E8%AF%8D%EF%BC%89"><span class="toc-number">2.1.</span> <span class="toc-text">积极态度 Positive（共 9 词）</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%B8%AD%E7%AB%8B%E6%80%81%E5%BA%A6-Neutral%EF%BC%88%E5%85%B1-4-%E8%AF%8D%EF%BC%89"><span class="toc-number">2.2.</span> <span class="toc-text">中立态度 Neutral（共 4 词）</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%B6%88%E6%9E%81%E6%80%81%E5%BA%A6-Negative%EF%BC%88%E5%85%B1-12-%E8%AF%8D%EF%BC%89"><span class="toc-number">2.3.</span> <span class="toc-text">消极态度 Negative（共 12 词）</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%B8%89%E3%80%81%E6%8C%89%E8%AF%8D%E4%B9%89%E5%BD%92%E7%B0%87%E8%83%8C%EF%BC%8876-%E8%AF%8D%E9%87%8D%E7%BB%84%EF%BC%8C%E4%BE%BF%E4%BA%8E%E4%B8%80%E6%AC%A1%E8%AE%B0%E4%B8%80%E4%B8%B2%EF%BC%89"><span class="toc-number">3.</span> <span class="toc-text">三、按词义归簇背（76 词重组，便于一次记一串）</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#1-%E6%94%AF%E6%8C%81-%C2%B7-%E8%B5%9E%E5%90%8C-%C2%B7-%E7%9C%8B%E5%A5%BD%EF%BC%88%E6%AD%A3%E9%9D%A2%EF%BC%89"><span class="toc-number">3.1.</span> <span class="toc-text">1. 支持 · 赞同 · 看好（正面）</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#2-%E5%8F%8D%E5%AF%B9-%C2%B7-%E6%89%B9%E8%AF%84-%C2%B7-%E7%9C%8B%E8%A1%B0%EF%BC%88%E8%B4%9F%E9%9D%A2%EF%BC%89"><span class="toc-number">3.2.</span> <span class="toc-text">2. 反对 · 批评 · 看衰（负面）</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#3-%E6%80%80%E7%96%91-%C2%B7-%E4%B8%8D%E7%A1%AE%E5%AE%9A%EF%BC%88%E6%9C%80%E5%A4%A7%E7%9A%84%E5%9D%91%EF%BC%8C%E4%BA%94%E5%85%AD%E4%B8%AA%E8%AF%8D%E9%83%BD%E8%AF%91%E2%80%9D%E6%80%80%E7%96%91%E2%80%9D%EF%BC%89"><span class="toc-number">3.3.</span> <span class="toc-text">3. 怀疑 · 不确定（最大的坑，五六个词都译”怀疑”）</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#4-%E8%BD%BB%E8%94%91-%C2%B7-%E8%AE%BD%E5%88%BA%EF%BC%88%E6%9C%80%E9%87%8D%E7%9A%84%E8%B4%9F%E9%9D%A2%EF%BC%89"><span class="toc-number">3.4.</span> <span class="toc-text">4. 轻蔑 · 讽刺（最重的负面）</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#5-%E5%86%B7%E6%BC%A0-%C2%B7-%E4%B8%AD%E7%AB%8B%EF%BC%88%E6%98%93%E4%B8%8E%E2%80%9D%E5%AE%A2%E8%A7%82%E2%80%9D%E6%B7%B7%EF%BC%89"><span class="toc-number">3.5.</span> <span class="toc-text">5. 冷漠 · 中立（易与”客观”混）</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#6-%E5%AE%A2%E8%A7%82-%C2%B7-%E7%90%86%E6%80%A7-%C2%B7-%E7%8E%B0%E5%AE%9E%EF%BC%88%E4%B8%AD%E7%AB%8B%EF%BC%89"><span class="toc-number">3.6.</span> <span class="toc-text">6. 客观 · 理性 · 现实（中立）</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#7-%E5%AE%BD%E5%AE%B9-%C2%B7-%E6%94%BE%E7%BA%B5%EF%BC%88%E4%B8%80%E5%AD%97%E4%B9%8B%E5%B7%AE%EF%BC%8C%E6%96%B9%E5%90%91%E7%9B%B8%E5%8F%8D%EF%BC%89"><span class="toc-number">3.7.</span> <span class="toc-text">7. 宽容 · 放纵（一字之差，方向相反）</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#8-%E6%8B%85%E5%BF%83-%C2%B7-%E5%90%8C%E6%83%85-%C2%B7-%E4%BD%93%E8%B0%85%EF%BC%88%E7%9C%8B%E8%AF%AD%E5%A2%83%E5%AE%9A%E6%AD%A3%E8%B4%9F%EF%BC%89"><span class="toc-number">3.8.</span> <span class="toc-text">8. 担心 · 同情 · 体谅（看语境定正负）</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%9B%9B%E3%80%81%E8%80%83%E5%9C%BA%E7%94%A8%E6%B3%95%EF%BC%88%E9%85%8D%E5%90%88%E2%80%9D%E6%80%81%E5%BA%A6%E9%A2%98%E5%9B%9B%E6%AD%A5%E2%80%9D%EF%BC%89"><span class="toc-number">4.</span> <span class="toc-text">四、考场用法（配合”态度题四步”）</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%BA%94%E3%80%81%E6%98%93%E6%B7%B7%E5%AF%B9%E7%85%A7%E9%80%9F%E6%9F%A5"><span class="toc-number">5.</span> <span class="toc-text">五、易混对照速查</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%85%AD%E3%80%81%E4%B8%80%E5%8F%A5%E8%AF%9D%E8%AE%B0%E5%BF%86"><span class="toc-number">6.</span> <span class="toc-text">六、一句话记忆</span></a></li></ol></div></div><div class="card-widget card-recent-post"><div class="item-headline"><i class="fas fa-history"></i><span>最新文章</span></div><div class="aside-list"><div class="aside-list-item"><a class="thumbnail" href="/posts/23" title="考研英语小作文 · 书信模板（公务 + 私人，附两篇范文）"><img src="/img/default-top.webp" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="考研英语小作文 · 书信模板（公务 + 私人，附两篇范文）" loading='lazy'/></a><div class="content"><a class="title" href="/posts/23" title="考研英语小作文 · 书信模板（公务 + 私人，附两篇范文）">考研英语小作文 · 书信模板（公务 + 私人，附两篇范文）</a><time datetime="2026-12-05T14:31:00.000Z" title="发表于 2026-12-05 22:31:00">2026-12-05</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/posts/22" title="考研英语大作文 · 图画图表三段式模板（附 2023 真题范文）"><img src="/img/default-top.webp" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="考研英语大作文 · 图画图表三段式模板（附 2023 真题范文）" loading='lazy'/></a><div class="content"><a class="title" href="/posts/22" title="考研英语大作文 · 图画图表三段式模板（附 2023 真题范文）">考研英语大作文 · 图画图表三段式模板（附 2023 真题范文）</a><time datetime="2026-12-05T14:30:00.000Z" title="发表于 2026-12-05 22:30:00">2026-12-05</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/posts/15" title="颉斌斌考研阅读方法论全解 · 理论篇 + 应用篇 + 做题步骤"><img src="/img/default-top.webp" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="颉斌斌考研阅读方法论全解 · 理论篇 + 应用篇 + 做题步骤" loading='lazy'/></a><div class="content"><a class="title" href="/posts/15" title="颉斌斌考研阅读方法论全解 · 理论篇 + 应用篇 + 做题步骤">颉斌斌考研阅读方法论全解 · 理论篇 + 应用篇 + 做题步骤</a><time datetime="2026-12-01T14:19:45.000Z" title="发表于 2026-12-01 22:19:45">2026-12-01</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/posts/5" title="考研英语大作文 · 图表数据描述词总结"><img src="/img/default-top.webp" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="考研英语大作文 · 图表数据描述词总结" loading='lazy'/></a><div class="content"><a class="title" href="/posts/5" title="考研英语大作文 · 图表数据描述词总结">考研英语大作文 · 图表数据描述词总结</a><time datetime="2026-12-01T09:46:02.000Z" title="发表于 2026-12-01 17:46:02">2026-12-01</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/posts/6" title="考研完形「保命 4 分」红花词 / 绿叶词"><img src="/img/default-top.webp" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="考研完形「保命 4 分」红花词 / 绿叶词" loading='lazy'/></a><div class="content"><a class="title" href="/posts/6" title="考研完形「保命 4 分」红花词 / 绿叶词">考研完形「保命 4 分」红花词 / 绿叶词</a><time datetime="2026-12-01T03:16:47.000Z" title="发表于 2026-12-01 11:16:47">2026-12-01</time></div></div></div></div></div></div></main><footer id="footer" style="background: transparent;"><div class="footer-other"><div class="footer-copyright"><span class="copyright">&copy;&nbsp;2024 - 2026 By 柳溪斋主</span><span class="framework-info"><span>框架 </span><a target="_blank" rel="noopener" href="https://hexo.io">Hexo 8.1.2</a><span class="footer-separator">|</span><span>主题 </span><a target="_blank" rel="noopener" href="https://github.com/jerryc127/hexo-theme-butterfly">Butterfly 5.7.3</a></span></div><div class="footer_custom_text">Hi, welcome to <a href="https://donis2.github.io/">柳溪斋</a>!</div></div></footer></div><div id="rightside"><div id="rightside-config-hide"><button id="readmode" type="button" title="阅读模式"><i class="fas fa-book-open"></i></button><button id="darkmode" type="button" title="日间和夜间模式切换"><i class="fas fa-adjust"></i></button><button id="hide-aside-btn" type="button" title="单栏和双栏切换"><i class="fas fa-arrows-alt-h"></i></button></div><div id="rightside-config-show"><button id="rightside-config" type="button" title="设置"><i class="fas fa-cog fa-spin"></i></button><button class="close" id="mobile-toc-button" type="button" title="目录"><i class="fas fa-list-ul"></i></button><button id="chat-btn" type="button" title="聊天" style="display:none"><i class="fas fa-message"></i></button><a id="to_comment" href="#post-comment" title="前往评论"><i class="fas fa-comments"></i></a><button id="go-up" type="button" title="回到顶部"><span class="scroll-percent"></span><i class="fas fa-arrow-up"></i></button></div></div><div><script src="/js/utils.js"></script><script src="/js/main.js"></script><script src="https://fastly.jsdelivr.net/npm/@fancyapps/ui@6.1.15/dist/fancybox/fancybox.umd.min.js"></script><script src="https://fastly.jsdelivr.net/npm/instant.page@5.2.0/instantpage.min.js" type="module"></script><script src="https://fastly.jsdelivr.net/npm/node-snackbar@0.1.16/dist/snackbar.min.js"></script><div class="js-pjax"><script>(() => {
+  const parseViewBox = viewBox => {
+    if (!viewBox) return null
+    const parts = viewBox.trim().split(/[\s,]+/).map(n => Number(n))
+    if (parts.length !== 4 || parts.some(n => Number.isNaN(n))) return null
+    return parts
+  }
+
+  const getSvgViewBox = svg => {
+    const attr = parseViewBox(svg.getAttribute('viewBox'))
+    if (attr) return attr
+
+    // Fallback: use bbox to build a viewBox
+    try {
+      const bbox = svg.getBBox()
+      if (bbox && bbox.width && bbox.height) return [bbox.x, bbox.y, bbox.width, bbox.height]
+    } catch (e) {
+      // getBBox may fail on some edge cases; ignore
+    }
+
+    const w = Number(svg.getAttribute('width')) || 0
+    const h = Number(svg.getAttribute('height')) || 0
+    if (w > 0 && h > 0) return [0, 0, w, h]
+    return [0, 0, 100, 100]
+  }
+
+  const setSvgViewBox = (svg, vb) => {
+    svg.setAttribute('viewBox', `${vb[0]} ${vb[1]} ${vb[2]} ${vb[3]}`)
+  }
+
+  const clamp = (v, min, max) => Math.max(min, Math.min(max, v))
+
+  const openSvgInNewTab = ({ source, initViewBox }) => {
+    const getClonedSvg = () => {
+      if (typeof source === 'string') {
+        const template = document.createElement('template')
+        template.innerHTML = source.trim()
+        const svg = template.content.querySelector('svg')
+        return svg ? svg.cloneNode(true) : null
+      }
+      if (source && typeof source.cloneNode === 'function') {
+        return source.cloneNode(true)
+      }
+      return null
+    }
+
+    const clone = getClonedSvg()
+    if (!clone) return
+    if (initViewBox && initViewBox.length === 4) {
+      clone.setAttribute('viewBox', initViewBox.join(' '))
+    }
+    if (!clone.getAttribute('xmlns')) clone.setAttribute('xmlns', 'http://www.w3.org/2000/svg')
+    if (!clone.getAttribute('xmlns:xlink') && clone.innerHTML.includes('xlink:')) {
+      clone.setAttribute('xmlns:xlink', 'http://www.w3.org/1999/xlink')
+    }
+    // inject background to match current theme
+    const isDark = document.documentElement.getAttribute('data-theme') === 'dark'
+    const bg = getComputedStyle(document.body).backgroundColor || (isDark ? '#1e1e1e' : '#ffffff')
+    if (!clone.style.background) clone.style.background = bg
+
+    const serializer = new XMLSerializer()
+    const svgSource = serializer.serializeToString(clone)
+    const htmlSource = `<!doctype html><html><head><meta charset="utf-8" />
+      <style>
+        html, body { width: 100%; height: 100%; margin: 0; display: flex; align-items: center; justify-content: center; background: ${bg}; }
+        svg { max-width: 100%; max-height: 100%; height: auto; width: auto; }
+      </style>
+      </head><body>${svgSource}<\/body><\/html>`
+    const blob = new Blob([htmlSource], { type: 'text/html;charset=utf-8' })
+    const url = URL.createObjectURL(blob)
+    window.open(url, '_blank', 'noopener')
+
+    setTimeout(() => URL.revokeObjectURL(url), 5000)
+  }
+
+  const attachMermaidViewerButton = wrap => {
+    let btn = wrap.querySelector('.mermaid-open-btn')
+    if (!btn) {
+      btn = document.createElement('button')
+      btn.type = 'button'
+      btn.className = 'mermaid-open-btn'
+      wrap.appendChild(btn)
+    }
+
+    btn.innerHTML = '<i class="fa fa-search fa-fw" aria-hidden="true"></i>'
+
+    if (!btn.__mermaidViewerBound) {
+      btn.addEventListener('click', e => {
+        e.preventDefault()
+        e.stopPropagation()
+        const svg = wrap.__mermaidOriginalSvg || wrap.querySelector('svg')
+        if (!svg) return
+        const initViewBox = wrap.__mermaidInitViewBox
+        openSvgInNewTab({ source: svg, initViewBox })
+      })
+      btn.__mermaidViewerBound = true
+    }
+  }
+
+  // Zoom around a point (px, py) in the SVG viewport (in viewBox coordinates)
+  const zoomAtPoint = (vb, factor, px, py) => {
+    const w = vb[2] * factor
+    const h = vb[3] * factor
+    const nx = px - (px - vb[0]) * factor
+    const ny = py - (py - vb[1]) * factor
+    return [nx, ny, w, h]
+  }
+
+  const initMermaidGestures = wrap => {
+    // Clean up previous event listeners and pending frames
+    if (wrap.__mermaidAbortController) {
+      wrap.__mermaidAbortController.abort()
+      if (wrap.__mermaidRafId) cancelAnimationFrame(wrap.__mermaidRafId)
+    }
+    const ac = new AbortController()
+    wrap.__mermaidAbortController = ac
+    const svg = wrap.querySelector('svg')
+    if (!svg) return
+
+    // Ensure viewBox exists so gestures always work
+    const initVb = getSvgViewBox(svg)
+    wrap.__mermaidInitViewBox = initVb
+    wrap.__mermaidCurViewBox = initVb.slice()
+    setSvgViewBox(svg, initVb)
+    // Disable default gestures to prevent scroll chaining and pinch-zoom penetration in Chrome
+    svg.style.touchAction = 'none'
+
+    // Cache BoundingClientRect, throttled on scroll to reduce reflow
+    let cachedRect = svg.getBoundingClientRect()
+    let rectDirty = false
+    const markRectDirty = () => { rectDirty = true }
+    window.addEventListener('resize', markRectDirty, { signal: ac.signal })
+    window.addEventListener('scroll', markRectDirty, { signal: ac.signal, capture: true })
+    const getRect = () => {
+      if (rectDirty) {
+        cachedRect = svg.getBoundingClientRect()
+        rectDirty = false
+      }
+      return cachedRect
+    }
+
+    // Precompute clamp bounds from initial viewBox
+    const minW = initVb[2] * 0.1
+    const maxW = initVb[2] * 10
+    const minH = initVb[3] * 0.1
+    const maxH = initVb[3] * 10
+    const clampVb = vb => {
+      const out = vb.slice()
+      out[2] = clamp(out[2], minW, maxW)
+      out[3] = clamp(out[3], minH, maxH)
+      return out
+    }
+
+    // Throttle DOM updates using requestAnimationFrame
+    let pendingVb = null
+    let rafId = null
+    const applyVb = () => {
+      if (pendingVb) {
+        wrap.__mermaidCurViewBox = pendingVb
+        setSvgViewBox(svg, pendingVb)
+        pendingVb = null
+      }
+      rafId = null
+      wrap.__mermaidRafId = null
+    }
+    const setCurVb = vb => {
+      pendingVb = clampVb(vb)
+      if (!rafId) {
+        rafId = requestAnimationFrame(applyVb)
+        wrap.__mermaidRafId = rafId
+      }
+    }
+
+    const state = {
+      pointers: new Map(),
+      startVb: null,
+      startDist: 0,
+      lastPointerX: 0,
+      lastPointerY: 0
+    }
+
+    const onPointerDown = e => {
+      if (e.pointerType === 'mouse' && e.button !== 0) return
+      svg.setPointerCapture(e.pointerId)
+      const curVb = wrap.__mermaidCurViewBox
+      state.pointers.set(e.pointerId, { x: e.clientX, y: e.clientY })
+      if (state.pointers.size === 1) {
+        state.startVb = curVb.slice()
+        state.lastPointerX = e.clientX
+        state.lastPointerY = e.clientY
+      } else if (state.pointers.size === 2) {
+        const pts = [...state.pointers.values()]
+        const dx = pts[0].x - pts[1].x
+        const dy = pts[0].y - pts[1].y
+        state.startDist = Math.hypot(dx, dy)
+        state.startVb = curVb.slice()
+      }
+    }
+
+    const onPointerMove = e => {
+      if (!state.pointers.has(e.pointerId)) return
+      state.pointers.set(e.pointerId, { x: e.clientX, y: e.clientY })
+      const curVb = wrap.__mermaidCurViewBox
+      const rect = getRect()
+      if (state.pointers.size === 1 && state.startVb) {
+        const p = state.pointers.values().next().value
+        const dxClient = p.x - state.lastPointerX
+        const dyClient = p.y - state.lastPointerY
+        state.lastPointerX = p.x
+        state.lastPointerY = p.y
+        const dx = dxClient * (curVb[2] / rect.width)
+        const dy = dyClient * (curVb[3] / rect.height)
+        setCurVb([curVb[0] - dx, curVb[1] - dy, curVb[2], curVb[3]])
+        return
+      }
+      if (state.pointers.size === 2 && state.startVb && state.startDist > 0) {
+        const pts = [...state.pointers.values()]
+        const dx = pts[0].x - pts[1].x
+        const dy = pts[0].y - pts[1].y
+        const dist = Math.hypot(dx, dy)
+        if (!dist) return
+        const factor = state.startDist / dist
+        const cx = (pts[0].x + pts[1].x) / 2
+        const cy = (pts[0].y + pts[1].y) / 2
+        const px = curVb[0] + (cx - rect.left) * (curVb[2] / rect.width)
+        const py = curVb[1] + (cy - rect.top) * (curVb[3] / rect.height)
+        setCurVb(zoomAtPoint(state.startVb, factor, px, py))
+      }
+    }
+
+    const onPointerUpOrCancel = e => {
+      // Release PointerCapture to avoid event capture anomalies
+      if (svg.hasPointerCapture && svg.hasPointerCapture(e.pointerId)) {
+        svg.releasePointerCapture(e.pointerId)
+      }
+      state.pointers.delete(e.pointerId)
+      if (state.pointers.size === 0) {
+        state.startVb = null
+        state.startDist = 0
+      } else if (state.pointers.size === 1) {
+        const p = state.pointers.values().next().value
+        state.lastPointerX = p.x
+        state.lastPointerY = p.y
+      }
+    }
+
+    const onWheel = e => {
+      // Prevent event bubbling from triggering external scroll
+      e.preventDefault()
+      e.stopPropagation()
+      // Normalize deltaY across deltaMode (Chrome uses pixels, Safari uses lines)
+      let delta = e.deltaY
+      if (e.deltaMode === 1) delta *= 16
+      else if (e.deltaMode === 2) delta *= 400
+
+      // Continuous zoom factor: smoother than fixed 1.1/0.9 steps
+      const zoomFactor = Math.pow(1.001, delta)
+
+      const curVb = wrap.__mermaidCurViewBox
+      const rect = getRect()
+      const px = curVb[0] + (e.clientX - rect.left) * (curVb[2] / rect.width)
+      const py = curVb[1] + (e.clientY - rect.top) * (curVb[3] / rect.height)
+      setCurVb(zoomAtPoint(curVb, zoomFactor, px, py))
+    }
+
+    const onDblClick = () => {
+      const init = wrap.__mermaidInitViewBox
+      if (init) setCurVb(init)
+    }
+
+    svg.addEventListener('pointerdown', onPointerDown, { signal: ac.signal })
+    svg.addEventListener('pointermove', onPointerMove, { signal: ac.signal })
+    svg.addEventListener('pointerup', onPointerUpOrCancel, { signal: ac.signal })
+    svg.addEventListener('pointercancel', onPointerUpOrCancel, { signal: ac.signal })
+    svg.addEventListener('wheel', onWheel, { passive: false, signal: ac.signal })
+    svg.addEventListener('dblclick', onDblClick, { signal: ac.signal })
+  }
+
+  const runMermaid = ele => {
+    window.loadMermaid = true
+    const theme = document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'default'
+    ele.forEach((item, index) => {
+      const mermaidSrc = item.firstElementChild
+      // Clean up event listeners and stale content before re-rendering
+      if (item.__mermaidAbortController) {
+        item.__mermaidAbortController.abort()
+      }
+      const oldSvg = item.querySelector('svg')
+      if (oldSvg) oldSvg.remove()
+      const oldError = item.querySelector('.mermaid-error')
+      if (oldError) oldError.remove()
+      let config = {}
+      try {
+        config = mermaidSrc.dataset.config ? JSON.parse(mermaidSrc.dataset.config) : {}
+      } catch (e) {
+        console.warn('[mermaid] failed to parse dataset.config:', e)
+      }
+      if (!config.theme) {
+        config.theme = theme
+      }
+      const mermaidThemeConfig = `%%{init: ${JSON.stringify(config)}}%%\n`
+      const mermaidID = `mermaid-${index}`
+      const mermaidDefinition = mermaidThemeConfig + mermaidSrc.textContent
+
+      const renderMermaid = svg => {
+        mermaidSrc.insertAdjacentHTML('afterend', svg)
+        if (true) initMermaidGestures(item)
+        item.__mermaidOriginalSvg = svg
+        if (true) attachMermaidViewerButton(item)
+      }
+
+      const handleError = err => {
+        console.error(`[mermaid] render failed for block #${index}:`, err)
+        const errorEl = document.createElement('div')
+        errorEl.className = 'mermaid-error'
+        errorEl.textContent = `Mermaid render error: ${err.message || err}`
+        mermaidSrc.insertAdjacentElement('afterend', errorEl)
+      }
+
+      try {
+        const renderFn = mermaid.render(mermaidID, mermaidDefinition)
+        // mermaid v9 and v10 compatibility
+        if (typeof renderFn === 'string') {
+          renderMermaid(renderFn)
+        } else {
+          renderFn.then(({ svg }) => renderMermaid(svg)).catch(handleError)
+        }
+      } catch (err) {
+        handleError(err)
+      }
+    })
+  }
+
+  const codeToMermaid = $article => {
+    const codeMermaidEle = $article.querySelectorAll('pre > code.mermaid')
+    if (codeMermaidEle.length === 0) return
+
+    codeMermaidEle.forEach(ele => {
+      const preEle = document.createElement('pre')
+      preEle.className = 'mermaid-src'
+      preEle.hidden = true
+      preEle.textContent = ele.textContent
+      const newEle = document.createElement('div')
+      newEle.className = 'mermaid-wrap'
+      newEle.appendChild(preEle)
+      ele.parentNode.replaceWith(newEle)
+    })
+  }
+
+  const loadMermaid = () => {
+    const $article = document.getElementById('article-container')
+    if (!$article) return
+
+    if (true) codeToMermaid($article)
+    const $mermaid = $article.querySelectorAll('.mermaid-wrap')
+    if ($mermaid.length === 0) return
+
+    const runMermaidFn = () => runMermaid($mermaid)
+    btf.addGlobalFn('themeChange', runMermaidFn, 'mermaid')
+    window.loadMermaid ? runMermaidFn() : btf.getScript('https://fastly.jsdelivr.net/npm/mermaid@12.4.0/dist/mermaid.min.js').then(runMermaidFn)
+  }
+
+  btf.addGlobalFn('encrypt', loadMermaid, 'mermaid')
+  window.pjax ? loadMermaid() : document.addEventListener('DOMContentLoaded', loadMermaid)
+})()</script><script>(() => {
+  let initFn = window.walineFn || null
+  const isShuoshuo = GLOBAL_CONFIG_SITE.pageType === 'shuoshuo'
+  const option = null
+
+  const destroyWaline = ele => ele.destroy()
+
+  const initWaline = (Fn, el = document, path = window.location.pathname) => {
+    const waline = Fn({
+      el: el.querySelector('#waline-wrap'),
+      serverURL: 'https://hexo-comments-wheat.vercel.app',
+      pageview: false,
+      dark: 'html[data-theme="dark"]',
+      comment: false,
+      ...option,
+      path: isShuoshuo ? path : (option && option.path) || path
+    })
+
+    let lightboxObserver = null
+    if (GLOBAL_CONFIG.lightbox !== 'null') {
+      const wrap = el.querySelector('#waline-wrap')
+      if (wrap) {
+        lightboxObserver = new MutationObserver(mutations => {
+          const imgs = []
+          mutations.forEach(mutation => {
+            mutation.addedNodes.forEach(node => {
+              if (node.nodeType !== 1) return
+              const nodeImgs = node.matches && node.matches('img') ? [node] : node.querySelectorAll('img')
+              nodeImgs.forEach(img => imgs.push(img))
+            })
+          })
+          const lightboxImgs = imgs.filter(img => img.closest('.wl-content') && !img.classList.contains('wl-emoji'))
+          if (lightboxImgs.length) btf.loadLightbox(lightboxImgs)
+        })
+        lightboxObserver.observe(wrap, { childList: true, subtree: true })
+      }
+    }
+
+    if (isShuoshuo) {
+      window.shuoshuoComment.destroyWaline = () => {
+        lightboxObserver && lightboxObserver.disconnect()
+        destroyWaline(waline)
+        if (el.children.length) {
+          el.innerHTML = ''
+          el.classList.add('no-comment')
+        }
+      }
+    }
+  }
+
+  const loadWaline = (el, path) => {
+    if (initFn) initWaline(initFn, el, path)
+    else {
+      btf.getCSS('https://fastly.jsdelivr.net/npm/@waline/client@3.16.3/dist/waline.min.css')
+        .then(() => import('https://fastly.jsdelivr.net/npm/@waline/client@3.16.3/dist/waline.min.js'))
+        .then(({ init }) => {
+          initFn = init || Waline.init
+          initWaline(initFn, el, path)
+          window.walineFn = initFn
+        })
+    }
+  }
+
+  if (isShuoshuo) {
+    'Waline' === 'Waline'
+      ? window.shuoshuoComment = { loadComment: loadWaline }
+      : window.loadOtherComment = loadWaline
+    return
+  }
+
+  if ('Waline' === 'Waline' || !true) {
+    if (true) btf.loadComment(document.getElementById('waline-wrap'),loadWaline)
+    else setTimeout(loadWaline, 0)
+  } else {
+    window.loadOtherComment = loadWaline
+  }
+})()</script></div><script src="/Inject/JS/my.js?1"></script><div class="aplayer no-destroy" data-id="4939918079" data-server="netease" data-type="playlist" data-fixed="true" data-autoplay="true" data-lrcType="-1"> </div><script defer="defer" id="ribbon" src="https://fastly.jsdelivr.net/npm/butterfly-extsrc@1.1.6/dist/canvas-ribbon.min.js" size="150" alpha="0.6" zIndex="-1" mobile="false" data-click="true"></script><script defer="defer" id="fluttering_ribbon" mobile="false" src="https://fastly.jsdelivr.net/npm/butterfly-extsrc@1.1.6/dist/canvas-fluttering-ribbon.min.js"></script><script>(() => {
+  btf.getScript('https://code.tidio.co/rkuidi1dataavat5mfkeosevghhgo8ce.js').then(() => {
+    const isChatBtn = true
+    const isChatHideShow = true
+
+    if (isChatBtn) {
+      let isShow = false
+      const close = () => {
+        window.tidioChatApi.hide()
+        isShow = false
+      }
+
+      const open = () => {
+        window.tidioChatApi.open()
+        window.tidioChatApi.show()
+        isShow = true
+      }
+
+      const onTidioChatApiReady = () => {
+        window.tidioChatApi.hide()
+        window.tidioChatApi.on("close", close)
+      }
+      if (window.tidioChatApi) {
+        window.tidioChatApi.on("ready", onTidioChatApiReady)
+      } else {
+        document.addEventListener("tidioChat-ready", onTidioChatApiReady)
+      }
+
+      window.chatBtnFn = () => {
+        if (!window.tidioChatApi) return
+        isShow ? close() : open()
+      }
+
+      const chatBtn = document.getElementById('chat-btn')
+      if (chatBtn) chatBtn.style.display = 'block'
+    } else if (isChatHideShow) {
+      window.chatBtn = {
+        hide: () => window.tidioChatApi && window.tidioChatApi.hide(),
+        show: () => window.tidioChatApi && window.tidioChatApi.show()
+      }
+    }
+  })
+})()</script><link rel="stylesheet" href="https://fastly.jsdelivr.net/npm/aplayer@1.10.1/dist/APlayer.min.css" media="print" onload="this.media='all'"><script>var meting_api = 'https://api.injahow.cn/meting/?server=:server&type=:type&id=:id&r=:r'</script><script src="https://fastly.jsdelivr.net/npm/aplayer@1.10.1/dist/APlayer.min.js"></script><script src="https://fastly.jsdelivr.net/npm/butterfly-extsrc@1.1.6/metingjs/dist/Meting.min.js"></script><script>(() => {
+  const destroyAplayer = () => {
+    if (window.aplayers) {
+      for (let i = 0; i < window.aplayers.length; i++) {
+        if (!window.aplayers[i].options.fixed) {
+          window.aplayers[i].destroy()
+        }
+      }
+    }
+  }
+
+  const runMetingJS = () => {
+    typeof loadMeting === 'function' && document.getElementsByClassName('aplayer').length && loadMeting()
+  }
+
+  btf.addGlobalFn('pjaxSend', destroyAplayer, 'destroyAplayer')
+  btf.addGlobalFn('pjaxComplete', loadMeting, 'runMetingJS')
+})()</script><script src="https://fastly.jsdelivr.net/npm/pjax@0.2.8/pjax.min.js" defer="defer"></script><script>document.addEventListener('DOMContentLoaded', () => {
+  const pjaxSelectors = ["head > title","#config-diff","#body-wrap","#rightside-config-hide","#rightside-config-show",".js-pjax"]
+
+  window.pjax = new Pjax({
+    elements: 'a:not([target="_blank"]):not([data-fancybox])',
+    selectors: pjaxSelectors,
+    cacheBust: false,
+    analytics: false,
+    scrollRestoration: false
+  })
+
+  const triggerPjaxFn = (val) => {
+    if (!val) return
+    Object.values(val).forEach(fn => {
+      try {
+        fn()
+      } catch (err) {
+        console.debug('Pjax callback failed:', err)
+      }
+    })
+  }
+
+  document.addEventListener('pjax:send', () => {
+    // removeEventListener
+    btf.removeGlobalFnEvent('pjaxSendOnce')
+    btf.removeGlobalFnEvent('themeChange')
+
+    // reset readmode
+    const $bodyClassList = document.body.classList
+    if ($bodyClassList.contains('read-mode')) $bodyClassList.remove('read-mode')
+
+    triggerPjaxFn(window.globalFn.pjaxSend)
+  })
+
+  document.addEventListener('pjax:complete', () => {
+    btf.removeGlobalFnEvent('pjaxCompleteOnce')
+    document.querySelectorAll('script[data-pjax]').forEach(item => {
+      if (!item.parentNode) return
+      const newScript = document.createElement('script')
+      const content = item.text || item.textContent || ''
+      Array.from(item.attributes).forEach(attr => newScript.setAttribute(attr.name, attr.value))
+      newScript.appendChild(document.createTextNode(content))
+      item.parentNode.replaceChild(newScript, item)
+    })
+
+    triggerPjaxFn(window.globalFn.pjaxComplete)
+  })
+
+  document.addEventListener('pjax:error', e => {
+    const responseURL = e.request && e.request.responseURL
+    if (e.request && e.request.status === 404) {
+      true
+        ? pjax.loadUrl('/404.html')
+        : responseURL && (window.location.href = responseURL)
+    } else if (responseURL) {
+      window.location.href = responseURL
+    }
+  })
+})</script><script async data-pjax src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script><div id="local-search"><div class="search-dialog"><nav class="search-nav"><span class="search-dialog-title">搜索</span><i class="fas fa-spinner fa-pulse" id="loading-status" hidden="hidden"></i><button class="search-close-button"><i class="fas fa-times"></i></button></nav><div class="text-center" id="loading-database"><i class="fas fa-spinner fa-pulse"></i><span>  数据加载中</span></div><div class="local-search-input"><input placeholder="输入搜索内容" type="text"/></div><hr/><div id="local-search-results"></div><div class="ais-Pagination" id="local-search-pagination" style="display:none;"><ul class="ais-Pagination-list"></ul></div><div id="local-search-stats"></div></div><div id="search-mask"></div><script src="/js/search/local-search.js"></script></div></div></body></html>

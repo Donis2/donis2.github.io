@@ -1,0 +1,1011 @@
+<!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><meta charset="UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width, initial-scale=1.0,viewport-fit=cover"><title>考研英语阅读「一图流」傻瓜教程 | 柳溪斋</title><meta name="author" content="柳溪斋主"><meta name="copyright" content="柳溪斋主"><meta name="format-detection" content="telephone=no"><meta name="theme-color" content="ffffff"><meta name="description" content="把阅读做题流程压成一张图：先读题干、再定位、再比错，每一步干什么写清楚。">
+<meta property="og:type" content="article">
+<meta property="og:title" content="考研英语阅读「一图流」傻瓜教程">
+<meta property="og:url" content="https://donis2.github.io/posts/9">
+<meta property="og:site_name" content="柳溪斋">
+<meta property="og:description" content="把阅读做题流程压成一张图：先读题干、再定位、再比错，每一步干什么写清楚。">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://donis2.github.io/img/default-top.webp">
+<meta property="article:published_time" content="2026-11-23T05:44:54.000Z">
+<meta property="article:modified_time" content="2026-11-23T05:44:54.000Z">
+<meta property="article:author" content="柳溪斋主">
+<meta property="article:tag" content="方法技巧">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="https://donis2.github.io/img/default-top.webp"><script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "考研英语阅读「一图流」傻瓜教程",
+  "url": "https://donis2.github.io/posts/9",
+  "image": "https://donis2.github.io/img/default-top.webp",
+  "datePublished": "2026-11-23T05:44:54.000Z",
+  "dateModified": "2026-11-23T05:44:54.000Z",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "柳溪斋主",
+      "url": "https://donis2.github.io"
+    }
+  ]
+}</script><link rel="shortcut icon" href="/img/favicon.webp"><link rel="canonical" href="https://donis2.github.io/posts/9"><link rel="preconnect" href="https://fastly.jsdelivr.net"/><link rel="preconnect" href="//busuanzi.ibruce.info"/><meta name="baidu-site-verification" content="xxxxxxx"/><link rel="manifest" href="/manifest.json"/><link rel="apple-touch-icon" sizes="180x180" href="/img/pwa/apple-touch-icon.png"/><link rel="icon" type="image/png" sizes="32x32" href="/img/pwa/32.png"/><link rel="icon" type="image/png" sizes="16x16" href="/img/pwa/16.png"/><link rel="stylesheet" href="/css/index.css"><link rel="stylesheet" href="/css/fontawesome-subset.css"><link rel="stylesheet" href="https://fastly.jsdelivr.net/npm/node-snackbar@0.1.16/dist/snackbar.min.css" media="print" onload="this.media='all'"><link rel="stylesheet" href="https://fastly.jsdelivr.net/npm/@fancyapps/ui@6.1.15/dist/fancybox/fancybox.min.css" media="print" onload="this.media='all'"><script>
+    (() => {
+      
+    const saveToLocal = {
+      set: (key, value, ttl) => {
+        try {
+          const data = { value }
+
+          if (ttl != null) {
+            data.expiry = Date.now() + ttl * 86400000
+          }
+
+          localStorage.setItem(key, JSON.stringify(data))
+        } catch (e) {
+          console.error(e)
+        }
+      },
+      get: key => {
+        const itemStr = localStorage.getItem(key)
+        if (!itemStr) return
+
+        try {
+          const data = JSON.parse(itemStr)
+
+          if (data.expiry && Date.now() > data.expiry) {
+            localStorage.removeItem(key)
+            return
+          }
+
+          return data.value
+        } catch {
+          localStorage.removeItem(key)
+        }
+      }
+    }
+
+    const scriptCache = new Map()
+    const cssCache = new Map()
+    window.btf = {
+      saveToLocal,
+      getScript: (url, attr = {}) => {
+        if (scriptCache.has(url)) {
+          return scriptCache.get(url)
+        }
+
+        const promise = new Promise((resolve, reject) => {
+          const script = document.createElement('script')
+
+          script.src = url
+          script.async = true
+
+          for (const key in attr) {
+            script.setAttribute(key, attr[key])
+          }
+
+          script.onload = resolve
+          script.onerror = reject
+
+          document.head.appendChild(script)
+        })
+
+        scriptCache.set(url, promise)
+
+        return promise
+      },
+      getCSS: (url, id) => {
+        if (cssCache.has(url)) {
+          return cssCache.get(url)
+        }
+
+        const promise = new Promise((resolve, reject) => {
+          const link = document.createElement('link')
+
+          link.rel = 'stylesheet'
+          link.href = url
+
+          if (id) {
+            link.id = id
+          }
+
+          link.onload = resolve
+          link.onerror = reject
+
+          document.head.appendChild(link)
+        })
+
+        cssCache.set(url, promise)
+
+        return promise
+      },
+      addGlobalFn: (key, fn, name = false, parent = window) => {
+        if (!true && key.startsWith('pjax')) return
+        const globalFn = parent.globalFn || {}
+        globalFn[key] = globalFn[key] || {}
+        globalFn[key][name || Object.keys(globalFn[key]).length] = fn
+        parent.globalFn = globalFn
+      }
+    }
+  
+      
+      const metaThemeColor = document.querySelector('meta[name="theme-color"]')
+      const activateDarkMode = () => {
+        document.documentElement.dataset.theme = 'dark'
+        if (metaThemeColor !== null) {
+          metaThemeColor.setAttribute('content', '#0d0d0d')
+        }
+      }
+      const activateLightMode = () => {
+        document.documentElement.dataset.theme = 'light'
+        if (metaThemeColor !== null) {
+          metaThemeColor.setAttribute('content', 'ffffff')
+        }
+      }
+
+      btf.activateDarkMode = activateDarkMode
+      btf.activateLightMode = activateLightMode
+
+      const theme = saveToLocal.get('theme')
+    
+          theme === 'dark' ? activateDarkMode() : theme === 'light' ? activateLightMode() : null
+        
+      
+      const asideStatus = saveToLocal.get('aside-status')
+      if (asideStatus !== undefined) {
+        document.documentElement.classList.toggle('hide-aside', asideStatus === 'hide')
+      }
+    
+      
+    const detectApple = () => {
+      if (/iPad|iPhone|iPod|Macintosh/.test(navigator.userAgent)) {
+        document.documentElement.classList.add('apple')
+      }
+    }
+    detectApple()
+  
+    })()
+  </script><script>const GLOBAL_CONFIG = {
+  root: '/',
+  algolia: undefined,
+  localSearch: {"path":"/search.json","preload":false,"top_n_per_article":1,"unescape":false,"pagination":{"enable":false,"hitsPerPage":8},"languages":{"hits_empty":"未找到符合您查询的内容：${query}","hits_stats":"共找到 ${hits} 篇文章"}},
+  translate: undefined,
+  highlight: {"plugin":"highlight.js","highlightCopy":true,"highlightLang":true,"highlightHeightLimit":200,"highlightFullpage":true,"highlightMacStyle":true},
+  copy: {
+    success: '复制成功',
+    error: '复制失败',
+    noSupport: '浏览器不支持'
+  },
+  relativeDate: {
+    homepage: false,
+    post: false
+  },
+  runtime: '',
+  dateSuffix: {
+    just: '刚刚',
+    min: '分钟前',
+    hour: '小时前',
+    day: '天前',
+    month: '个月前'
+  },
+  copyright: undefined,
+  lightbox: 'fancybox',
+  Snackbar: {"chs_to_cht":"已切换为繁体中文","cht_to_chs":"已切换为简体中文","day_to_night":"已切换为深色模式","night_to_day":"已切换为浅色模式","bgLight":"#49b1f5","bgDark":"#1f1f1f","position":"bottom-left"},
+  infinitegrid: {
+    js: 'https://fastly.jsdelivr.net/npm/@egjs/infinitegrid@4.13.1/dist/infinitegrid.min.js',
+    buttonText: '加载更多',
+    errorText: '画廊加载失败'
+  },
+  isPhotoFigcaption: false,
+  islazyloadPlugin: false,
+  isAnchor: false,
+  percent: {
+    toc: true,
+    rightside: false,
+  },
+  autoDarkmode: false
+}</script><script id="config-diff">var GLOBAL_CONFIG_SITE = {
+  title: '考研英语阅读「一图流」傻瓜教程',
+  isHighlightShrink: false,
+  isToc: true,
+  pageType: 'post'
+}</script><link rel="stylesheet" href="/Inject/CSS/my.css?1"><!-- hexo injector head_end start --><link rel="stylesheet" href="https://npm.elemecdn.com/hexo-butterfly-tag-plugins-plus@latest/lib/assets/font-awesome-animation.min.css" media="defer" onload="this.media='all'"><link rel="stylesheet" href="https://npm.elemecdn.com/hexo-butterfly-tag-plugins-plus@latest/lib/tag_plugins.css" media="defer" onload="this.media='all'"><!-- hexo injector head_end end --><meta name="generator" content="Hexo 8.1.2"></head><body><div id="loading-box"><div class="loading-left-bg"></div><div class="loading-right-bg"></div><div class="spinner-box"><div class="configure-border-1"><div class="configure-core"></div></div><div class="configure-border-2"><div class="configure-core"></div></div><div class="loading-word">加载中...</div></div></div><script>(()=>{
+  const $loadingBox = document.getElementById('loading-box')
+  const $body = document.body
+  const preloader = {
+    endLoading: () => {
+      if ($loadingBox.classList.contains('loaded')) return
+      $body.style.overflow = ''
+      $loadingBox.classList.add('loaded')
+    },
+    initLoading: () => {
+      $body.style.overflow = 'hidden'
+      $loadingBox.classList.remove('loaded')
+    }
+  }
+
+  preloader.initLoading()
+
+  if (document.readyState === 'complete') {
+    preloader.endLoading()
+  } else {
+    window.addEventListener('load', preloader.endLoading)
+    document.addEventListener('DOMContentLoaded', preloader.endLoading)
+    // Add timeout protection: force end after 7 seconds
+    setTimeout(preloader.endLoading, 7000)
+  }
+
+  if (true) {
+    btf.addGlobalFn('pjaxSend', preloader.initLoading, 'preloader_init')
+    btf.addGlobalFn('pjaxComplete', preloader.endLoading, 'preloader_end')
+  }
+})()</script><div class="bg-animation" id="web_bg" style="background-image: url(/img/background.webp);"></div><div id="sidebar"><div id="menu-mask"></div><div id="sidebar-menus"><div class="avatar-img text-center"><img src="/img/avatar.webp" onerror="this.onerror=null;this.src='/img/friend_404.gif'" alt="avatar" loading='lazy'/></div><div class="site-data text-center"><a href="/articles/archives/"><div class="headline">文章</div><div class="length-num">20</div></a><a href="/articles/tags/"><div class="headline">标签</div><div class="length-num">5</div></a><a href="/articles/categories/"><div class="headline">分类</div><div class="length-num">13</div></a></div><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-home"></i><span> 首页</span></a></div><div class="menus_item"><a class="site-page" href="/timeline/"><i class="fa-fw fas fa-hourglass-half"></i><span> 时间轴</span></a></div><div class="menus_item"><span class="site-page group"><i class="fa-fw fas fa-list"></i><span> 文章</span><i class="fas fa-chevron-down"></i></span><ul class="menus_item_child"><li><a class="site-page child" href="/articles/archives/"><i class="fa-fw fas fa-archive"></i><span> 归档</span></a></li><li><a class="site-page child" href="/articles/tags/"><i class="fa-fw fas fa-tags"></i><span> 标签</span></a></li><li><a class="site-page child" href="/articles/categories/"><i class="fa-fw fas fa-folder-open"></i><span> 分类</span></a></li><li><a class="site-page child" href="/articles/charts/"><i class="fa-fw fas fa-chart-bar"></i><span> 统计</span></a></li></ul></div><div class="menus_item"><span class="site-page group"><i class="fa-fw fas fa-book"></i><span> 柳溪书院</span><i class="fas fa-chevron-down"></i></span><ul class="menus_item_child"><li><a class="site-page child" href="/liuxishuyuan/Gallery/"><i class="fa-fw fas fa-images"></i><span> 照片</span></a></li><li><a class="site-page child" href="/liuxishuyuan/collect/"><i class="fa-fw fas fa-book-open"></i><span> 书架</span></a></li><li><a class="site-page child" href="/liuxishuyuan/shuoshuo/"><i class="fa-fw fas fa-comment-dots"></i><span> 说说</span></a></li></ul></div><div class="menus_item"><span class="site-page group"><i class="fa-fw fa fa-heartbeat"></i><span> 清单</span><i class="fas fa-chevron-down"></i></span><ul class="menus_item_child"><li><a class="site-page child" href="/list/bilibili/"><i class="fa-fw fab fa-bilibili"></i><span> 追番</span></a></li><li><a class="site-page child" href="/list/music/"><i class="fa-fw fas fa-music"></i><span> 音乐</span></a></li></ul></div><div class="menus_item"><a class="site-page" href="/link/"><i class="fa-fw fas fa-address-book"></i><span> 友人帐</span></a></div><div class="menus_item"><a class="site-page" href="/about/"><i class="fa-fw fas fa-user-circle"></i><span> 关于</span></a></div></div></div></div><div class="post" id="body-wrap"><header class="post-bg" id="page-header" style="background-image: url(/img/default-top.webp);"><nav id="nav"><span id="blog-info"><a class="nav-site-title" href="/"><img class="site-icon" src="/img/logo.webp" alt="Logo" loading='lazy'><span class="site-name">柳溪斋</span></a><a class="nav-page-title" href="/"><span class="site-name">考研英语阅读「一图流」傻瓜教程</span><span class="site-name"><i class="fa-solid fa-circle-arrow-left"></i><span>  返回首页</span></span></a></span><div id="menus"><div id="search-button"><span class="site-page social-icon search"><i class="fas fa-search fa-fw"></i><span> 搜索</span></span></div><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-home"></i><span> 首页</span></a></div><div class="menus_item"><a class="site-page" href="/timeline/"><i class="fa-fw fas fa-hourglass-half"></i><span> 时间轴</span></a></div><div class="menus_item"><span class="site-page group"><i class="fa-fw fas fa-list"></i><span> 文章</span><i class="fas fa-chevron-down"></i></span><ul class="menus_item_child"><li><a class="site-page child" href="/articles/archives/"><i class="fa-fw fas fa-archive"></i><span> 归档</span></a></li><li><a class="site-page child" href="/articles/tags/"><i class="fa-fw fas fa-tags"></i><span> 标签</span></a></li><li><a class="site-page child" href="/articles/categories/"><i class="fa-fw fas fa-folder-open"></i><span> 分类</span></a></li><li><a class="site-page child" href="/articles/charts/"><i class="fa-fw fas fa-chart-bar"></i><span> 统计</span></a></li></ul></div><div class="menus_item"><span class="site-page group"><i class="fa-fw fas fa-book"></i><span> 柳溪书院</span><i class="fas fa-chevron-down"></i></span><ul class="menus_item_child"><li><a class="site-page child" href="/liuxishuyuan/Gallery/"><i class="fa-fw fas fa-images"></i><span> 照片</span></a></li><li><a class="site-page child" href="/liuxishuyuan/collect/"><i class="fa-fw fas fa-book-open"></i><span> 书架</span></a></li><li><a class="site-page child" href="/liuxishuyuan/shuoshuo/"><i class="fa-fw fas fa-comment-dots"></i><span> 说说</span></a></li></ul></div><div class="menus_item"><span class="site-page group"><i class="fa-fw fa fa-heartbeat"></i><span> 清单</span><i class="fas fa-chevron-down"></i></span><ul class="menus_item_child"><li><a class="site-page child" href="/list/bilibili/"><i class="fa-fw fab fa-bilibili"></i><span> 追番</span></a></li><li><a class="site-page child" href="/list/music/"><i class="fa-fw fas fa-music"></i><span> 音乐</span></a></li></ul></div><div class="menus_item"><a class="site-page" href="/link/"><i class="fa-fw fas fa-address-book"></i><span> 友人帐</span></a></div><div class="menus_item"><a class="site-page" href="/about/"><i class="fa-fw fas fa-user-circle"></i><span> 关于</span></a></div></div><div id="toggle-menu"><span class="site-page"><i class="fas fa-bars fa-fw"></i></span></div></div></nav><div id="post-info"><h1 class="post-title">考研英语阅读「一图流」傻瓜教程<a class="post-edit-link" href="https://github.com/Donis2/hexocode/tree/main/source_posts/考研英语-阅读一图流.md" title="编辑" target="_blank"><i class="fas fa-pencil-alt"></i></a></h1><div id="post-meta"><div class="meta-firstline"><span class="post-meta-date"><i class="far fa-calendar-alt fa-fw post-meta-icon"></i><span class="post-meta-label">发表于</span><time class="post-meta-date-created" datetime="2026-11-23T05:44:54.000Z" title="发表于 2026-11-23 13:44:54">2026-11-23</time><span class="post-meta-separator">|</span><i class="fas fa-history fa-fw post-meta-icon"></i><span class="post-meta-label">更新于</span><time class="post-meta-date-updated" datetime="2026-11-23T05:44:54.000Z" title="更新于 2026-11-23 13:44:54">2026-11-23</time></span><span class="post-meta-categories"><span class="post-meta-separator">|</span><i class="fas fa-inbox fa-fw post-meta-icon"></i><a class="post-meta-categories" href="/articles/categories/%E8%80%83%E7%A0%94/">考研</a><i class="fas fa-angle-right post-meta-separator"></i><i class="fas fa-inbox fa-fw post-meta-icon"></i><a class="post-meta-categories" href="/articles/categories/%E8%80%83%E7%A0%94/%E8%8B%B1%E8%AF%AD/">英语</a><i class="fas fa-angle-right post-meta-separator"></i><i class="fas fa-inbox fa-fw post-meta-icon"></i><a class="post-meta-categories" href="/articles/categories/%E8%80%83%E7%A0%94/%E8%8B%B1%E8%AF%AD/%E9%98%85%E8%AF%BB/">阅读</a></span></div><div class="meta-secondline"><span class="post-meta-separator">|</span><span class="post-meta-wordcount"><i class="far fa-file-word fa-fw post-meta-icon"></i><span class="post-meta-label">总字数:</span><span class="word-count">3410</span><span class="post-meta-separator">|</span><i class="far fa-clock fa-fw post-meta-icon"></i><span class="post-meta-label">阅读时长:</span><span>14 分钟</span></span><span class="post-meta-separator">|</span><span class="post-meta-pv-cv" id="" data-flag-title=""><i class="far fa-eye fa-fw post-meta-icon"></i><span class="post-meta-label">浏览量:</span><span id="busuanzi_value_page_pv"><i class="fa-solid fa-spinner fa-spin"></i></span></span></div></div></div></header><main class="layout" id="content-inner"><div id="post"><article class="container post-content" id="article-container"><blockquote>
+<p>来源：B站 @王无术《考研英语阅读”一图流”，傻瓜教程，快速做对四分之三！（考前3小时都来得及的零基础重学！）》BV1X1sJ66EKN，时长 18m23s<br>整理方式：字幕全文 + 关键帧核对（01:08 一图流全图、01:30 加注版、四道真题原题）</p>
+</blockquote>
+<hr>
+<h2 id="一、这套方法在解决什么问题"><a href="#一、这套方法在解决什么问题" class="headerlink" title="一、这套方法在解决什么问题"></a>一、这套方法在解决什么问题</h2><p>UP 自述加更的三个原因，其实就是三个典型病灶：</p>
+<table>
+<thead>
+<tr>
+<th>病灶</th>
+<th>表现</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>没有稳定流程</td>
+<td>每次用哪个技巧、遇到什么情况怎么处理，全凭感觉</td>
+</tr>
+<tr>
+<td>技巧不能复现</td>
+<td>学的时候会，一上考场就废；甚至单词全认识、题也不难，还是做不对</td>
+</tr>
+<tr>
+<td>方法有漏洞</td>
+<td>有同学拿一篇文章来”挑战”，说这方法在这篇用不了</td>
+</tr>
+</tbody></table>
+<p><strong>核心承诺</strong>：把解题变成<strong>流水线</strong>——每道题进来都走同一套固定判断，不靠灵感。目标”快速做对 15 个以上”，初高中基础即可。</p>
+<hr>
+<h2 id="二、一图流全图（视频-01-08-的思维导图，这是全部技巧）"><a href="#二、一图流全图（视频-01-08-的思维导图，这是全部技巧）" class="headerlink" title="二、一图流全图（视频 01:08 的思维导图，这是全部技巧）"></a>二、一图流全图（视频 01:08 的思维导图，这是全部技巧）</h2><figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br><span class="line">26</span><br><span class="line">27</span><br><span class="line">28</span><br><span class="line">29</span><br><span class="line">30</span><br><span class="line">31</span><br><span class="line">32</span><br><span class="line">33</span><br><span class="line">34</span><br><span class="line">35</span><br><span class="line">36</span><br><span class="line">37</span><br><span class="line">38</span><br><span class="line">39</span><br></pre></td><td class="code"><pre><span class="line">                          考研阅读一图流</span><br><span class="line">                                │</span><br><span class="line">                        ┌───────┴────────┐</span><br><span class="line">                     问题：能不能定位</span><br><span class="line">                        │                │</span><br><span class="line">              ┌─────────┴──┐        ┌────┴─────────────┐</span><br><span class="line">        能定位              │      不能定位             │</span><br><span class="line">   直接定位还是间接定位？    │   文中题还是文末最后一题？  │</span><br><span class="line">        │                  │        │                 │</span><br><span class="line">   ┌────┴─────┐            │   ┌────┴────┐            │</span><br><span class="line">直接定位      间接定位：同上   │  文中       文末         │</span><br><span class="line">能不能回答                  │   ↓          ↓          │</span><br><span class="line">问题？                     │ 使用套路二   看全文是否     │</span><br><span class="line">  │                        │            都用完了      │</span><br><span class="line">  ├─ 能：看选项，比对是&quot;正确、   │              │        │</span><br><span class="line">  │      待定正确、没说、错误&quot;    │        ┌─────┴─────┐  │</span><br><span class="line">  │      中的哪一个            │     还剩一两段   全部用完 │</span><br><span class="line">  │        │                 │        ↓          ↓     │</span><br><span class="line">  │        └─ 如果出现：全部没说 or 两个以上&quot;正确程度   │</span><br><span class="line">  │           相同&quot;的选项 → 往下读做验证                │</span><br><span class="line">  │        └─ 读不懂：往下读做验证                      │</span><br><span class="line">  │                                                   │</span><br><span class="line">  └─ 不能：叉掉这一句，往下读 ────────────────┐        │</span><br><span class="line">                                            │        │</span><br><span class="line">  【什么时候不往下读】                        │        │</span><br><span class="line">   · 指代：it / that / this / these / the…    │        │</span><br><span class="line">   · 上一段很长用的很少：超长大段落，          │        │</span><br><span class="line">     前两句内就把上一道题做了                 │        │</span><br><span class="line">   · 本段被下一题定位：第三段一开头就          │        │</span><br><span class="line">     出现第四题的特性                         │        │</span><br><span class="line">   · 例子题：三种情况 ①&gt;②&gt;③                  │        │</span><br><span class="line">        ① 例子是为了支撑前面的观点，看例子前   │        │</span><br><span class="line">        ② 例子是为了得到后面的结论，看例子后   │        │</span><br><span class="line">        ③ 例子本身带有立场观点和倾向，看例子本身│       │</span><br><span class="line">                                            │        │</span><br><span class="line">  【文末分支】                                │        │</span><br><span class="line">   · 还剩一两段：使用套路二                    │        │</span><br><span class="line">   · 全部用完：用其他做完的四道题的题干 +       │        │</span><br><span class="line">     选出来的选项做原文，来做这道题            │        │</span><br></pre></td></tr></table></figure>
+
+<h3 id="图上的关键节点拆开讲"><a href="#图上的关键节点拆开讲" class="headerlink" title="图上的关键节点拆开讲"></a>图上的关键节点拆开讲</h3><p><strong>① 第一问永远是「能不能定位」</strong>——这是整套流程的总闸。UP 在图上把这一格圈了出来，标注”第一步”。</p>
+<p><strong>② 能定位 → 再问「直接定位还是间接定位」</strong></p>
+<ul>
+<li>直接定位：题干关键词在原文能直接找到</li>
+<li>间接定位：同上（往上找，题干词在原文没有直接对应）</li>
+</ul>
+<p><strong>③ 直接定位 → 再问「能不能回答问题」</strong>——注意：<strong>这一步不看四个选项</strong>。字幕原文：”选项请你记住，在做这一步的判别的时候是不看的。” 只看定位到的那句话有没有回答题干问的东西。</p>
+<p><strong>④ 能回答 → 看选项，比对四种状态</strong></p>
+<p>这是全图最重要的一格，UP 说很多同学脑子里只有”对&#x2F;错”两种，实际是<strong>四种，且有优先级</strong>：</p>
+<blockquote>
+<p><strong>正确 &gt; 待定正确 &gt; 没说 &gt; 错误</strong>（一大于二，大于三，大于四）</p>
+</blockquote>
+<table>
+<thead>
+<tr>
+<th>状态</th>
+<th>判定标准</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>正确</strong></td>
+<td>几乎原词复现、无需推导</td>
+</tr>
+<tr>
+<td><strong>待定正确</strong></td>
+<td>需要经过一定推导才对得上（”好像有道理，但要推一步”）</td>
+</tr>
+<tr>
+<td><strong>没说</strong></td>
+<td>整体或部分没提到——<strong>注意：提到了但没回答问题，也算没说</strong></td>
+</tr>
+<tr>
+<td><strong>错误</strong></td>
+<td>与原文明确矛盾</td>
+</tr>
+</tbody></table>
+<p><strong>⑤ 两个”读不懂就往下读”的出口</strong></p>
+<ul>
+<li>如果出现：全部没说 or 两个以上”正确程度相同”的选项 → 往下读做验证</li>
+<li>读不懂：往下读做验证</li>
+</ul>
+<p><strong>⑥ 不能回答 → 叉掉这一句，往下读</strong>（这是主循环）</p>
+<p><strong>⑦ 什么时候不往下读（四条例外）</strong></p>
+<ol>
+<li><strong>指代</strong>：it &#x2F; that &#x2F; this &#x2F; these &#x2F; the…</li>
+<li><strong>上一段很长用的很少</strong>：超长大段落，前两句内就把上一道题做了</li>
+<li><strong>本段被下一题定位</strong>：第三段一开头就出现第四题的特性</li>
+<li><strong>例子题</strong>：三种情况，优先级 ①&gt;②&gt;③<ul>
+<li>① 例子支撑前面观点 → 看例子<strong>前</strong></li>
+<li>② 例子为了得到后面结论 → 看例子<strong>后</strong></li>
+<li>③ 例子本身带立场倾向 → 看<strong>例子本身</strong></li>
+</ul>
+</li>
+</ol>
+<p><strong>⑧ 不能定位 → 分「文中题」和「文末最后一题」</strong></p>
+<ul>
+<li><strong>文中题</strong>：使用<strong>套路二</strong>——<code>转折句 &gt; 首观点句 &gt; 尾观点句</code>（优先级从高到低）</li>
+<li><strong>文末题</strong>：看全文是否都用完了<ul>
+<li>还剩一两段 → 使用套路二</li>
+<li>全部用完 → 用其他做完的四道题的题干 + 选出来的选项做原文，来做这道题</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h2 id="三、套路二（图中反复出现，是”定位不到”时的兜底）"><a href="#三、套路二（图中反复出现，是”定位不到”时的兜底）" class="headerlink" title="三、套路二（图中反复出现，是”定位不到”时的兜底）"></a>三、套路二（图中反复出现，是”定位不到”时的兜底）</h2><blockquote>
+<p><strong>转折句 &gt; 首观点句 &gt; 尾观点句</strong></p>
+</blockquote>
+<p>按这个优先级找句子，找到就先看它能不能回答问题；不能才降级到下一档。</p>
+<p>视频最后一题（作者态度题）就是这个套路的完整演示：定位不到 → 文末题 → 全文已用完 → 先找转折句（没有）→ 读首观点句”天文学社群正在进行妥协”（态度仍不明确）→ 继续读到 “There is no reason why everyone cannot be welcome to embrace their cultural heritage and study their planet”，<strong>双重否定 &#x3D; 强力支持</strong> → 三个选项”没说”，选支持。</p>
+<hr>
+<h2 id="四、四种符号-判定心法"><a href="#四、四种符号-判定心法" class="headerlink" title="四、四种符号 + 判定心法"></a>四、四种符号 + 判定心法</h2><h3 id="符号系统"><a href="#符号系统" class="headerlink" title="符号系统"></a>符号系统</h3><p><code>✓ 正确</code> &#x2F; <code>△ 待定正确</code> &#x2F; <code>∅ 没说</code> &#x2F; <code>✗ 错误</code></p>
+<h3 id="三条心法（字幕原话提炼）"><a href="#三条心法（字幕原话提炼）" class="headerlink" title="三条心法（字幕原话提炼）"></a>三条心法（字幕原话提炼）</h3><ol>
+<li><strong>“只找回答”</strong>——第二步只找”能回答题干的那一句”，边读边判定边扔掉，不用把几句放一起看。UP 说这一步”最宝贵的是让你近乎永远只用一句来做题”。</li>
+<li><strong>“提到了 ≠ 回答了”</strong>——文中提到某信息，但没回答题干问的，一律算”没说”。这是排除干扰项的主武器。</li>
+<li><strong>“待定不是错”</strong>——需要推导才能对上的给”待定”，不要急着判错；如果三个”没说”一个”待定”，答案就是待定那个。</li>
+</ol>
+<hr>
+<h2 id="五、四道真题实战复盘（2017-英一-Text-2，Mauna-Kea-望远镜）"><a href="#五、四道真题实战复盘（2017-英一-Text-2，Mauna-Kea-望远镜）" class="headerlink" title="五、四道真题实战复盘（2017 英一 Text 2，Mauna Kea 望远镜）"></a>五、四道真题实战复盘（2017 英一 Text 2，Mauna Kea 望远镜）</h2><h3 id="例-1｜Q26-Queen-Liliuokalani’s-remark"><a href="#例-1｜Q26-Queen-Liliuokalani’s-remark" class="headerlink" title="例 1｜Q26 Queen Liliuokalani’s remark"></a>例 1｜Q26 Queen Liliuokalani’s remark</h3><blockquote>
+<ol start="26">
+<li>Queen Liliuokalani’s remark in Paragraph 1 indicates</li>
+</ol>
+</blockquote>
+<ul>
+<li><strong>能定位</strong>：女王 L 的 remark &#x3D; 她说的那句话</li>
+<li><strong>读定位句</strong>：”Ancient Hawaiians were astronomers”（古代夏威夷人都是天文学家）</li>
+<li><strong>能回答问题</strong>：有有效信息 → 进入选项比对</li>
+<li><strong>选项判定</strong>：<ul>
+<li>A 她的保守观点 &#x2F; 天文的历史角色 → <strong>没说</strong></li>
+<li>B 天文学在古代夏威夷社会的重要性 → 需推导（人人都是天文学家→重要性）→ <strong>待定</strong></li>
+<li>C 天文学的衰落 → <strong>没说</strong></li>
+<li>D 她对自己时代观星者成就的欣赏 → <strong>没说</strong>（且原文是 ancient，说明两人不同时代）</li>
+</ul>
+</li>
+<li><strong>结果</strong>：三个没说 + 一个待定 → <strong>选 B</strong></li>
+</ul>
+<h3 id="例-2｜Q27-为什么-MK-是理想观测点"><a href="#例-2｜Q27-为什么-MK-是理想观测点" class="headerlink" title="例 2｜Q27 为什么 MK 是理想观测点"></a>例 2｜Q27 为什么 MK 是理想观测点</h3><blockquote>
+<ol start="27">
+<li>Mauna Kea is regarded as an ideal site for astronomy because</li>
+</ol>
+</blockquote>
+<ul>
+<li><strong>能定位</strong>：MK 出现多次，都要读（边读边扔）</li>
+<li><strong>第 1 句</strong>：TMT 选址在火山、被夏威夷人视为圣山 → 与”为什么理想”无关 → <strong>叉掉</strong></li>
+<li><strong>第 2 句</strong>：这里也有世界上最强大的望远镜 → 是<strong>结果</strong>不是原因 → <strong>叉掉</strong></li>
+<li><strong>第 3 句</strong>：顶峰高于大气层、气候允许获得清晰图像 → <strong>能回答</strong></li>
+<li><strong>选项判定</strong>：<ul>
+<li>A 地理特征（高于大气层、环境能获得清晰图像）→ 对句子的概括 → <strong>待定</strong></li>
+<li>B 对周围环境的保护 → <strong>没说</strong></li>
+<li>C 宗教牵连 → 提到了，但不是选址原因 → <strong>没说</strong></li>
+<li>D 现存基础设施 → <strong>没说</strong></li>
+</ul>
+</li>
+<li><strong>结果</strong>：<strong>选 A</strong></li>
+<li><strong>UP 的点拨</strong>：这就是为什么要用”正确&#x2F;待定&#x2F;没说&#x2F;错误”四档——找”能回答问题的句子”，而不是把四个选项拿去和原文比对。</li>
+</ul>
+<h3 id="例-3｜Q28-为什么当地人反对-TMT（同学”挑战”的那道）"><a href="#例-3｜Q28-为什么当地人反对-TMT（同学”挑战”的那道）" class="headerlink" title="例 3｜Q28 为什么当地人反对 TMT（同学”挑战”的那道）"></a>例 3｜Q28 为什么当地人反对 TMT（同学”挑战”的那道）</h3><blockquote>
+<ol start="28">
+<li>The construction of the TMT is opposed by some locals because</li>
+</ol>
+</blockquote>
+<ul>
+<li><strong>能定位</strong>：反对（protest）能找到，但”当地”没有直接对应 → 读定位到的位置</li>
+<li><strong>第 1 句</strong>：”在望远镜这件事上反对不是什么新鲜事” → <strong>只是重复题干事实，没回答”为什么”</strong> → 不能叉，往下读</li>
+<li><strong>第 2 句</strong>：夏威夷人和环保主义者长期把他们的存在看作对土地的不敬、对”曾为主权国家的占领”的痛苦 → <strong>能回答</strong></li>
+<li><strong>选项判定</strong>：<ul>
+<li>A 可能破坏他们的精神文化生活 → <strong>没说</strong></li>
+<li>B 使他们回忆起屈辱的历史（被占领、曾是主权国家）→ 对应后半句 → <strong>待定</strong></li>
+<li>C 文化将丢失复兴机会 → <strong>没说</strong></li>
+<li>D 担心失去对 MK 的控制 → <strong>没说</strong></li>
+</ul>
+</li>
+<li><strong>结果</strong>：<strong>选 B</strong></li>
+<li><strong>UP 的注解</strong>：B 只对应了原文的<strong>后半句</strong>，所以只能给”待定”而不是”正确”——这也是为什么要有”待定”这一档。</li>
+</ul>
+<h3 id="例-4｜Q29-从第五段能推断今天的天文学"><a href="#例-4｜Q29-从第五段能推断今天的天文学" class="headerlink" title="例 4｜Q29 从第五段能推断今天的天文学"></a>例 4｜Q29 从第五段能推断今天的天文学</h3><blockquote>
+<ol start="29">
+<li>It can be inferred from Paragraph 5 that progress in today’s astronomy</li>
+</ol>
+</blockquote>
+<ul>
+<li><strong>能定位</strong>：需要”天文学”+”今天”同时出现</li>
+<li><strong>定位句</strong>：早期波利尼西亚人探索地平线之外的同样好奇心，启发了今天的天文学去探索天空</li>
+<li><strong>选项判定</strong>：<ul>
+<li>A 今天的天文学正在实现（古人的）梦想 → 继承遗志，有道理但要推 → <strong>待定</strong></li>
+<li>B 帮助传播其文化到世界各地 → <strong>没说</strong></li>
+<li>C 可能揭示夏威夷文化起源 → <strong>没说</strong></li>
+<li>D 将最终缓和夏威夷人的敌意 → <strong>没说</strong></li>
+</ul>
+</li>
+<li><strong>结果</strong>：三个没说 + 一个待定 → <strong>选 A</strong></li>
+</ul>
+<h3 id="例-5｜Q30-作者态度（文末题，演示”不能定位”分支）"><a href="#例-5｜Q30-作者态度（文末题，演示”不能定位”分支）" class="headerlink" title="例 5｜Q30 作者态度（文末题，演示”不能定位”分支）"></a>例 5｜Q30 作者态度（文末题，演示”不能定位”分支）</h3><blockquote>
+<ol start="30">
+<li>The author’s attitude towards the choice of Mauna Kea as the TMT site is one of</li>
+</ol>
+</blockquote>
+<ul>
+<li><strong>不能定位</strong> → 是文末最后一题 → <strong>全文已用完</strong> → 用其他四题的题干+选项做原文</li>
+<li><strong>套路二</strong>：找转折句（没有）→ 读首观点句”天文学社群正在进行妥协”（态度仍不明确）</li>
+<li><strong>继续读</strong>：”There is no reason why everyone cannot be welcome to embrace their cultural heritage and study their planet.” → <strong>双重否定 &#x3D; 强力支持</strong></li>
+<li><strong>选项</strong>：A 严厉批评 &#x2F; B 被动接受 &#x2F; C 轻度犹豫 &#x2F; D 完全赞同 → 前三个<strong>没说</strong></li>
+<li><strong>结果</strong>：<strong>选 D</strong></li>
+</ul>
+<hr>
+<h2 id="六、训练方法（视频-18-02-那张幻灯片）"><a href="#六、训练方法（视频-18-02-那张幻灯片）" class="headerlink" title="六、训练方法（视频 18:02 那张幻灯片）"></a>六、训练方法（视频 18:02 那张幻灯片）</h2><ol>
+<li><strong>一图流打印出来，拍在桌子旁边</strong>（UP 原话，红色波浪线重点标注）</li>
+<li><strong>近五年真题，不区分英一英二</strong>，都拿来练阅读</li>
+<li><strong>五年真题三遍刷题</strong>——注意：不是单纯刷三遍，是每遍都按一图流流程走</li>
+<li>觉得有帮助就支持一下</li>
+</ol>
+<hr>
+<h2 id="七、这套方法的骨架（一句话版）"><a href="#七、这套方法的骨架（一句话版）" class="headerlink" title="七、这套方法的骨架（一句话版）"></a>七、这套方法的骨架（一句话版）</h2><blockquote>
+<p><strong>一道题进来 → 先问能不能定位 → 能定位就问”这句话回答了题干吗”（不看选项）→ 能回答就按”正确&gt;待定&gt;没说&gt;错误”给四个选项定档 → 不能回答就叉掉往下读；不能定位就走套路二”转折句&gt;首观点句&gt;尾观点句”。</strong></p>
+</blockquote>
+<p>关键在三个反直觉点：</p>
+<ul>
+<li><strong>先不看选项</strong>，只看”这句话能不能回答问题”</li>
+<li><strong>“提到了”不等于”回答了”</strong>，提到了没回答 &#x3D; 没说</li>
+<li><strong>“待定”是一个合法档位</strong>，不是”不确定所以蒙”</li>
+</ul>
+<hr>
+<h2 id="八、注意事项"><a href="#八、注意事项" class="headerlink" title="八、注意事项"></a>八、注意事项</h2><ul>
+<li>视频里那张一图流 UP 自己说”拿 AI 处理过一遍，导出来之前没发现这么模糊”，所以图上的字确实糊；本笔记的图是按关键帧逐块放大核对后重建的，节点文字以视频 01:30 加注版为准。</li>
+<li>例题出自 2017 英一 Text 2（Mauna Kea &#x2F; TMT），视频里讲的是真题原文，选项文字按画面核对。</li>
+<li>“套路二”的优先级 <code>转折句 &gt; 首观点句 &gt; 尾观点句</code> 是视频明确给出的顺序，不要记反。</li>
+</ul>
+</article><div class="post-copyright"><div class="post-copyright__author"><span class="post-copyright-meta"><i class="fas fa-circle-user fa-fw"></i>文章作者: </span><span class="post-copyright-info"><a href="https://donis2.github.io">柳溪斋主</a></span></div><div class="post-copyright__type"><span class="post-copyright-meta"><i class="fas fa-square-arrow-up-right fa-fw"></i>文章链接: </span><span class="post-copyright-info"><a href="https://donis2.github.io/posts/9">https://donis2.github.io/posts/9</a></span></div><div class="post-copyright__notice"><span class="post-copyright-meta"><i class="fas fa-circle-exclamation fa-fw"></i>版权声明: </span><span class="post-copyright-info">本博客所有文章除特别声明外，均采用 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank">CC BY-NC-SA 4.0</a> 许可协议。转载请注明来源 <a href="https://donis2.github.io" target="_blank">柳溪斋</a>！</span></div></div><div class="tag_share"><div class="post-meta__tag-list"><a class="post-meta__tags" href="/articles/tags/%E6%96%B9%E6%B3%95%E6%8A%80%E5%B7%A7/">方法技巧</a></div><div class="post-share"><div class="social-share" data-image="/img/default-top.webp" data-sites="facebook,twitter,wechat,weibo,qq"></div><link rel="stylesheet" href="https://fastly.jsdelivr.net/npm/butterfly-extsrc@1.1.6/sharejs/dist/css/share.min.css" media="print" onload="this.media='all'"><script src="https://fastly.jsdelivr.net/npm/butterfly-extsrc@1.1.6/sharejs/dist/js/social-share.min.js" defer></script></div></div><nav class="pagination-post" id="pagination"><a class="pagination-related" href="/posts/19" title="考研数学 · 什么等于秩（线代全部「等于秩」的量）"><img class="cover" src="/img/default-top.webp" onerror="onerror=null;src='/img/404.jpg'" alt="cover of previous post" loading='lazy'><div class="info"><div class="info-1"><div class="info-item-1">上一篇</div><div class="info-item-2">考研数学 · 什么等于秩（线代全部「等于秩」的量）</div></div><div class="info-2"><div class="info-item-1">把线性代数里所有「数出来恰好就是秩」的量收在一起。按考研数学二的范围。 记号：r(A) 表示矩阵 A 的秩，|A| 表示行列式，E 表示单位矩阵，A^T 表示转置，A* 表示伴随矩阵，n 是未知量（列）的个数。  一、矩阵身上数出来的1. 最高阶非零子式的阶数1r(A) = max &#123; k ：A 中存在 k 阶子式不为零 &#125;  这是定义式。m×n 矩阵共有 C(m,k)·C(n,k) 个 k 阶子式；k 从小到大试，一旦某个 k 阶子式全为零，秩就是 k − 1。 2. 行阶梯形中非零行的行数1r(A) = 行阶梯形中非零行的行数  这是算法式，做题最常用。初等行变换不改变秩，化成阶梯形直接数。 3. 行阶梯形中主元的个数1r(A) = 阶梯形中主元（每行第一个非零元）的个数  和第 2 条是同一件事，换个说法是为了对得上「主元列 &#x2F; 自由列」那套语言。 4. 等价标准形里单位阵的阶数12A ～ [ Er  0 ]    [ 0   0 ]  任何 m×n 矩阵都能用初等变换化成这个形状，其中的 r 就是秩。矩阵等价 ⟺ 秩相同。 5. 列秩：列向量...</div></div></div></a><a class="pagination-related" href="/posts/8" title="考研英语「态度题」小墓碑词速成"><img class="cover" src="/img/default-top.webp" onerror="onerror=null;src='/img/404.jpg'" alt="cover of next post" loading='lazy'><div class="info text-right"><div class="info-1"><div class="info-item-1">下一篇</div><div class="info-item-2">考研英语「态度题」小墓碑词速成</div></div><div class="info-2"><div class="info-item-1"> 来源：B站 @厂长考研01《态度题小墓碑词总结！【态度题速成】》BV1VTJfzHEc9，时长 4m33s整理方式：字幕全文 + 关键帧（01:04 思维导图、01:12–04:31 四道真题原题）核对   一、核心思路：态度题的答案只有三个”安全区”作者写文章时态度是明确的，出题人不敢把答案设成”政治上不正确””情绪过激””模棱两可”的词。所以这三类词可以直接当墓碑排掉（不用回原文）：    类别 为什么一定是错的    ① 不符合价值观 轻蔑、讽刺、冷漠、放纵——出题人把这种设成正确答案就是在误导年轻人，他不敢也不会   ② 感情色彩太过 文章是作者自己写的，态度能是”毁灭””绝望””自负”吗？太极端同样不合价值观   ③ 模糊的 作者写之前就清楚自己的立场，答案不可能是”模棱两可””不确定””困惑”   记忆口诀：太坏（价值观）→ 太猛（情绪）→ 太虚（模糊），三类全砍。  二、小墓碑词表（视频 01:04 思维导图原文）① 不符合价值观（黄色组，9 个）   单词 释义    scornful 轻蔑的   sarcastic 讽刺的   contempt 轻蔑的   b...</div></div></div></a></nav><div class="relatedPosts"><div class="headline"><i class="fas fa-thumbs-up fa-fw"></i><span>相关推荐</span></div><div class="relatedPosts-list"><a class="pagination-related" href="/posts/13" title="考研数学选填技巧 · 方法手册"><img class="cover" src="/img/default-top.webp" alt="cover" loading='lazy'><div class="info text-center"><div class="info-1"><div class="info-item-1"><i class="far fa-calendar-alt fa-fw"></i> 2026-11-26</div><div class="info-item-2">考研数学选填技巧 · 方法手册</div></div><div class="info-2"><div class="info-item-1"> 来源：B站 @小崔说数《这一小时能帮你多拿10分！考研数学【选填技巧】》BV1ujsv61Eue，70m13s整理口径：只抽方法，不复述题目讲解。例题仅作”取什么特殊值”的锚点，一句话带过。讲义里反复强调的一组数据：2025 数二 16 道选填里有 6 道能纯靠技巧解决（30 分）；每年光选择题就有 2~3 道能用特殊值。   0. 总览：三招 + 一个元技巧   招式 本质 什么时候上 威力    特殊值法 排除法 题干抽象、条件约束少 ★★★★★ 用得最多   数形结合 特殊值的一种（用函数&#x2F;图形） 有几何暗示 ★★★★   选项反带 把选项当代入题设验证 选项是具体数值或范围 ★★★★   猜选项（元技巧） 利用选项的条件递进 走投无路时 ★★ 保底   一句话总纲：“特殊值只帮你排除，不帮你选；能排除到只剩一个，那才是答案。”  1. 特殊值法1.1 思想按题干条件（包括选项）找一个满足要求的特殊对象代进去。这个”值”不限于数值——函数、矩阵、向量组、图形都可以是特殊值。  核心适用面：抽象的函数、抽象的矩阵、抽象的向量组。这三类出现时，优先想能不能取特殊值。...</div></div></div></a><a class="pagination-related" href="/posts/8" title="考研英语「态度题」小墓碑词速成"><img class="cover" src="/img/default-top.webp" alt="cover" loading='lazy'><div class="info text-center"><div class="info-1"><div class="info-item-1"><i class="far fa-calendar-alt fa-fw"></i> 2026-11-22</div><div class="info-item-2">考研英语「态度题」小墓碑词速成</div></div><div class="info-2"><div class="info-item-1"> 来源：B站 @厂长考研01《态度题小墓碑词总结！【态度题速成】》BV1VTJfzHEc9，时长 4m33s整理方式：字幕全文 + 关键帧（01:04 思维导图、01:12–04:31 四道真题原题）核对   一、核心思路：态度题的答案只有三个”安全区”作者写文章时态度是明确的，出题人不敢把答案设成”政治上不正确””情绪过激””模棱两可”的词。所以这三类词可以直接当墓碑排掉（不用回原文）：    类别 为什么一定是错的    ① 不符合价值观 轻蔑、讽刺、冷漠、放纵——出题人把这种设成正确答案就是在误导年轻人，他不敢也不会   ② 感情色彩太过 文章是作者自己写的，态度能是”毁灭””绝望””自负”吗？太极端同样不合价值观   ③ 模糊的 作者写之前就清楚自己的立场，答案不可能是”模棱两可””不确定””困惑”   记忆口诀：太坏（价值观）→ 太猛（情绪）→ 太虚（模糊），三类全砍。  二、小墓碑词表（视频 01:04 思维导图原文）① 不符合价值观（黄色组，9 个）   单词 释义    scornful 轻蔑的   sarcastic 讽刺的   contempt 轻蔑的   b...</div></div></div></a><a class="pagination-related" href="/posts/15" title="颉斌斌考研阅读方法论全解 · 理论篇 + 应用篇 + 做题步骤"><img class="cover" src="/img/default-top.webp" alt="cover" loading='lazy'><div class="info text-center"><div class="info-1"><div class="info-item-1"><i class="far fa-calendar-alt fa-fw"></i> 2026-12-01</div><div class="info-item-2">颉斌斌考研阅读方法论全解 · 理论篇 + 应用篇 + 做题步骤</div></div><div class="info-2"><div class="info-item-1"> 来源：B站《3小时榨干颉斌斌考研阅读方法论》BV1rhzMYwE3A  P1（约 89 分钟）&#x3D; 理论篇：三大法宝 P2（约 93 分钟）&#x3D; 应用篇：题型全解 + 做题步骤（讲师原话：做题步骤”以前全程班没讲过””最最重要”）  记号：★ &#x3D; 讲师重点强调；【口诀】&#x3D; 他反复念叨的原话   第一篇 理论篇：三大法宝一、总纲 精准定位 + 选项比错（本质是一套动作，永远合并使用） 选择题的固有缺陷（选择题”娘胎里带”的、命题人无法克服的规律） 主旨思维（微观难时用宏观，永远用”部分主旨”）   二、法宝一：精准定位 + 选项比错2.1 为什么要精准定位 定位不准 → 读多了 → 干扰信息增多 → 四个选项”都见过” → 你自己给自己造了坑，被迫逐项证明怎么对怎么错 → 低效耗时。 定位的最大天敌 &#x3D; 干扰。高手的做法是从”高维度”入手，让问题根本不存在——唯一办法就是精准定位。  2.2 如何精准定位（逆向思考链条） 精准定位 ← 回答题干问题所问 ← 深度理解题干问题 ← 题干 + 选项结合理解  唯一判断标准（全课最重要一句）...</div></div></div></a><a class="pagination-related" href="/posts/14" title="考研政治大题「水字数」与「抄材料」全攻略"><img class="cover" src="/img/default-top.webp" alt="cover" loading='lazy'><div class="info text-center"><div class="info-1"><div class="info-item-1"><i class="far fa-calendar-alt fa-fw"></i> 2026-11-17</div><div class="info-item-2">考研政治大题「水字数」与「抄材料」全攻略</div></div><div class="info-2"><div class="info-item-1">答题规范基本是三段式答题，第一段，点明原理，第二段，展开论述，定义性质关系等等等，第三段结合材料说要怎么做(方法论)。 抄材料不要大段抄(扣分)，要穿插着抄然后修改材料句子用自己的话表述之类的（降低查重一样） 水字数题中出现两个概念或者两个事物这种首先看如果题目里面出现两个东西A和B，看见有两个东西或者两个概念，就从下面六个方向写，去水。 这个可以在马原里面用，思修也可以。只要题干出现了两个东西，就去用下面的车轱辘话套用。  举例：我和水两个事物。从这六点怎么写。 区别：我和水是不一样的，我是我，水是水。联系：联系是普遍存在的，所以我和水是有联系的，我要喝水，水需要我烧开从而实现自身价值。分割：我和水是不能分割的，我不能离开水，水也不能离开我，没有离开水的我，也没有离开我的水，我们既不能没有水喝，也不能没有	喝水的人。(车轱辘话)发展：我离不开水，我们要用发展的眼光去看待水。喝水，是一个漫长的过程，发展是螺旋式上升，波浪式前进一个过程。不能：(就是你反过来说就是我们要干嘛)我们不能把人和水分开看，反对教条主义和经验主义。既要反对喝水过量，把握适度的原则，	又要注意矛盾的特殊性，不...</div></div></div></a><a class="pagination-related" href="/posts/6" title="考研完形「保命 4 分」红花词 &#x2F; 绿叶词"><img class="cover" src="/img/default-top.webp" alt="cover" loading='lazy'><div class="info text-center"><div class="info-1"><div class="info-item-1"><i class="far fa-calendar-alt fa-fw"></i> 2026-12-01</div><div class="info-item-2">考研完形「保命 4 分」红花词 &#x2F; 绿叶词</div></div><div class="info-2"><div class="info-item-1"> UP：八哥 smilebar ｜ 视频：BV14v1DznE6g ｜ 时长 9m55s系列定位：27 考研完形 10 分钟极限速成，共 3 集第 1 集（本集）：不看文章直接选 —— 红花绿叶词，保命 4~5 分第 2 集：八大介词顺口溜，要看一点文章，UP 称”保命 6 分”第 3 集：逻辑关系词   0 这套东西到底怎么用适用人群（UP 原话）：最后没时间、基础特别差、零基础、在职考研 —— 本质上就是放弃完形的人。 核心操作，一分钟：  拿到完形，不读文章，只扫 20 个空格的四个选项 脑子里过一遍顺口溜 → 见到红花词直接选 剩下的空格全部填同一个字母（视频推荐全选 A，理由是统计上 A 的正确选项偏多） 时间到就交，绝不回头  预期收益：3 ~ 4.5 分（满分 10 分，20 题 × 0.5 分；全选 A 的基准是 2.5 分）。 UP 自己的免责声明（很重要，别当成铁律）：  “去年八哥很幸运……今年不一定。如果今年这些红花词没有，或者有一个红花词但它不是正确选项、是错的，八哥给你道歉。”  这套是统计规律，不是命题规则。它的价值在于”反正完形你也不会做，不如按概...</div></div></div></a><a class="pagination-related" href="/posts/10" title="考研英语阅读「一张纸」考点笔记"><img class="cover" src="/img/default-top.webp" alt="cover" loading='lazy'><div class="info text-center"><div class="info-1"><div class="info-item-1"><i class="far fa-calendar-alt fa-fw"></i> 2026-11-26</div><div class="info-item-2">考研英语阅读「一张纸」考点笔记</div></div><div class="info-2"><div class="info-item-1"> 视频：我把考研阅读所有考点放在了一张纸上！（UP：厂长考研01，11分38秒，播放 7461）标题页写的是「考研阅读底层逻辑！——用了四十年？！还在用？稳 70 冲 80 必看！逻辑与技巧串讲」本笔记依据：视频字幕全文 + 思维导图逐帧放大 OCR 核对（源帧仅 480×360，图上小字经 6~12 倍放大后逐条确认）   0. 这张纸是什么 &#x2F; 怎么用一张 XMind 思维导图，把考研阅读（英一英二通用，1986 年至今那套底层逻辑）拆成四个一级分支： 12345考研阅读【一张纸】├── ① 题型        —— 每种题「作用 / 特征 / 做法」三件套├── ② 文章结构    —— 哪里是段落主旨、哪里是观点、哪里在举例子├── ③ 选项        —— 选项为什么错（本视频重点，讲了 8 类）└── ④ 标点符号    —— 破折号 / 冒号 / 引号 / 分号 / 问号  这个视频只精讲了第 ③ 块「选项错误原因」（0:47 起），第 ①②④ 块只在开头 47 秒里快速带过，结尾（11:24）说”下一期继续讲阅读一张纸的题型部分”。所以本笔记里，①②...</div></div></div></a></div></div><hr class="custom-hr"/><div id="post-comment"><div class="comment-head"><div class="comment-headline"><i class="fas fa-comments fa-fw"></i><span> 评论</span></div></div><div class="comment-wrap"><div><div id="waline-wrap"></div></div></div></div></div><div class="aside-content" id="aside-content"><div class="card-widget card-info text-center"><div class="avatar-img"><img src="/img/avatar.webp" onerror="this.onerror=null;this.src='/img/friend_404.gif'" alt="avatar" loading='lazy'/></div><div class="author-info-name">柳溪斋主</div><div class="author-info-description">一个宝藏屌丝</div><div class="site-data"><a href="/articles/archives/"><div class="headline">文章</div><div class="length-num">20</div></a><a href="/articles/tags/"><div class="headline">标签</div><div class="length-num">5</div></a><a href="/articles/categories/"><div class="headline">分类</div><div class="length-num">13</div></a></div><a id="card-info-btn" target="_blank" rel="noopener" href="https://github.com/Donis2"><i class="fab fa-github"></i><span>Follow Me</span></a><div class="card-info-social-icons"><a class="social-icon" href="https://github.com/Donis2" target="_blank" title="Github"><i class="fab fa-github" style="color: “#24292e”;"></i></a><a class="social-icon" href="mailto:liuxizhaizhu@gmail.com" target="_blank" title="电子邮件"><i class="fas fa-envelope" style="color: “#4a7dbe”;"></i></a></div></div><div class="card-widget card-announcement"><div class="item-headline"><i class="fas fa-bullhorn fa-shake"></i><span>公告</span></div><div class="announcement_content">This is my Blog</div></div><div class="sticky_layout"><div class="card-widget" id="card-toc"><div class="item-headline"><i class="fas fa-stream"></i><span>目录</span><span class="toc-percentage"></span></div><div class="toc-content"><ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%B8%80%E3%80%81%E8%BF%99%E5%A5%97%E6%96%B9%E6%B3%95%E5%9C%A8%E8%A7%A3%E5%86%B3%E4%BB%80%E4%B9%88%E9%97%AE%E9%A2%98"><span class="toc-number">1.</span> <span class="toc-text">一、这套方法在解决什么问题</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%BA%8C%E3%80%81%E4%B8%80%E5%9B%BE%E6%B5%81%E5%85%A8%E5%9B%BE%EF%BC%88%E8%A7%86%E9%A2%91-01-08-%E7%9A%84%E6%80%9D%E7%BB%B4%E5%AF%BC%E5%9B%BE%EF%BC%8C%E8%BF%99%E6%98%AF%E5%85%A8%E9%83%A8%E6%8A%80%E5%B7%A7%EF%BC%89"><span class="toc-number">2.</span> <span class="toc-text">二、一图流全图（视频 01:08 的思维导图，这是全部技巧）</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%9B%BE%E4%B8%8A%E7%9A%84%E5%85%B3%E9%94%AE%E8%8A%82%E7%82%B9%E6%8B%86%E5%BC%80%E8%AE%B2"><span class="toc-number">2.1.</span> <span class="toc-text">图上的关键节点拆开讲</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%B8%89%E3%80%81%E5%A5%97%E8%B7%AF%E4%BA%8C%EF%BC%88%E5%9B%BE%E4%B8%AD%E5%8F%8D%E5%A4%8D%E5%87%BA%E7%8E%B0%EF%BC%8C%E6%98%AF%E2%80%9D%E5%AE%9A%E4%BD%8D%E4%B8%8D%E5%88%B0%E2%80%9D%E6%97%B6%E7%9A%84%E5%85%9C%E5%BA%95%EF%BC%89"><span class="toc-number">3.</span> <span class="toc-text">三、套路二（图中反复出现，是”定位不到”时的兜底）</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%9B%9B%E3%80%81%E5%9B%9B%E7%A7%8D%E7%AC%A6%E5%8F%B7-%E5%88%A4%E5%AE%9A%E5%BF%83%E6%B3%95"><span class="toc-number">4.</span> <span class="toc-text">四、四种符号 + 判定心法</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%AC%A6%E5%8F%B7%E7%B3%BB%E7%BB%9F"><span class="toc-number">4.1.</span> <span class="toc-text">符号系统</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%B8%89%E6%9D%A1%E5%BF%83%E6%B3%95%EF%BC%88%E5%AD%97%E5%B9%95%E5%8E%9F%E8%AF%9D%E6%8F%90%E7%82%BC%EF%BC%89"><span class="toc-number">4.2.</span> <span class="toc-text">三条心法（字幕原话提炼）</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%BA%94%E3%80%81%E5%9B%9B%E9%81%93%E7%9C%9F%E9%A2%98%E5%AE%9E%E6%88%98%E5%A4%8D%E7%9B%98%EF%BC%882017-%E8%8B%B1%E4%B8%80-Text-2%EF%BC%8CMauna-Kea-%E6%9C%9B%E8%BF%9C%E9%95%9C%EF%BC%89"><span class="toc-number">5.</span> <span class="toc-text">五、四道真题实战复盘（2017 英一 Text 2，Mauna Kea 望远镜）</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BE%8B-1%EF%BD%9CQ26-Queen-Liliuokalani%E2%80%99s-remark"><span class="toc-number">5.1.</span> <span class="toc-text">例 1｜Q26 Queen Liliuokalani’s remark</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BE%8B-2%EF%BD%9CQ27-%E4%B8%BA%E4%BB%80%E4%B9%88-MK-%E6%98%AF%E7%90%86%E6%83%B3%E8%A7%82%E6%B5%8B%E7%82%B9"><span class="toc-number">5.2.</span> <span class="toc-text">例 2｜Q27 为什么 MK 是理想观测点</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BE%8B-3%EF%BD%9CQ28-%E4%B8%BA%E4%BB%80%E4%B9%88%E5%BD%93%E5%9C%B0%E4%BA%BA%E5%8F%8D%E5%AF%B9-TMT%EF%BC%88%E5%90%8C%E5%AD%A6%E2%80%9D%E6%8C%91%E6%88%98%E2%80%9D%E7%9A%84%E9%82%A3%E9%81%93%EF%BC%89"><span class="toc-number">5.3.</span> <span class="toc-text">例 3｜Q28 为什么当地人反对 TMT（同学”挑战”的那道）</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BE%8B-4%EF%BD%9CQ29-%E4%BB%8E%E7%AC%AC%E4%BA%94%E6%AE%B5%E8%83%BD%E6%8E%A8%E6%96%AD%E4%BB%8A%E5%A4%A9%E7%9A%84%E5%A4%A9%E6%96%87%E5%AD%A6"><span class="toc-number">5.4.</span> <span class="toc-text">例 4｜Q29 从第五段能推断今天的天文学</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BE%8B-5%EF%BD%9CQ30-%E4%BD%9C%E8%80%85%E6%80%81%E5%BA%A6%EF%BC%88%E6%96%87%E6%9C%AB%E9%A2%98%EF%BC%8C%E6%BC%94%E7%A4%BA%E2%80%9D%E4%B8%8D%E8%83%BD%E5%AE%9A%E4%BD%8D%E2%80%9D%E5%88%86%E6%94%AF%EF%BC%89"><span class="toc-number">5.5.</span> <span class="toc-text">例 5｜Q30 作者态度（文末题，演示”不能定位”分支）</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%85%AD%E3%80%81%E8%AE%AD%E7%BB%83%E6%96%B9%E6%B3%95%EF%BC%88%E8%A7%86%E9%A2%91-18-02-%E9%82%A3%E5%BC%A0%E5%B9%BB%E7%81%AF%E7%89%87%EF%BC%89"><span class="toc-number">6.</span> <span class="toc-text">六、训练方法（视频 18:02 那张幻灯片）</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%B8%83%E3%80%81%E8%BF%99%E5%A5%97%E6%96%B9%E6%B3%95%E7%9A%84%E9%AA%A8%E6%9E%B6%EF%BC%88%E4%B8%80%E5%8F%A5%E8%AF%9D%E7%89%88%EF%BC%89"><span class="toc-number">7.</span> <span class="toc-text">七、这套方法的骨架（一句话版）</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%85%AB%E3%80%81%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A1%B9"><span class="toc-number">8.</span> <span class="toc-text">八、注意事项</span></a></li></ol></div></div><div class="card-widget card-recent-post"><div class="item-headline"><i class="fas fa-history"></i><span>最新文章</span></div><div class="aside-list"><div class="aside-list-item"><a class="thumbnail" href="/posts/23" title="考研英语小作文 · 书信模板（公务 + 私人，附两篇范文）"><img src="/img/default-top.webp" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="考研英语小作文 · 书信模板（公务 + 私人，附两篇范文）" loading='lazy'/></a><div class="content"><a class="title" href="/posts/23" title="考研英语小作文 · 书信模板（公务 + 私人，附两篇范文）">考研英语小作文 · 书信模板（公务 + 私人，附两篇范文）</a><time datetime="2026-12-05T14:31:00.000Z" title="发表于 2026-12-05 22:31:00">2026-12-05</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/posts/22" title="考研英语大作文 · 图画图表三段式模板（附 2023 真题范文）"><img src="/img/default-top.webp" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="考研英语大作文 · 图画图表三段式模板（附 2023 真题范文）" loading='lazy'/></a><div class="content"><a class="title" href="/posts/22" title="考研英语大作文 · 图画图表三段式模板（附 2023 真题范文）">考研英语大作文 · 图画图表三段式模板（附 2023 真题范文）</a><time datetime="2026-12-05T14:30:00.000Z" title="发表于 2026-12-05 22:30:00">2026-12-05</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/posts/15" title="颉斌斌考研阅读方法论全解 · 理论篇 + 应用篇 + 做题步骤"><img src="/img/default-top.webp" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="颉斌斌考研阅读方法论全解 · 理论篇 + 应用篇 + 做题步骤" loading='lazy'/></a><div class="content"><a class="title" href="/posts/15" title="颉斌斌考研阅读方法论全解 · 理论篇 + 应用篇 + 做题步骤">颉斌斌考研阅读方法论全解 · 理论篇 + 应用篇 + 做题步骤</a><time datetime="2026-12-01T14:19:45.000Z" title="发表于 2026-12-01 22:19:45">2026-12-01</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/posts/5" title="考研英语大作文 · 图表数据描述词总结"><img src="/img/default-top.webp" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="考研英语大作文 · 图表数据描述词总结" loading='lazy'/></a><div class="content"><a class="title" href="/posts/5" title="考研英语大作文 · 图表数据描述词总结">考研英语大作文 · 图表数据描述词总结</a><time datetime="2026-12-01T09:46:02.000Z" title="发表于 2026-12-01 17:46:02">2026-12-01</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/posts/6" title="考研完形「保命 4 分」红花词 / 绿叶词"><img src="/img/default-top.webp" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="考研完形「保命 4 分」红花词 / 绿叶词" loading='lazy'/></a><div class="content"><a class="title" href="/posts/6" title="考研完形「保命 4 分」红花词 / 绿叶词">考研完形「保命 4 分」红花词 / 绿叶词</a><time datetime="2026-12-01T03:16:47.000Z" title="发表于 2026-12-01 11:16:47">2026-12-01</time></div></div></div></div></div></div></main><footer id="footer" style="background: transparent;"><div class="footer-other"><div class="footer-copyright"><span class="copyright">&copy;&nbsp;2024 - 2026 By 柳溪斋主</span><span class="framework-info"><span>框架 </span><a target="_blank" rel="noopener" href="https://hexo.io">Hexo 8.1.2</a><span class="footer-separator">|</span><span>主题 </span><a target="_blank" rel="noopener" href="https://github.com/jerryc127/hexo-theme-butterfly">Butterfly 5.7.3</a></span></div><div class="footer_custom_text">Hi, welcome to <a href="https://donis2.github.io/">柳溪斋</a>!</div></div></footer></div><div id="rightside"><div id="rightside-config-hide"><button id="readmode" type="button" title="阅读模式"><i class="fas fa-book-open"></i></button><button id="darkmode" type="button" title="日间和夜间模式切换"><i class="fas fa-adjust"></i></button><button id="hide-aside-btn" type="button" title="单栏和双栏切换"><i class="fas fa-arrows-alt-h"></i></button></div><div id="rightside-config-show"><button id="rightside-config" type="button" title="设置"><i class="fas fa-cog fa-spin"></i></button><button class="close" id="mobile-toc-button" type="button" title="目录"><i class="fas fa-list-ul"></i></button><button id="chat-btn" type="button" title="聊天" style="display:none"><i class="fas fa-message"></i></button><a id="to_comment" href="#post-comment" title="前往评论"><i class="fas fa-comments"></i></a><button id="go-up" type="button" title="回到顶部"><span class="scroll-percent"></span><i class="fas fa-arrow-up"></i></button></div></div><div><script src="/js/utils.js"></script><script src="/js/main.js"></script><script src="https://fastly.jsdelivr.net/npm/@fancyapps/ui@6.1.15/dist/fancybox/fancybox.umd.min.js"></script><script src="https://fastly.jsdelivr.net/npm/instant.page@5.2.0/instantpage.min.js" type="module"></script><script src="https://fastly.jsdelivr.net/npm/node-snackbar@0.1.16/dist/snackbar.min.js"></script><div class="js-pjax"><script>(() => {
+  const parseViewBox = viewBox => {
+    if (!viewBox) return null
+    const parts = viewBox.trim().split(/[\s,]+/).map(n => Number(n))
+    if (parts.length !== 4 || parts.some(n => Number.isNaN(n))) return null
+    return parts
+  }
+
+  const getSvgViewBox = svg => {
+    const attr = parseViewBox(svg.getAttribute('viewBox'))
+    if (attr) return attr
+
+    // Fallback: use bbox to build a viewBox
+    try {
+      const bbox = svg.getBBox()
+      if (bbox && bbox.width && bbox.height) return [bbox.x, bbox.y, bbox.width, bbox.height]
+    } catch (e) {
+      // getBBox may fail on some edge cases; ignore
+    }
+
+    const w = Number(svg.getAttribute('width')) || 0
+    const h = Number(svg.getAttribute('height')) || 0
+    if (w > 0 && h > 0) return [0, 0, w, h]
+    return [0, 0, 100, 100]
+  }
+
+  const setSvgViewBox = (svg, vb) => {
+    svg.setAttribute('viewBox', `${vb[0]} ${vb[1]} ${vb[2]} ${vb[3]}`)
+  }
+
+  const clamp = (v, min, max) => Math.max(min, Math.min(max, v))
+
+  const openSvgInNewTab = ({ source, initViewBox }) => {
+    const getClonedSvg = () => {
+      if (typeof source === 'string') {
+        const template = document.createElement('template')
+        template.innerHTML = source.trim()
+        const svg = template.content.querySelector('svg')
+        return svg ? svg.cloneNode(true) : null
+      }
+      if (source && typeof source.cloneNode === 'function') {
+        return source.cloneNode(true)
+      }
+      return null
+    }
+
+    const clone = getClonedSvg()
+    if (!clone) return
+    if (initViewBox && initViewBox.length === 4) {
+      clone.setAttribute('viewBox', initViewBox.join(' '))
+    }
+    if (!clone.getAttribute('xmlns')) clone.setAttribute('xmlns', 'http://www.w3.org/2000/svg')
+    if (!clone.getAttribute('xmlns:xlink') && clone.innerHTML.includes('xlink:')) {
+      clone.setAttribute('xmlns:xlink', 'http://www.w3.org/1999/xlink')
+    }
+    // inject background to match current theme
+    const isDark = document.documentElement.getAttribute('data-theme') === 'dark'
+    const bg = getComputedStyle(document.body).backgroundColor || (isDark ? '#1e1e1e' : '#ffffff')
+    if (!clone.style.background) clone.style.background = bg
+
+    const serializer = new XMLSerializer()
+    const svgSource = serializer.serializeToString(clone)
+    const htmlSource = `<!doctype html><html><head><meta charset="utf-8" />
+      <style>
+        html, body { width: 100%; height: 100%; margin: 0; display: flex; align-items: center; justify-content: center; background: ${bg}; }
+        svg { max-width: 100%; max-height: 100%; height: auto; width: auto; }
+      </style>
+      </head><body>${svgSource}<\/body><\/html>`
+    const blob = new Blob([htmlSource], { type: 'text/html;charset=utf-8' })
+    const url = URL.createObjectURL(blob)
+    window.open(url, '_blank', 'noopener')
+
+    setTimeout(() => URL.revokeObjectURL(url), 5000)
+  }
+
+  const attachMermaidViewerButton = wrap => {
+    let btn = wrap.querySelector('.mermaid-open-btn')
+    if (!btn) {
+      btn = document.createElement('button')
+      btn.type = 'button'
+      btn.className = 'mermaid-open-btn'
+      wrap.appendChild(btn)
+    }
+
+    btn.innerHTML = '<i class="fa fa-search fa-fw" aria-hidden="true"></i>'
+
+    if (!btn.__mermaidViewerBound) {
+      btn.addEventListener('click', e => {
+        e.preventDefault()
+        e.stopPropagation()
+        const svg = wrap.__mermaidOriginalSvg || wrap.querySelector('svg')
+        if (!svg) return
+        const initViewBox = wrap.__mermaidInitViewBox
+        openSvgInNewTab({ source: svg, initViewBox })
+      })
+      btn.__mermaidViewerBound = true
+    }
+  }
+
+  // Zoom around a point (px, py) in the SVG viewport (in viewBox coordinates)
+  const zoomAtPoint = (vb, factor, px, py) => {
+    const w = vb[2] * factor
+    const h = vb[3] * factor
+    const nx = px - (px - vb[0]) * factor
+    const ny = py - (py - vb[1]) * factor
+    return [nx, ny, w, h]
+  }
+
+  const initMermaidGestures = wrap => {
+    // Clean up previous event listeners and pending frames
+    if (wrap.__mermaidAbortController) {
+      wrap.__mermaidAbortController.abort()
+      if (wrap.__mermaidRafId) cancelAnimationFrame(wrap.__mermaidRafId)
+    }
+    const ac = new AbortController()
+    wrap.__mermaidAbortController = ac
+    const svg = wrap.querySelector('svg')
+    if (!svg) return
+
+    // Ensure viewBox exists so gestures always work
+    const initVb = getSvgViewBox(svg)
+    wrap.__mermaidInitViewBox = initVb
+    wrap.__mermaidCurViewBox = initVb.slice()
+    setSvgViewBox(svg, initVb)
+    // Disable default gestures to prevent scroll chaining and pinch-zoom penetration in Chrome
+    svg.style.touchAction = 'none'
+
+    // Cache BoundingClientRect, throttled on scroll to reduce reflow
+    let cachedRect = svg.getBoundingClientRect()
+    let rectDirty = false
+    const markRectDirty = () => { rectDirty = true }
+    window.addEventListener('resize', markRectDirty, { signal: ac.signal })
+    window.addEventListener('scroll', markRectDirty, { signal: ac.signal, capture: true })
+    const getRect = () => {
+      if (rectDirty) {
+        cachedRect = svg.getBoundingClientRect()
+        rectDirty = false
+      }
+      return cachedRect
+    }
+
+    // Precompute clamp bounds from initial viewBox
+    const minW = initVb[2] * 0.1
+    const maxW = initVb[2] * 10
+    const minH = initVb[3] * 0.1
+    const maxH = initVb[3] * 10
+    const clampVb = vb => {
+      const out = vb.slice()
+      out[2] = clamp(out[2], minW, maxW)
+      out[3] = clamp(out[3], minH, maxH)
+      return out
+    }
+
+    // Throttle DOM updates using requestAnimationFrame
+    let pendingVb = null
+    let rafId = null
+    const applyVb = () => {
+      if (pendingVb) {
+        wrap.__mermaidCurViewBox = pendingVb
+        setSvgViewBox(svg, pendingVb)
+        pendingVb = null
+      }
+      rafId = null
+      wrap.__mermaidRafId = null
+    }
+    const setCurVb = vb => {
+      pendingVb = clampVb(vb)
+      if (!rafId) {
+        rafId = requestAnimationFrame(applyVb)
+        wrap.__mermaidRafId = rafId
+      }
+    }
+
+    const state = {
+      pointers: new Map(),
+      startVb: null,
+      startDist: 0,
+      lastPointerX: 0,
+      lastPointerY: 0
+    }
+
+    const onPointerDown = e => {
+      if (e.pointerType === 'mouse' && e.button !== 0) return
+      svg.setPointerCapture(e.pointerId)
+      const curVb = wrap.__mermaidCurViewBox
+      state.pointers.set(e.pointerId, { x: e.clientX, y: e.clientY })
+      if (state.pointers.size === 1) {
+        state.startVb = curVb.slice()
+        state.lastPointerX = e.clientX
+        state.lastPointerY = e.clientY
+      } else if (state.pointers.size === 2) {
+        const pts = [...state.pointers.values()]
+        const dx = pts[0].x - pts[1].x
+        const dy = pts[0].y - pts[1].y
+        state.startDist = Math.hypot(dx, dy)
+        state.startVb = curVb.slice()
+      }
+    }
+
+    const onPointerMove = e => {
+      if (!state.pointers.has(e.pointerId)) return
+      state.pointers.set(e.pointerId, { x: e.clientX, y: e.clientY })
+      const curVb = wrap.__mermaidCurViewBox
+      const rect = getRect()
+      if (state.pointers.size === 1 && state.startVb) {
+        const p = state.pointers.values().next().value
+        const dxClient = p.x - state.lastPointerX
+        const dyClient = p.y - state.lastPointerY
+        state.lastPointerX = p.x
+        state.lastPointerY = p.y
+        const dx = dxClient * (curVb[2] / rect.width)
+        const dy = dyClient * (curVb[3] / rect.height)
+        setCurVb([curVb[0] - dx, curVb[1] - dy, curVb[2], curVb[3]])
+        return
+      }
+      if (state.pointers.size === 2 && state.startVb && state.startDist > 0) {
+        const pts = [...state.pointers.values()]
+        const dx = pts[0].x - pts[1].x
+        const dy = pts[0].y - pts[1].y
+        const dist = Math.hypot(dx, dy)
+        if (!dist) return
+        const factor = state.startDist / dist
+        const cx = (pts[0].x + pts[1].x) / 2
+        const cy = (pts[0].y + pts[1].y) / 2
+        const px = curVb[0] + (cx - rect.left) * (curVb[2] / rect.width)
+        const py = curVb[1] + (cy - rect.top) * (curVb[3] / rect.height)
+        setCurVb(zoomAtPoint(state.startVb, factor, px, py))
+      }
+    }
+
+    const onPointerUpOrCancel = e => {
+      // Release PointerCapture to avoid event capture anomalies
+      if (svg.hasPointerCapture && svg.hasPointerCapture(e.pointerId)) {
+        svg.releasePointerCapture(e.pointerId)
+      }
+      state.pointers.delete(e.pointerId)
+      if (state.pointers.size === 0) {
+        state.startVb = null
+        state.startDist = 0
+      } else if (state.pointers.size === 1) {
+        const p = state.pointers.values().next().value
+        state.lastPointerX = p.x
+        state.lastPointerY = p.y
+      }
+    }
+
+    const onWheel = e => {
+      // Prevent event bubbling from triggering external scroll
+      e.preventDefault()
+      e.stopPropagation()
+      // Normalize deltaY across deltaMode (Chrome uses pixels, Safari uses lines)
+      let delta = e.deltaY
+      if (e.deltaMode === 1) delta *= 16
+      else if (e.deltaMode === 2) delta *= 400
+
+      // Continuous zoom factor: smoother than fixed 1.1/0.9 steps
+      const zoomFactor = Math.pow(1.001, delta)
+
+      const curVb = wrap.__mermaidCurViewBox
+      const rect = getRect()
+      const px = curVb[0] + (e.clientX - rect.left) * (curVb[2] / rect.width)
+      const py = curVb[1] + (e.clientY - rect.top) * (curVb[3] / rect.height)
+      setCurVb(zoomAtPoint(curVb, zoomFactor, px, py))
+    }
+
+    const onDblClick = () => {
+      const init = wrap.__mermaidInitViewBox
+      if (init) setCurVb(init)
+    }
+
+    svg.addEventListener('pointerdown', onPointerDown, { signal: ac.signal })
+    svg.addEventListener('pointermove', onPointerMove, { signal: ac.signal })
+    svg.addEventListener('pointerup', onPointerUpOrCancel, { signal: ac.signal })
+    svg.addEventListener('pointercancel', onPointerUpOrCancel, { signal: ac.signal })
+    svg.addEventListener('wheel', onWheel, { passive: false, signal: ac.signal })
+    svg.addEventListener('dblclick', onDblClick, { signal: ac.signal })
+  }
+
+  const runMermaid = ele => {
+    window.loadMermaid = true
+    const theme = document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'default'
+    ele.forEach((item, index) => {
+      const mermaidSrc = item.firstElementChild
+      // Clean up event listeners and stale content before re-rendering
+      if (item.__mermaidAbortController) {
+        item.__mermaidAbortController.abort()
+      }
+      const oldSvg = item.querySelector('svg')
+      if (oldSvg) oldSvg.remove()
+      const oldError = item.querySelector('.mermaid-error')
+      if (oldError) oldError.remove()
+      let config = {}
+      try {
+        config = mermaidSrc.dataset.config ? JSON.parse(mermaidSrc.dataset.config) : {}
+      } catch (e) {
+        console.warn('[mermaid] failed to parse dataset.config:', e)
+      }
+      if (!config.theme) {
+        config.theme = theme
+      }
+      const mermaidThemeConfig = `%%{init: ${JSON.stringify(config)}}%%\n`
+      const mermaidID = `mermaid-${index}`
+      const mermaidDefinition = mermaidThemeConfig + mermaidSrc.textContent
+
+      const renderMermaid = svg => {
+        mermaidSrc.insertAdjacentHTML('afterend', svg)
+        if (true) initMermaidGestures(item)
+        item.__mermaidOriginalSvg = svg
+        if (true) attachMermaidViewerButton(item)
+      }
+
+      const handleError = err => {
+        console.error(`[mermaid] render failed for block #${index}:`, err)
+        const errorEl = document.createElement('div')
+        errorEl.className = 'mermaid-error'
+        errorEl.textContent = `Mermaid render error: ${err.message || err}`
+        mermaidSrc.insertAdjacentElement('afterend', errorEl)
+      }
+
+      try {
+        const renderFn = mermaid.render(mermaidID, mermaidDefinition)
+        // mermaid v9 and v10 compatibility
+        if (typeof renderFn === 'string') {
+          renderMermaid(renderFn)
+        } else {
+          renderFn.then(({ svg }) => renderMermaid(svg)).catch(handleError)
+        }
+      } catch (err) {
+        handleError(err)
+      }
+    })
+  }
+
+  const codeToMermaid = $article => {
+    const codeMermaidEle = $article.querySelectorAll('pre > code.mermaid')
+    if (codeMermaidEle.length === 0) return
+
+    codeMermaidEle.forEach(ele => {
+      const preEle = document.createElement('pre')
+      preEle.className = 'mermaid-src'
+      preEle.hidden = true
+      preEle.textContent = ele.textContent
+      const newEle = document.createElement('div')
+      newEle.className = 'mermaid-wrap'
+      newEle.appendChild(preEle)
+      ele.parentNode.replaceWith(newEle)
+    })
+  }
+
+  const loadMermaid = () => {
+    const $article = document.getElementById('article-container')
+    if (!$article) return
+
+    if (true) codeToMermaid($article)
+    const $mermaid = $article.querySelectorAll('.mermaid-wrap')
+    if ($mermaid.length === 0) return
+
+    const runMermaidFn = () => runMermaid($mermaid)
+    btf.addGlobalFn('themeChange', runMermaidFn, 'mermaid')
+    window.loadMermaid ? runMermaidFn() : btf.getScript('https://fastly.jsdelivr.net/npm/mermaid@12.4.0/dist/mermaid.min.js').then(runMermaidFn)
+  }
+
+  btf.addGlobalFn('encrypt', loadMermaid, 'mermaid')
+  window.pjax ? loadMermaid() : document.addEventListener('DOMContentLoaded', loadMermaid)
+})()</script><script>(() => {
+  let initFn = window.walineFn || null
+  const isShuoshuo = GLOBAL_CONFIG_SITE.pageType === 'shuoshuo'
+  const option = null
+
+  const destroyWaline = ele => ele.destroy()
+
+  const initWaline = (Fn, el = document, path = window.location.pathname) => {
+    const waline = Fn({
+      el: el.querySelector('#waline-wrap'),
+      serverURL: 'https://hexo-comments-wheat.vercel.app',
+      pageview: false,
+      dark: 'html[data-theme="dark"]',
+      comment: false,
+      ...option,
+      path: isShuoshuo ? path : (option && option.path) || path
+    })
+
+    let lightboxObserver = null
+    if (GLOBAL_CONFIG.lightbox !== 'null') {
+      const wrap = el.querySelector('#waline-wrap')
+      if (wrap) {
+        lightboxObserver = new MutationObserver(mutations => {
+          const imgs = []
+          mutations.forEach(mutation => {
+            mutation.addedNodes.forEach(node => {
+              if (node.nodeType !== 1) return
+              const nodeImgs = node.matches && node.matches('img') ? [node] : node.querySelectorAll('img')
+              nodeImgs.forEach(img => imgs.push(img))
+            })
+          })
+          const lightboxImgs = imgs.filter(img => img.closest('.wl-content') && !img.classList.contains('wl-emoji'))
+          if (lightboxImgs.length) btf.loadLightbox(lightboxImgs)
+        })
+        lightboxObserver.observe(wrap, { childList: true, subtree: true })
+      }
+    }
+
+    if (isShuoshuo) {
+      window.shuoshuoComment.destroyWaline = () => {
+        lightboxObserver && lightboxObserver.disconnect()
+        destroyWaline(waline)
+        if (el.children.length) {
+          el.innerHTML = ''
+          el.classList.add('no-comment')
+        }
+      }
+    }
+  }
+
+  const loadWaline = (el, path) => {
+    if (initFn) initWaline(initFn, el, path)
+    else {
+      btf.getCSS('https://fastly.jsdelivr.net/npm/@waline/client@3.16.3/dist/waline.min.css')
+        .then(() => import('https://fastly.jsdelivr.net/npm/@waline/client@3.16.3/dist/waline.min.js'))
+        .then(({ init }) => {
+          initFn = init || Waline.init
+          initWaline(initFn, el, path)
+          window.walineFn = initFn
+        })
+    }
+  }
+
+  if (isShuoshuo) {
+    'Waline' === 'Waline'
+      ? window.shuoshuoComment = { loadComment: loadWaline }
+      : window.loadOtherComment = loadWaline
+    return
+  }
+
+  if ('Waline' === 'Waline' || !true) {
+    if (true) btf.loadComment(document.getElementById('waline-wrap'),loadWaline)
+    else setTimeout(loadWaline, 0)
+  } else {
+    window.loadOtherComment = loadWaline
+  }
+})()</script></div><script src="/Inject/JS/my.js?1"></script><div class="aplayer no-destroy" data-id="4939918079" data-server="netease" data-type="playlist" data-fixed="true" data-autoplay="true" data-lrcType="-1"> </div><script defer="defer" id="ribbon" src="https://fastly.jsdelivr.net/npm/butterfly-extsrc@1.1.6/dist/canvas-ribbon.min.js" size="150" alpha="0.6" zIndex="-1" mobile="false" data-click="true"></script><script defer="defer" id="fluttering_ribbon" mobile="false" src="https://fastly.jsdelivr.net/npm/butterfly-extsrc@1.1.6/dist/canvas-fluttering-ribbon.min.js"></script><script>(() => {
+  btf.getScript('https://code.tidio.co/rkuidi1dataavat5mfkeosevghhgo8ce.js').then(() => {
+    const isChatBtn = true
+    const isChatHideShow = true
+
+    if (isChatBtn) {
+      let isShow = false
+      const close = () => {
+        window.tidioChatApi.hide()
+        isShow = false
+      }
+
+      const open = () => {
+        window.tidioChatApi.open()
+        window.tidioChatApi.show()
+        isShow = true
+      }
+
+      const onTidioChatApiReady = () => {
+        window.tidioChatApi.hide()
+        window.tidioChatApi.on("close", close)
+      }
+      if (window.tidioChatApi) {
+        window.tidioChatApi.on("ready", onTidioChatApiReady)
+      } else {
+        document.addEventListener("tidioChat-ready", onTidioChatApiReady)
+      }
+
+      window.chatBtnFn = () => {
+        if (!window.tidioChatApi) return
+        isShow ? close() : open()
+      }
+
+      const chatBtn = document.getElementById('chat-btn')
+      if (chatBtn) chatBtn.style.display = 'block'
+    } else if (isChatHideShow) {
+      window.chatBtn = {
+        hide: () => window.tidioChatApi && window.tidioChatApi.hide(),
+        show: () => window.tidioChatApi && window.tidioChatApi.show()
+      }
+    }
+  })
+})()</script><link rel="stylesheet" href="https://fastly.jsdelivr.net/npm/aplayer@1.10.1/dist/APlayer.min.css" media="print" onload="this.media='all'"><script>var meting_api = 'https://api.injahow.cn/meting/?server=:server&type=:type&id=:id&r=:r'</script><script src="https://fastly.jsdelivr.net/npm/aplayer@1.10.1/dist/APlayer.min.js"></script><script src="https://fastly.jsdelivr.net/npm/butterfly-extsrc@1.1.6/metingjs/dist/Meting.min.js"></script><script>(() => {
+  const destroyAplayer = () => {
+    if (window.aplayers) {
+      for (let i = 0; i < window.aplayers.length; i++) {
+        if (!window.aplayers[i].options.fixed) {
+          window.aplayers[i].destroy()
+        }
+      }
+    }
+  }
+
+  const runMetingJS = () => {
+    typeof loadMeting === 'function' && document.getElementsByClassName('aplayer').length && loadMeting()
+  }
+
+  btf.addGlobalFn('pjaxSend', destroyAplayer, 'destroyAplayer')
+  btf.addGlobalFn('pjaxComplete', loadMeting, 'runMetingJS')
+})()</script><script src="https://fastly.jsdelivr.net/npm/pjax@0.2.8/pjax.min.js" defer="defer"></script><script>document.addEventListener('DOMContentLoaded', () => {
+  const pjaxSelectors = ["head > title","#config-diff","#body-wrap","#rightside-config-hide","#rightside-config-show",".js-pjax"]
+
+  window.pjax = new Pjax({
+    elements: 'a:not([target="_blank"]):not([data-fancybox])',
+    selectors: pjaxSelectors,
+    cacheBust: false,
+    analytics: false,
+    scrollRestoration: false
+  })
+
+  const triggerPjaxFn = (val) => {
+    if (!val) return
+    Object.values(val).forEach(fn => {
+      try {
+        fn()
+      } catch (err) {
+        console.debug('Pjax callback failed:', err)
+      }
+    })
+  }
+
+  document.addEventListener('pjax:send', () => {
+    // removeEventListener
+    btf.removeGlobalFnEvent('pjaxSendOnce')
+    btf.removeGlobalFnEvent('themeChange')
+
+    // reset readmode
+    const $bodyClassList = document.body.classList
+    if ($bodyClassList.contains('read-mode')) $bodyClassList.remove('read-mode')
+
+    triggerPjaxFn(window.globalFn.pjaxSend)
+  })
+
+  document.addEventListener('pjax:complete', () => {
+    btf.removeGlobalFnEvent('pjaxCompleteOnce')
+    document.querySelectorAll('script[data-pjax]').forEach(item => {
+      if (!item.parentNode) return
+      const newScript = document.createElement('script')
+      const content = item.text || item.textContent || ''
+      Array.from(item.attributes).forEach(attr => newScript.setAttribute(attr.name, attr.value))
+      newScript.appendChild(document.createTextNode(content))
+      item.parentNode.replaceChild(newScript, item)
+    })
+
+    triggerPjaxFn(window.globalFn.pjaxComplete)
+  })
+
+  document.addEventListener('pjax:error', e => {
+    const responseURL = e.request && e.request.responseURL
+    if (e.request && e.request.status === 404) {
+      true
+        ? pjax.loadUrl('/404.html')
+        : responseURL && (window.location.href = responseURL)
+    } else if (responseURL) {
+      window.location.href = responseURL
+    }
+  })
+})</script><script async data-pjax src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script><div id="local-search"><div class="search-dialog"><nav class="search-nav"><span class="search-dialog-title">搜索</span><i class="fas fa-spinner fa-pulse" id="loading-status" hidden="hidden"></i><button class="search-close-button"><i class="fas fa-times"></i></button></nav><div class="text-center" id="loading-database"><i class="fas fa-spinner fa-pulse"></i><span>  数据加载中</span></div><div class="local-search-input"><input placeholder="输入搜索内容" type="text"/></div><hr/><div id="local-search-results"></div><div class="ais-Pagination" id="local-search-pagination" style="display:none;"><ul class="ais-Pagination-list"></ul></div><div id="local-search-stats"></div></div><div id="search-mask"></div><script src="/js/search/local-search.js"></script></div></div></body></html>
